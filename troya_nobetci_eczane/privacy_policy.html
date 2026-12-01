@@ -38,7 +38,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <section id="tr" lang="tr">
 <span class="tag">Nöbetçi ve yakındaki eczane bulma uygulaması</span>
 <h1>Troya Nöbetçi Eczane — Gizlilik Politikası</h1>
-<p class="meta"><strong>Son güncelleme:</strong> 21 Kasım 2026</p>
+<p class="meta"><strong>Son güncelleme:</strong> 1 Aralık 2026</p>
 <p>Bu gizlilik politikası, Google Play'de <strong>erbas</strong> geliştirici adıyla yayınlanan <strong>Troya Nöbetçi Eczane</strong> (<code>com.mkerbas.nobetci_eczane</code>) Android uygulaması ("Uygulama") için geçerlidir. Uygulamanın geliştiricisi ve yayıncısı <strong>erbas</strong>'tır ("biz"). Bu politika Uygulamanın hangi verileri işlediğini, hangi izinleri neden istediğini ve haklarınızı açıklar.</p>
 <table class="id">
 <tr><th scope="row">Uygulama adı (Google Play)</th><td><strong>Troya Nöbetçi Eczane</strong></td></tr>
@@ -69,7 +69,8 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><strong>Google User Messaging Platform (UMP)</strong></td><td>AB/AEA, Birleşik Krallık ve İsviçre'de reklam rızasının alınması</td><td>Rıza tercihiniz (cihazda saklanır) ve rıza formunun gösterilmesi için gereken teknik bilgiler.</td></tr>
 <tr><td><strong>GitHub Pages</strong> (<code>mkerbas60.github.io</code>, GitHub Inc.)</td><td>Sürüm kontrolü ve uzaktan ayar dosyası</td><td>Yalnızca herkese açık dosyalar indirilir; sizden hiçbir veri gönderilmez (her internet isteğinde olduğu gibi IP adresiniz sunucuya ulaşır).</td></tr>
 <tr><td><strong>Google Play</strong> (Google LLC)</td><td>Uygulama içi güncelleme kontrolü ve uygulamayı değerlendirme penceresi</td><td>Google Play'in standart güncelleme/değerlendirme istekleri; bu veriler Google tarafından işlenir.</td></tr>
-<tr><td><strong>eczaneler.gen.tr</strong></td><td>Seçtiğiniz il ve ilçedeki güncel nöbetçi eczane listesinin alınması</td><td>Yalnızca seçilen il ve ilçe adı gönderilir; konum koordinatı gönderilmez (IP adresiniz sunucuya ulaşır).</td></tr>
+<tr><td><strong>Troya API sunucusu</strong> (geliştiricinin sunucusu; belediyelerin açık veri portallarından derlenen nöbet listeleri)</td><td>Seçtiğiniz il ve ilçedeki güncel nöbetçi eczane listesinin alınması</td><td>Yalnızca seçilen il ve ilçe adı gönderilir; konum koordinatı, cihaz kimliği veya hesap bilgisi gönderilmez. Sunucu kötüye kullanımı önlemek için IP adresine göre hız sınırı uygular ve istek içeriğini saklamaz.</td></tr>
+<tr><td><strong>eczaneler.gen.tr</strong> — <em>geçiş dönemi, yalnızca Android</em></td><td>Troya API sunucusu yapılandırılmamış sürümlerde nöbet listesinin alınması</td><td>Yalnızca seçilen il ve ilçe adı gönderilir; konum koordinatı gönderilmez (IP adresiniz sunucuya ulaşır).</td></tr>
 <tr><td><strong>OpenStreetMap Overpass</strong> (<code>overpass-api.de</code>, <code>overpass.kumi.systems</code>)</td><td>Yakınımdaki eczanelerin haritada bulunması</td><td>Konumunuzun koordinatları ve arama yarıçapı (yalnızca bu ekranı açtığınızda).</td></tr>
 <tr><td><strong>OpenStreetMap</strong> harita kareleri (<code>tile.openstreetmap.org</code>)</td><td>Harita gösterimi</td><td>Görüntülenen harita bölgesine ait kare istekleri.</td></tr>
 </table>
@@ -82,7 +83,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <li>Ayrıntılar: <a href="https://policies.google.com/technologies/ads">Google reklam teknolojileri</a> · <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> · <a href="https://policies.google.com/technologies/partner-sites">Google, iş ortaklarının uygulamalarından gelen verileri nasıl kullanır</a></li>
 </ul>
 <h2>5. Konum Verisi ve Bilgilendirme</h2>
-<ul><li>Konumunuz yalnızca siz izin verirseniz ve uygulama açıkken kullanılır; arka planda konum alınmaz, reklam amacıyla kullanılmaz ve bizim sunucumuza gönderilmez. "Yakınımdaki Eczaneler" ekranında koordinatlarınız yalnızca OpenStreetMap Overpass sorgusunda kullanılır.</li><li>Eczaneyi arama veya yol tarifi düğmeleri yalnızca cihazınızdaki telefon/harita uygulamasını açar. Nöbet listeleri üçüncü taraf açık kaynaklardan alındığından acil durumlarda eczaneyi arayarak teyit etmeniz önerilir.</li></ul>
+<ul><li>Konumunuz yalnızca siz izin verirseniz ve uygulama açıkken kullanılır; arka planda konum alınmaz, reklam amacıyla kullanılmaz ve bizim sunucumuza gönderilmez. "Yakınımdaki Eczaneler" ekranında koordinatlarınız yalnızca OpenStreetMap Overpass sorgusunda kullanılır.</li><li>Eczaneyi arama, yol tarifi, paylaşma ve 112/114/182 hızlı arama düğmeleri yalnızca cihazınızdaki telefon, harita veya sistem paylaşım ekranını açar; paylaşılan bilgi (eczane adı, adresi, telefonu) siz seçtiğiniz uygulamaya gönderene kadar hiçbir yere iletilmez. Harita verileri © OpenStreetMap katkıcılarıdır. Nöbet listeleri üçüncü taraf açık kaynaklardan alındığından acil durumlarda eczaneyi arayarak teyit etmeniz önerilir.</li></ul>
 <h2>6. İzinler ve Gerekçeleri</h2>
 <table>
 <tr><th scope="col">İzin</th><th scope="col">Neden gerekli?</th></tr>
@@ -111,7 +112,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <section id="en" lang="en">
 <span class="tag">On-duty and nearby pharmacy finder app</span>
 <h1>Troya Nöbetçi Eczane — Privacy Policy</h1>
-<p class="meta"><strong>Last updated:</strong> November 21, 2026</p>
+<p class="meta"><strong>Last updated:</strong> December 1, 2026</p>
 <p>This privacy policy applies to the Android application <strong>Troya Nöbetçi Eczane</strong> (<code>com.mkerbas.nobetci_eczane</code>) ("the App"), published on Google Play under the developer name <strong>erbas</strong>. The developer and publisher of the App is <strong>erbas</strong> ("we", "us"). This policy explains what data the App processes, which permissions it requests and why, and your rights.</p>
 <table class="id">
 <tr><th scope="row">App name (Google Play)</th><td><strong>Troya Nöbetçi Eczane</strong> (Troya On-Duty Pharmacy)</td></tr>
@@ -142,7 +143,8 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><strong>Google User Messaging Platform (UMP)</strong></td><td>Collecting ad consent in the EU/EEA, UK and Switzerland</td><td>Your consent choice (stored on the device) and technical data needed to display the consent form.</td></tr>
 <tr><td><strong>GitHub Pages</strong> (<code>mkerbas60.github.io</code>, GitHub Inc.)</td><td>Version check and remote settings file</td><td>Only public files are downloaded; no data from you is sent (as with any request, your IP address reaches the server).</td></tr>
 <tr><td><strong>Google Play</strong> (Google LLC)</td><td>In-app update checks and the in-app review prompt</td><td>Google Play's standard update/review requests; processed by Google.</td></tr>
-<tr><td><strong>eczaneler.gen.tr</strong></td><td>Fetching the current on-duty pharmacy list for your selected city and district</td><td>Only the selected city and district name are sent; no location coordinates are sent (your IP address reaches the server).</td></tr>
+<tr><td><strong>Troya API sunucusu</strong> (geliştiricinin sunucusu; belediyelerin açık veri portallarından derlenen nöbet listeleri)</td><td>Fetching the current on-duty pharmacy list for your selected city and district</td><td>Only the selected city and district name are sent; no location coordinates, device ID or account data. The server rate-limits by IP address to prevent abuse and does not store request contents.</td></tr>
+<tr><td><strong>eczaneler.gen.tr</strong> — <em>geçiş dönemi, yalnızca Android</em></td><td>Fetching the duty list in builds where the Troya API server is not configured</td><td>Only the selected city and district name are sent; no location coordinates are sent (your IP address reaches the server).</td></tr>
 <tr><td><strong>OpenStreetMap Overpass</strong> (<code>overpass-api.de</code>, <code>overpass.kumi.systems</code>)</td><td>Finding nearby pharmacies on the map</td><td>Your location coordinates and search radius (only when you open this screen).</td></tr>
 <tr><td><strong>OpenStreetMap</strong> harita kareleri (<code>tile.openstreetmap.org</code>)</td><td>Map display</td><td>Tile requests for the map area being displayed.</td></tr>
 </table>
@@ -155,7 +157,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <li>More information: <a href="https://policies.google.com/technologies/ads">Google ad technologies</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from partners' apps</a></li>
 </ul>
 <h2>5. Location Data and Disclaimer</h2>
-<ul><li>Your location is used only with your permission and only while the app is open; no background location is collected, it is never used for advertising and never sent to our servers. On the "Nearby Pharmacies" screen, coordinates are used only for the OpenStreetMap Overpass query.</li><li>Call and directions buttons simply open your device's phone or maps app. Because duty lists come from third-party public sources, please call the pharmacy to confirm in urgent situations.</li></ul>
+<ul><li>Your location is used only with your permission and only while the app is open; no background location is collected, it is never used for advertising and never sent to our servers. On the "Nearby Pharmacies" screen, coordinates are used only for the OpenStreetMap Overpass query.</li><li>Call, directions, share and 112/114/182 quick-dial buttons simply open your device's phone, maps or system share sheet; shared details (pharmacy name, address, phone) go nowhere until you send them to the app you choose. Map data © OpenStreetMap contributors. Because duty lists come from third-party public sources, please call the pharmacy to confirm in urgent situations.</li></ul>
 <h2>6. Permissions and Why They Are Needed</h2>
 <table>
 <tr><th scope="col">Permission</th><th scope="col">Why is it needed?</th></tr>

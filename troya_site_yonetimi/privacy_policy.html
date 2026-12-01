@@ -36,9 +36,9 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <div class="card">
 <nav class="lang" aria-label="Dil / Language"><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
 <section id="tr" lang="tr">
-<span class="tag">Apartman ve site yönetimi istemcisi</span>
+<span class="tag">Apartman ve site sakini portalı</span>
 <h1>Troya Site Yönetimi — Gizlilik Politikası</h1>
-<p class="meta"><strong>Son güncelleme:</strong> 21 Kasım 2026</p>
+<p class="meta"><strong>Son güncelleme:</strong> 1 Aralık 2026</p>
 <p>Bu gizlilik politikası, Google Play'de <strong>erbas</strong> geliştirici adıyla yayınlanan <strong>Troya Site Yönetimi</strong> (<code>com.mkerbas.troya_site_yonetimi</code>) Android uygulaması ("Uygulama") için geçerlidir. Uygulamanın geliştiricisi ve yayıncısı <strong>erbas</strong>'tır ("biz"). Bu politika Uygulamanın hangi verileri işlediğini, hangi izinleri neden istediğini ve haklarınızı açıklar.</p>
 <table class="id">
 <tr><th scope="row">Uygulama adı (Google Play)</th><td><strong>Troya Site Yönetimi</strong></td></tr>
@@ -50,61 +50,53 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 </table>
 <h2>1. Özet</h2>
 <ul>
-<li>Site ve apartman sakinlerinin duyuru, aidat ve yönetim süreçlerini takip etmesi için geliştirilen mobil istemci uygulamasıdır.</li>
-<li>Sunucu bağlantısı etkinleştirildiğinde sakin ve aidat bilgileri yalnızca yetkili Troya Site Yönetimi sunucusuyla iletişim kurar.</li>
-<li>Uygulama Google AdMob reklamları içerir; reklamlar daire/aidat verilerinize erişemez.</li>
+<li>Site ve apartman sakinlerinin aidat/borç durumunu, ödemelerini ve makbuzlarını görmesi, fotoğraflı arıza bildirmesi ve misafirleri için imzalı QR geçiş kartı oluşturması için geliştirilen istemci uygulamasıdır.</li>
+<li>Hesabınızı site yönetiminiz oluşturur; veriler yalnızca bağlı olduğunuz yetkili Troya Site Yönetimi sunucusuyla paylaşılır ve sunucu yalnızca size kayıtlı bağımsız bölümlerin verilerini döner.</li>
+<li>Oturum belirteci cihazın güvenli deposunda (Android Keystore / iOS Keychain) saklanır.</li>
+<li>Uygulama reklam, analitik veya üçüncü taraf izleme kitaplığı içermez.</li>
 </ul>
 <h2>2. Cihazınızda Saklanan Veriler</h2>
 <p>Aşağıdaki veriler cihazınızın uygulamaya ayrılmış depolama alanında (çevrimdışı önbellek, ayarlar ve güvenli oturum belirteçleri için) tutulur. Sunucu bağlantısı etkinleştirildiğinde ilgili veriler yalnızca yetkili sunucuyla HTTPS üzerinden eşitlenir.</p>
 <ul>
-<li>Görünüm tercihleri ve oturum/önbellek verileri</li>
+<li>Oturum belirteci ve oluşturduğunuz misafir QR kartları (misafir adı, geçerlilik süresi, imzalı kod — çevrimdışı gösterim için cihazın güvenli deposunda; süresi dolanlar 7 gün sonra, çıkış yapınca tümü silinir)</li>
+<li>Görünüm tercihleri</li>
 </ul>
 <h2>3. Üçüncü Taraf Hizmetler ve Paylaşılan Veriler</h2>
 <p>Uygulama aşağıdaki hizmetlerle iletişim kurar. Her internet isteğinde olduğu gibi IP adresiniz ilgili sağlayıcıya ulaşır. Bu hizmetlerin veri işlemesi kendi gizlilik politikalarına tabidir.</p>
 <table>
 <tr><th scope="col">Hizmet</th><th scope="col">Amaç</th><th scope="col">İletilen / işlenen veri</th></tr>
-<tr><td><strong>Google AdMob</strong> (Google LLC)</td><td>Reklam gösterimi, reklam ölçümü ve dolandırıcılığın önlenmesi</td><td>Reklam Kimliği (AD_ID), IP adresi ve buna dayalı yaklaşık konum (ülke/şehir), cihaz modeli, işletim sistemi, dil, uygulama sürümü ve reklam etkileşimleri (gösterim/tıklama).</td></tr>
-<tr><td><strong>Google User Messaging Platform (UMP)</strong></td><td>AB/AEA, Birleşik Krallık ve İsviçre'de reklam rızasının alınması</td><td>Rıza tercihiniz (cihazda saklanır) ve rıza formunun gösterilmesi için gereken teknik bilgiler.</td></tr>
 <tr><td><strong>GitHub Pages</strong> (<code>mkerbas60.github.io</code>, GitHub Inc.)</td><td>Sürüm kontrolü ve uzaktan ayar dosyası</td><td>Yalnızca herkese açık dosyalar indirilir; sizden hiçbir veri gönderilmez (her internet isteğinde olduğu gibi IP adresiniz sunucuya ulaşır).</td></tr>
 <tr><td><strong>Google Play</strong> (Google LLC)</td><td>Uygulama içi güncelleme kontrolü ve uygulamayı değerlendirme penceresi</td><td>Google Play'in standart güncelleme/değerlendirme istekleri; bu veriler Google tarafından işlenir.</td></tr>
-<tr><td><strong>Troya Site Yönetimi Sunucusu</strong> (bağlandığınız yönetim API'si)</td><td>Sakin girişi, duyuru, aidat ve talep takibi</td><td>Giriş bilgileriniz, daire/sakin kimliği ve oluşturduğunuz talepler (yalnızca oturum açtığınızda).</td></tr>
+<tr><td><strong>Troya Site Yönetimi Sunucusu</strong> (site yönetiminizin API'si)</td><td>Sakin girişi; aidat, ödeme ve makbuz bilgileri; arıza bildirimi; misafir QR kartı üretimi</td><td>Giriş bilgileriniz ve oturum belirteciniz; arıza bildiriminin başlığı, açıklaması, kategorisi ve eklediğiniz fotoğraf; misafir QR kartı için misafirin adı ve geçerlilik süresi (yalnızca oturum açtığınızda). Misafir QR kodu, kapı görevlisinin internetsiz doğrulayabilmesi için sunucuda dijital olarak imzalanır ve misafir adı, bağımsız bölüm kimliği ile geçerlilik süresini içerir.</td></tr>
 </table>
 <p>Kişisel verilerinizi <strong>satmayız, kiralamayız</strong> ve yukarıda sayılanlar dışında hiçbir üçüncü tarafla paylaşmayız. Paylaş düğmesini kullandığınızda içerik yalnızca sizin seçtiğiniz uygulamaya aktarılır.</p>
-<h2>4. Reklamlar ve Rıza Tercihleriniz</h2>
-<ul>
-<li>Uygulama ücretsiz sunulabilmek için Google AdMob reklamları (banner, geçiş, uygulama açılış, ödüllü ve yerel reklamlar) gösterir.</li>
-<li><strong>AB/AEA, Birleşik Krallık ve İsviçre:</strong> Google UMP rıza formu gösterilir; kişiselleştirilmiş reklamlara onay vermeyebilirsiniz. Tercihinizi Uygulamanın ayarlarındaki gizlilik seçeneklerinden değiştirebilirsiniz.</li>
-<li><strong>Android ayarları:</strong> <em>Ayarlar → Google → Reklamlar</em> (veya <em>Ayarlar → Gizlilik → Reklamlar</em>) bölümünden reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.</li>
-<li>Ayrıntılar: <a href="https://policies.google.com/technologies/ads">Google reklam teknolojileri</a> · <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> · <a href="https://policies.google.com/technologies/partner-sites">Google, iş ortaklarının uygulamalarından gelen verileri nasıl kullanır</a></li>
-</ul>
-<h2>5. İzinler ve Gerekçeleri</h2>
+<h2>4. İzinler ve Gerekçeleri</h2>
 <table>
 <tr><th scope="col">İzin</th><th scope="col">Neden gerekli?</th></tr>
-<tr><td><code>INTERNET, ACCESS_NETWORK_STATE</code></td><td>Reklamların, sürüm kontrolünün ve çevrimiçi özelliklerin çalışması; bağlantı durumunun kontrolü.</td></tr>
-<tr><td><code>AD_ID, ACCESS_ADSERVICES_* (AD_ID / TOPICS / ATTRIBUTION)</code></td><td>Google AdMob'un reklam kimliğine ve Android Privacy Sandbox reklam API'lerine erişimi (Google Mobile Ads SDK tarafından eklenir).</td></tr>
-<tr><td><code>WAKE_LOCK, FOREGROUND_SERVICE, VIBRATE</code></td><td>Kütüphanelerin (reklam SDK'sı, arka plan görev yöneticisi) otomatik eklediği teknik izinler; kişisel veriye erişim sağlamaz.</td></tr>
+<tr><td><code>INTERNET, ACCESS_NETWORK_STATE</code></td><td>Bağlandığınız Troya Platform sunucusuyla TLS üzerinden iletişim, sürüm kontrolü ve bağlantı durumunun kontrolü.</td></tr>
+<tr><td><code>Kamera ve fotoğraf seçici (iOS: NSCameraUsageDescription, NSPhotoLibraryUsageDescription)</code></td><td>Yalnızca arıza bildirimine fotoğraf eklemek istediğinizde fotoğraf çekmek veya galeriden tek bir fotoğraf seçmek. Android'de sistem kamerası/seçicisi kullanılır, geniş kapsamlı galeri izni istenmez.</td></tr>
 </table>
-<p><strong>İstenmeyen izinler:</strong> Konum, kamera, mikrofon, kişiler, SMS, arama kayıtları veya dosyalara geniş erişim izni istenmez.</p>
-<h2>6. Çocukların Gizliliği</h2>
+<p><strong>İstenmeyen izinler:</strong> Konum, mikrofon, kişiler ve SMS izni istenmez. Makbuz PDF'i cihazda oluşturulur ve yalnızca siz paylaşırsanız sistem paylaşım ekranıyla seçtiğiniz uygulamaya gönderilir.</p>
+<h2>5. Çocukların Gizliliği</h2>
 <p>Uygulama 13 yaşın altındaki çocuklara (veya ülkenizdeki dijital rıza yaşının altındakilere) yönelik değildir ve bu çocuklardan bilerek kişisel veri toplamaz. Bir çocuğun bize kişisel veri ilettiğini düşünüyorsanız <a href="mailto:mkerbas60@gmail.com">mkerbas60@gmail.com</a> adresinden bize ulaşın; bu veriler gecikmeksizin silinir.</p>
-<h2>7. Saklama, Silme ve Güvenlik</h2>
+<h2>6. Saklama, Silme ve Güvenlik</h2>
 <ul>
 <li>Cihazınızdaki veriler siz silene kadar saklanır. Tüm verileri silmek için Uygulamayı kaldırabilir veya Android'de <em>Ayarlar → Uygulamalar → Troya Site Yönetimi → Depolama → Verileri temizle</em> yolunu izleyebilirsiniz.</li>
 <li>Sunucu hesabınıza bağlı verilerin düzeltilmesi veya silinmesi için sistem yöneticinize ya da <a href="mailto:mkerbas60@gmail.com">mkerbas60@gmail.com</a> adresine başvurabilirsiniz. Üçüncü taraf hizmetlerin işlediği veriler için ilgili sağlayıcının saklama süreleri geçerlidir.</li>
 <li>Tüm ağ iletişimi TLS/HTTPS ile şifrelenir.</li>
 </ul>
-<h2>8. Haklarınız (KVKK ve GDPR)</h2>
+<h2>7. Haklarınız (KVKK ve GDPR)</h2>
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK md. 11) ve AB Genel Veri Koruma Tüzüğü (GDPR) kapsamında verilerinize erişme, düzeltme, silme, işlemeyi kısıtlama ve itiraz etme haklarına sahipsiniz. Uygulamanın verileri cihazınızda olduğundan bu hakları doğrudan Uygulama ve cihaz ayarları üzerinden kullanabilirsiniz. Reklam verileriyle ilgili talepler için Google'ın araçlarını kullanabilir, her türlü soru için bize <a href="mailto:mkerbas60@gmail.com">mkerbas60@gmail.com</a> adresinden yazabilirsiniz.</p>
-<h2>9. Değişiklikler</h2>
+<h2>8. Değişiklikler</h2>
 <p>Bu politika Uygulamaya yeni özellik eklendiğinde veya mevzuat gerektirdiğinde güncellenebilir. Güncel sürüm her zaman <a href="https://mkerbas60.github.io/troya_site_yonetimi/privacy_policy.html">https://mkerbas60.github.io/troya_site_yonetimi/privacy_policy.html</a> adresinde yayımlanır ve "Son güncelleme" tarihi değiştirilir.</p>
-<h2>10. İletişim</h2>
+<h2>9. İletişim</h2>
 <p><strong>Uygulama:</strong> Troya Site Yönetimi (<code>com.mkerbas.troya_site_yonetimi</code>)<br><strong>Geliştirici:</strong> erbas<br><strong>E-posta:</strong> <a href="mailto:mkerbas60@gmail.com">mkerbas60@gmail.com</a></p>
 </section>
 <hr>
 <section id="en" lang="en">
-<span class="tag">Apartment and residence management client</span>
+<span class="tag">Apartment and residence resident portal</span>
 <h1>Troya Site Yönetimi — Privacy Policy</h1>
-<p class="meta"><strong>Last updated:</strong> November 21, 2026</p>
+<p class="meta"><strong>Last updated:</strong> December 1, 2026</p>
 <p>This privacy policy applies to the Android application <strong>Troya Site Yönetimi</strong> (<code>com.mkerbas.troya_site_yonetimi</code>) ("the App"), published on Google Play under the developer name <strong>erbas</strong>. The developer and publisher of the App is <strong>erbas</strong> ("we", "us"). This policy explains what data the App processes, which permissions it requests and why, and your rights.</p>
 <table class="id">
 <tr><th scope="row">App name (Google Play)</th><td><strong>Troya Site Yönetimi</strong> (Troya Residence Management)</td></tr>
@@ -116,54 +108,46 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 </table>
 <h2>1. Summary</h2>
 <ul>
-<li>A mobile client app for residents to follow announcements, dues and building management.</li>
-<li>When server sync is enabled, resident and dues information communicates only with the authorised Troya Residence Management server.</li>
-<li>Contains Google AdMob ads; ads have no access to your residence or dues data.</li>
+<li>A client app that lets residents view dues, payments and receipts, report faults with photos, and create signed QR guest passes.</li>
+<li>Your account is created by your building management; data is shared only with the authorised Troya Residence Management server you are connected to, which returns data only for the units registered to you.</li>
+<li>The session token is stored in the device's secure storage (Android Keystore / iOS Keychain).</li>
+<li>The app contains no ads, analytics or third-party tracking libraries.</li>
 </ul>
 <h2>2. Data Stored on Your Device</h2>
 <p>The following data is kept in the App's private storage on your device (for offline cache, settings and secure session tokens). When server sync is enabled, relevant data is synchronised only with the authorised server over HTTPS.</p>
 <ul>
-<li>Appearance preferences and session/cache data</li>
+<li>Session token and guest QR passes you create (guest name, validity, signed code — kept in secure storage for offline display; expired ones are deleted after 7 days and all on sign-out)</li>
+<li>Appearance preferences</li>
 </ul>
 <h2>3. Third-Party Services and Shared Data</h2>
 <p>The App communicates with the following services. As with any internet request, your IP address reaches the provider. Their processing is governed by their own privacy policies.</p>
 <table>
 <tr><th scope="col">Service</th><th scope="col">Purpose</th><th scope="col">Data transmitted / processed</th></tr>
-<tr><td><strong>Google AdMob</strong> (Google LLC)</td><td>Serving and measuring ads and preventing fraud</td><td>Advertising ID (AD_ID), IP address and approximate location derived from it (country/city), device model, OS, language, app version and ad interactions (impressions/clicks).</td></tr>
-<tr><td><strong>Google User Messaging Platform (UMP)</strong></td><td>Collecting ad consent in the EU/EEA, UK and Switzerland</td><td>Your consent choice (stored on the device) and technical data needed to display the consent form.</td></tr>
 <tr><td><strong>GitHub Pages</strong> (<code>mkerbas60.github.io</code>, GitHub Inc.)</td><td>Version check and remote settings file</td><td>Only public files are downloaded; no data from you is sent (as with any request, your IP address reaches the server).</td></tr>
 <tr><td><strong>Google Play</strong> (Google LLC)</td><td>In-app update checks and the in-app review prompt</td><td>Google Play's standard update/review requests; processed by Google.</td></tr>
-<tr><td><strong>Troya Site Yönetimi Sunucusu</strong> (bağlandığınız yönetim API'si)</td><td>Resident sign-in, announcements, dues and requests</td><td>Your sign-in credentials, unit/resident identifier and requests you submit (only when signed in).</td></tr>
+<tr><td><strong>Troya Site Yönetimi Sunucusu</strong> (site yönetiminizin API'si)</td><td>Resident sign-in; dues, payments and receipts; fault reports; guest QR pass creation</td><td>Your sign-in credentials and session token; the title, description, category and photo of a fault report; the guest's name and validity period for a guest QR pass (only when signed in). The guest QR code is digitally signed on the server so the gatekeeper can verify it offline, and contains the guest name, unit identifier and validity period.</td></tr>
 </table>
 <p>We <strong>do not sell or rent</strong> your personal data and do not share it with any third party other than those listed above. When you use the Share button, content goes only to the app you choose.</p>
-<h2>4. Advertising and Your Consent Choices</h2>
-<ul>
-<li>To be offered free of charge, the App shows Google AdMob ads (banner, interstitial, app open, rewarded and native ads).</li>
-<li><strong>EU/EEA, UK and Switzerland:</strong> a Google UMP consent form is shown; you may decline personalised ads. You can change your choice from the privacy options in the App's settings.</li>
-<li><strong>Android settings:</strong> you can reset or delete your advertising ID under <em>Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>).</li>
-<li>More information: <a href="https://policies.google.com/technologies/ads">Google ad technologies</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from partners' apps</a></li>
-</ul>
-<h2>5. Permissions and Why They Are Needed</h2>
+<h2>4. Permissions and Why They Are Needed</h2>
 <table>
 <tr><th scope="col">Permission</th><th scope="col">Why is it needed?</th></tr>
-<tr><td><code>INTERNET, ACCESS_NETWORK_STATE</code></td><td>Ads, version checks and online features; checking connectivity.</td></tr>
-<tr><td><code>AD_ID, ACCESS_ADSERVICES_* (AD_ID / TOPICS / ATTRIBUTION)</code></td><td>Google AdMob access to the advertising ID and Android Privacy Sandbox ad APIs (added by the Google Mobile Ads SDK).</td></tr>
-<tr><td><code>WAKE_LOCK, FOREGROUND_SERVICE, VIBRATE</code></td><td>Technical permissions added automatically by libraries (ads SDK, background work manager); they grant no access to personal data.</td></tr>
+<tr><td><code>INTERNET, ACCESS_NETWORK_STATE</code></td><td>TLS communication with the Troya Platform server you connect to, version checks and checking connectivity.</td></tr>
+<tr><td><code>Kamera ve fotoğraf seçici (iOS: NSCameraUsageDescription, NSPhotoLibraryUsageDescription)</code></td><td>Taking a photo or picking a single photo only when you add one to a fault report. On Android the system camera/picker is used; no broad gallery permission is requested.</td></tr>
 </table>
-<p><strong>Not requested:</strong> Location, camera, microphone, contacts, SMS, call log or broad file access permissions are not requested.</p>
-<h2>6. Children's Privacy</h2>
+<p><strong>Not requested:</strong> Location, microphone, contacts and SMS permissions are not requested. Receipt PDFs are generated on the device and sent only to the app you choose via the system share sheet.</p>
+<h2>5. Children's Privacy</h2>
 <p>The App is not directed at children under 13 (or the digital age of consent in your country) and does not knowingly collect personal data from them. If you believe a child has sent us personal data, contact us at <a href="mailto:mkerbas60@gmail.com">mkerbas60@gmail.com</a> and it will be deleted without delay.</p>
-<h2>7. Retention, Deletion and Security</h2>
+<h2>6. Retention, Deletion and Security</h2>
 <ul>
 <li>Data on your device is kept until you delete it. To delete all data, uninstall the App or on Android go to <em>Settings → Apps → Troya Site Yönetimi → Storage → Clear data</em>.</li>
 <li>To rectify or delete data associated with your server account, please contact your system administrator or <a href="mailto:mkerbas60@gmail.com">mkerbas60@gmail.com</a>. For data processed by third-party services, their retention periods apply.</li>
 <li>All network communication is encrypted with TLS/HTTPS.</li>
 </ul>
-<h2>8. Your Rights (KVKK and GDPR)</h2>
+<h2>7. Your Rights (KVKK and GDPR)</h2>
 <p>Under Turkish Law No. 6698 (KVKK Art. 11) and the EU GDPR you have the right to access, rectify, erase, restrict and object to processing of your data. Because the App's data is on your device, you can exercise these rights directly through the App and device settings. For advertising data you can use Google's tools; for any question, write to us at <a href="mailto:mkerbas60@gmail.com">mkerbas60@gmail.com</a>.</p>
-<h2>9. Changes</h2>
+<h2>8. Changes</h2>
 <p>This policy may be updated when new features are added or the law requires it. The current version is always published at <a href="https://mkerbas60.github.io/troya_site_yonetimi/privacy_policy.html">https://mkerbas60.github.io/troya_site_yonetimi/privacy_policy.html</a> with a revised "Last updated" date.</p>
-<h2>10. Contact</h2>
+<h2>9. Contact</h2>
 <p><strong>App:</strong> Troya Site Yönetimi (<code>com.mkerbas.troya_site_yonetimi</code>)<br><strong>Developer:</strong> erbas<br><strong>E-mail:</strong> <a href="mailto:mkerbas60@gmail.com">mkerbas60@gmail.com</a></p>
 </section>
 <footer>Troya Site Yönetimi · erbas · <a href="mailto:mkerbas60@gmail.com">mkerbas60@gmail.com</a> · © 2026</footer>

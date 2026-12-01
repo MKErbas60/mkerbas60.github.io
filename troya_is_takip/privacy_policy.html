@@ -38,7 +38,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <section id="tr" lang="tr">
 <span class="tag">Görev, proje ve zaman takip istemcisi</span>
 <h1>Troya İş Takip — Gizlilik Politikası</h1>
-<p class="meta"><strong>Son güncelleme:</strong> 21 Kasım 2026</p>
+<p class="meta"><strong>Son güncelleme:</strong> 1 Aralık 2026</p>
 <p>Bu gizlilik politikası, Google Play'de <strong>erbas</strong> geliştirici adıyla yayınlanan <strong>Troya İş Takip</strong> (<code>com.mkerbas.troya_is_takip</code>) Android uygulaması ("Uygulama") için geçerlidir. Uygulamanın geliştiricisi ve yayıncısı <strong>erbas</strong>'tır ("biz"). Bu politika Uygulamanın hangi verileri işlediğini, hangi izinleri neden istediğini ve haklarınızı açıklar.</p>
 <table class="id">
 <tr><th scope="row">Uygulama adı (Google Play)</th><td><strong>Troya İş Takip</strong></td></tr>
@@ -53,7 +53,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <li>Bireysel ve kurumsal görev, proje ve zaman takibi süreçlerini yönetmek için geliştirilen istemci uygulamasıdır.</li>
 <li>Görev ve proje kayıtları çevrimdışı çalışma için cihazda önbelleklenir; oturum açıldığında bağlı Troya İş Takip sunucusuyla eşitlenir.</li>
 <li>Oturum belirteçleri cihazın güvenli deposunda (Android Keystore / iOS Keychain) saklanır.</li>
-<li>Uygulama Google AdMob reklamları içerir; reklamlar görev ve proje verilerinize erişemez.</li>
+<li>Oturum açıkken (kurumsal kullanımda) reklam gösterilmez; uygulama Google AdMob kitaplığını içerir ve reklamlar görev ve proje verilerinize erişemez.</li>
 </ul>
 <h2>2. Cihazınızda Saklanan Veriler</h2>
 <p>Aşağıdaki veriler cihazınızın uygulamaya ayrılmış depolama alanında (çevrimdışı önbellek, ayarlar ve güvenli oturum belirteçleri için) tutulur. Sunucu bağlantısı etkinleştirildiğinde ilgili veriler yalnızca yetkili sunucuyla HTTPS üzerinden eşitlenir.</p>
@@ -70,7 +70,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><strong>Google User Messaging Platform (UMP)</strong></td><td>AB/AEA, Birleşik Krallık ve İsviçre'de reklam rızasının alınması</td><td>Rıza tercihiniz (cihazda saklanır) ve rıza formunun gösterilmesi için gereken teknik bilgiler.</td></tr>
 <tr><td><strong>GitHub Pages</strong> (<code>mkerbas60.github.io</code>, GitHub Inc.)</td><td>Sürüm kontrolü ve uzaktan ayar dosyası</td><td>Yalnızca herkese açık dosyalar indirilir; sizden hiçbir veri gönderilmez (her internet isteğinde olduğu gibi IP adresiniz sunucuya ulaşır).</td></tr>
 <tr><td><strong>Google Play</strong> (Google LLC)</td><td>Uygulama içi güncelleme kontrolü ve uygulamayı değerlendirme penceresi</td><td>Google Play'in standart güncelleme/değerlendirme istekleri; bu veriler Google tarafından işlenir.</td></tr>
-<tr><td><strong>Troya İş Takip Sunucusu</strong> (bağlandığınız kurumsal API)</td><td>Kimlik doğrulama, görev/proje ve zaman kayıtlarının eşitlenmesi</td><td>Giriş bilgileriniz/oturum belirteciniz ile oluşturduğunuz veya güncellediğiniz görev, proje ve zaman kayıtları (yalnızca oturum açtığınızda).</td></tr>
+<tr><td><strong>Troya İş Takip Sunucusu</strong> (bağlandığınız kurumsal API)</td><td>Kimlik doğrulama, görev/proje ve zaman kayıtlarının eşitlenmesi</td><td>Giriş bilgileriniz/oturum belirteciniz ile oluşturduğunuz veya güncellediğiniz görev, proje ve zaman kayıtları (yalnızca oturum açtığınızda). Oturum açıkken atama/durum bildirimlerini anlık almak için sunucuyla şifreli bir SignalR (WebSocket) bağlantısı açık tutulur; çıkış yapınca kapanır ve cihazdaki önbellek silinir.</td></tr>
 </table>
 <p>Kişisel verilerinizi <strong>satmayız, kiralamayız</strong> ve yukarıda sayılanlar dışında hiçbir üçüncü tarafla paylaşmayız. Paylaş düğmesini kullandığınızda içerik yalnızca sizin seçtiğiniz uygulamaya aktarılır.</p>
 <h2>4. Reklamlar ve Rıza Tercihleriniz</h2>
@@ -107,7 +107,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <section id="en" lang="en">
 <span class="tag">Task, project and time-tracking client</span>
 <h1>Troya İş Takip — Privacy Policy</h1>
-<p class="meta"><strong>Last updated:</strong> November 21, 2026</p>
+<p class="meta"><strong>Last updated:</strong> December 1, 2026</p>
 <p>This privacy policy applies to the Android application <strong>Troya İş Takip</strong> (<code>com.mkerbas.troya_is_takip</code>) ("the App"), published on Google Play under the developer name <strong>erbas</strong>. The developer and publisher of the App is <strong>erbas</strong> ("we", "us"). This policy explains what data the App processes, which permissions it requests and why, and your rights.</p>
 <table class="id">
 <tr><th scope="row">App name (Google Play)</th><td><strong>Troya İş Takip</strong> (Troya Task Tracker)</td></tr>
@@ -122,7 +122,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <li>A client app for managing individual and team tasks, projects and time tracking.</li>
 <li>Task and project records are cached on the device for offline work and synced with the connected Troya Task Tracker server when signed in.</li>
 <li>Session tokens are stored in the device's secure storage (Android Keystore / iOS Keychain).</li>
-<li>Contains Google AdMob ads; ads have no access to your task and project data.</li>
+<li>No ads are shown while you are signed in (corporate use); the app includes the Google AdMob library and ads have no access to your task and project data.</li>
 </ul>
 <h2>2. Data Stored on Your Device</h2>
 <p>The following data is kept in the App's private storage on your device (for offline cache, settings and secure session tokens). When server sync is enabled, relevant data is synchronised only with the authorised server over HTTPS.</p>
@@ -139,7 +139,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><strong>Google User Messaging Platform (UMP)</strong></td><td>Collecting ad consent in the EU/EEA, UK and Switzerland</td><td>Your consent choice (stored on the device) and technical data needed to display the consent form.</td></tr>
 <tr><td><strong>GitHub Pages</strong> (<code>mkerbas60.github.io</code>, GitHub Inc.)</td><td>Version check and remote settings file</td><td>Only public files are downloaded; no data from you is sent (as with any request, your IP address reaches the server).</td></tr>
 <tr><td><strong>Google Play</strong> (Google LLC)</td><td>In-app update checks and the in-app review prompt</td><td>Google Play's standard update/review requests; processed by Google.</td></tr>
-<tr><td><strong>Troya İş Takip Sunucusu</strong> (bağlandığınız kurumsal API)</td><td>Authentication and syncing tasks, projects and time logs</td><td>Your login credentials/session token and the tasks, projects and time logs you create or update (only when signed in).</td></tr>
+<tr><td><strong>Troya İş Takip Sunucusu</strong> (bağlandığınız kurumsal API)</td><td>Authentication and syncing tasks, projects and time logs</td><td>Your login credentials/session token and the tasks, projects and time logs you create or update (only when signed in). While signed in, an encrypted SignalR (WebSocket) connection to the server is kept open for real-time assignment/status notifications; it closes on sign-out and the on-device cache is cleared.</td></tr>
 </table>
 <p>We <strong>do not sell or rent</strong> your personal data and do not share it with any third party other than those listed above. When you use the Share button, content goes only to the app you choose.</p>
 <h2>4. Advertising and Your Consent Choices</h2>
