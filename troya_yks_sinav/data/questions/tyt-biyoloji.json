@@ -7252,7 +7252,7 @@
     "correct_option": "E",
     "explanation": "Protein sentezinden sorumlu ribozom organeli prokaryot ve ökaryot tüm canlı hücrelerde ortak olarak bulunur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7271,7 +7271,7 @@
     "correct_option": "C",
     "explanation": "Canlıların iç ortamlarını, değişen dış koşullara rağmen dengede ve kararlı tutma yeteneğine homeostazi denir. Vücut sıcaklığının, kan şekerinin ve pH'nın düzenlenmesi buna örnektir. Metabolizma tüm kimyasal tepkimelerin toplamı, anabolizma sentez tepkimeleri, mutasyon genetik değişim, adaptasyon ise uyum sürecidir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7290,7 +7290,7 @@
     "correct_option": "A",
     "explanation": "Protein sentezi dehidrasyon ile gerçekleşen anabolik (özümleme/yapım) bir tepkimedir. Diğerleri kataboliktir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7309,7 +7309,7 @@
     "correct_option": "A",
     "explanation": "Karbondioksit özümlemesi (ototrof beslenme) sadece üretici canlılara özgüdür; heterotrof canlılar (örneğin hayvanlar ve mantarlar) yapamaz.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7328,7 +7328,7 @@
     "correct_option": "D",
     "explanation": "Kutup ayılarının beyaz kürke ve kalın yağ tabakasına sahip olması gibi yaşama ve üreme şansını artıran kalıtsal özelliklere adaptasyon denir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7347,7 +7347,7 @@
     "correct_option": "C",
     "explanation": "Üreme tüm canlıların ortak özelliğidir ancak eşeyli üreme ortak değildir (bakteriler vb. eşeysiz ürer). Hücresel yapı ve uyarılara tepki evrenseldir.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7366,7 +7366,7 @@
     "correct_option": "B",
     "explanation": "Peptidoglikan hücre duvarı sadece bakterilere özgüdür. Glikojeni hayvan ve mantarlar da depolar. Oksijensiz solunumu maya mantarları da yapar.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7385,7 +7385,7 @@
     "correct_option": "D",
     "explanation": "Bazal metabolizma, tam dinlenme halinde, aç karnına ve oda sıcaklığında ölçülür (I doğru). Yaşamın devamı için gereken minimum enerji tüketimidir (II doğru). Yaş, cinsiyet, vücut yüzeyi ve tiroit hormonu düzeyine bağlı olarak değişir (III doğru). Üç yargı da doğrudur. Tiroksin fazlalığı bazal metabolizmayı artırır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7404,7 +7404,7 @@
     "correct_option": "E",
     "explanation": "Schleiden, Schwann ve Virchow tarafından geliştirilen klasik ve modern hücre teorisinin temel önermeleri bu dört maddeyi de içerir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7423,7 +7423,7 @@
     "correct_option": "D",
     "explanation": "Hücreler enerji üretiminde öncelikle karbonhidratları, ardından lipitleri, en son ise proteinleri kullanır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7442,7 +7442,7 @@
     "correct_option": "C",
     "explanation": "A vitamini rodopsin pigmentinin yapısına katılır; eksikliğinde loş ışıkta görme bozulur ve gece körlüğü (tavukkarası) görülür. Yağda çözünen bir vitamindir ve karaciğerde depolanır. K vitamini kanın pıhtılaşmasında, D vitamini kemik gelişiminde, C vitamini bağ dokuda, B12 vitamini alyuvar yapımında etkilidir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7461,7 +7461,7 @@
     "correct_option": "C",
     "explanation": "Bitki hücre çeperinin temel yapı maddesi selülozdur; glikozun uzun zincirli polisakkaritidir. İnsan selülozu sindiremez, diyet lifi olarak işlev görür. Nişasta bitkilerde depo polisakkarittir, glikojen hayvanlarda depo polisakkarittir, kitin mantar çeperinde ve böcek dış iskeletinde bulunur, glikoz ise monosakkarittir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7480,7 +7480,7 @@
     "correct_option": "B",
     "explanation": "1 nötr yağ = 1 gliserol + 3 yağ asidi. 3 yağ asidi de birbirinden farklı olursa 1 gliserol + 3 farklı yağ asidi = en fazla 4 çeşit monomer oluşur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7499,7 +7499,7 @@
     "correct_option": "E",
     "explanation": "Yüksek sıcaklık enzimin üçüncül yapısını denatüre eder. Düşük sıcaklık inaktive eder ama bozmaz. Substrat yüzeyi reaksiyonu hızlandırır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7518,7 +7518,7 @@
     "correct_option": "C",
     "explanation": "Kitin yapısında azot bulunan tek polisakkarittir; eklem bacaklıların dış iskeletinde ve mantar çeperinde yer alır.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7537,7 +7537,7 @@
     "correct_option": "C",
     "explanation": "Tüm amino asitlerde merkezi karbona bağlı hidrojen, amino grubu ve karboksil grubu ortaktır. Radikal grup (-R) ise 20 amino asit çeşidinde birbirinden farklıdır.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7556,7 +7556,7 @@
     "correct_option": "E",
     "explanation": "Holoenzim, protein yapılı apoenzim ile yardımcı gruptan oluşur. Apoenzim substratı özgül olarak tanır (I doğru). Yardımcı grup organik bir molekül (vitamin) ise koenzim adını alır (II doğru). Yardımcı grup inorganik bir iyon (mineral) ise kofaktör adını alır (III doğru). Üç yargı da doğrudur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7575,7 +7575,7 @@
     "correct_option": "B",
     "explanation": "G≡C üçlü bağ içerir ve termal stabilitesi A=T ikili bağına göre yüksektir. Her nükleotitte 1 şeker ve 1 fosfat olduğundan sayıları eşittir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7594,7 +7594,7 @@
     "correct_option": "A",
     "explanation": "Pasif taşıma ATP harcanmadan yapılan taşımadır: basit difüzyon, kolaylaştırılmış difüzyon, osmoz ve diyaliz buna girer. Aktif taşıma ise maddelerin az yoğundan çok yoğuna ATP harcanarak taşınmasıdır; bu yüzden pasif taşıma örneği olamaz. Soru pasif taşımaya örnek olamayanı istediğinden cevap Aktif taşımadır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7613,7 +7613,7 @@
     "correct_option": "E",
     "explanation": "Lizozom, hidrolitik enzimler içeren tek zarlı organeldir ve hücre içi sindirimden sorumludur. Besin kofulundaki besinleri ve yaşlı organelleri sindirir. Ribozom protein sentezler, sentrozom ve sentriyol hücre bölünmesinde iğ ipliği oluşumuna katılır, kloroplast ise fotosentez yapan çift zarlı organeldir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7632,7 +7632,7 @@
     "correct_option": "C",
     "explanation": "Bitki hücresi hipertonik bir çözeltiye konulursa su kaybeder ve hücre zarı çeperden ayrılarak büzülür; buna plazmoliz denir. Hipotonik ortamda su alan hücrede turgor oluşur, plazmolizin geri dönmesi ise deplazmolizdir. Endositoz madde alımıdır. Hemoliz hayvan hücresi olan alyuvarın patlamasıdır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7651,7 +7651,7 @@
     "correct_option": "B",
     "explanation": "Her iki organel de çift zarlıdır ve kendi DNA, RNA, ribozomuna sahiptir. Ancak oksijen üretme sadece kloroplasta özgüdür.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7670,7 +7670,7 @@
     "correct_option": "B",
     "explanation": "Büyük katı maddelerin yalancı ayakla alınması fagositoz, büyük sıvıların cep oluşturarak alınması pinositozdur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7689,7 +7689,7 @@
     "correct_option": "C",
     "explanation": "Granülsüz ER yağ/fosfolipit sentezi, kalsiyum depolama (sarkoplazmik retikulum) ve karaciğerde detoksifikasyondan sorumludur.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7708,7 +7708,7 @@
     "correct_option": "C",
     "explanation": "Bitki hücre çeperi yüksek turgor basıncına dayanıklıdır ve hücrenin patlamasını (hemolizi) engeller.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7727,7 +7727,7 @@
     "correct_option": "E",
     "explanation": "Hücre iskeleti ökaryotlarda bulunur; mikrotübüller (tübülin), mikrofilamentler (aktin) ve ara filamentler bu kritik işlevleri görür.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7746,7 +7746,7 @@
     "correct_option": "D",
     "explanation": "Glikokaliks hücre zarının dış yüzeyinde reseptör görevi görür, antijenik kimlik sağlar ve hücre tanıma mekanizmalarını yönetir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7765,7 +7765,7 @@
     "correct_option": "D",
     "explanation": "Tür'den Âlem'e doğru gidildikçe birey sayısı ve çeşitlilik artar; akrabalık ve ortak özellikler (benzerlik) azalır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7784,7 +7784,7 @@
     "correct_option": "D",
     "explanation": "İlk kelime (Pinus) cins adını belirtir. Dolayısıyla cinsleri, familyaları, takımları, sınıfları, şubeleri ve alemleri aynıdır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7803,7 +7803,7 @@
     "correct_option": "C",
     "explanation": "Bakteriler ve Arkeler prokaryottur. Amip, öglena, paramesyum (protista) ve mayalar (mantar) ökaryottur.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7822,7 +7822,7 @@
     "correct_option": "E",
     "explanation": "İnsan kolu ve balina yüzgeci memeli anatomisinde aynı embriyonik kemik yapısından geliştiği için homolog organdır. Kuş-sinek kanadı analogdur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7841,7 +7841,7 @@
     "correct_option": "A",
     "explanation": "Omurgalılardan balık, kurbağa ve sürüngenler soğukkanlıdır (ektoterm); kuşlar ve memeliler sıcakkanlıdır (endoterm).",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7860,7 +7860,7 @@
     "correct_option": "A",
     "explanation": "Alveollü akciğerler, kaslı diyafram, süt bezleri ve ter bezleri, çekirdeksiz olgun alyuvarlar yalnızca memelilere özgüdür.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7879,7 +7879,7 @@
     "correct_option": "A",
     "explanation": "Arkelerin zarlarında ester bağı yerine eter bağı ve dallanmış hidrokarbon zincirleri bulunur; bu durum aşırı sıcak ve asit gibi koşullarda zar bütünlüğünü korur.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7898,7 +7898,7 @@
     "correct_option": "C",
     "explanation": "Virüslerde hücresel yapı ve ribozom yoktur (I doğru). Yalnızca canlı bir konak hücrenin içinde çoğalabilirler; bu yüzden zorunlu hücre içi parazitidirler (II doğru). Yapılarında DNA ya da RNA'dan yalnızca biri bulunur, ikisi bir arada bulunmaz (III doğru). Üç yargı da doğrudur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7917,7 +7917,7 @@
     "correct_option": "B",
     "explanation": "Aynı basamakta olan canlıların üst basamakları (Takım, Sınıf, Şube, Âlem) kesinlikle aynıdır; alt basamakları (Cins, Tür) farklı olabilir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7936,7 +7936,7 @@
     "correct_option": "A",
     "explanation": "Mitozda her bölünmede hücre sayısı iki katına çıkar; art arda 3 mitozda $2^{3} = 8$ hücre oluşur. Yavru hücreler ana hücreyle aynı sayıda kromozom taşır, bu yüzden her hücrede 46 kromozom bulunur. Kromozom sayısının yarıya inmesi mayozda olurdu. 3 × 2 = 6 hesabı yaygın hatadır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7955,7 +7955,7 @@
     "correct_option": "E",
     "explanation": "Mayoz-1'deki krossing-over ve anafaz-1'de homolog kromozomların rastgele kutuplara çekilmesi genetik çeşitliliği sağlar.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7974,7 +7974,7 @@
     "correct_option": "C",
     "explanation": "Metafazda kromozomlar ekvatoral düzlemde dizilir; kromozomların en net görüldüğü ve karyotip analizinin yapıldığı evredir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -7993,7 +7993,7 @@
     "correct_option": "E",
     "explanation": "Bitki hücrelerinde çeper nedeniyle boğumlanma olmaz, ara lamel oluşur. Hayvan hücreleri ise aktin-miyozin halkasıyla boğumlanır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8012,7 +8012,7 @@
     "correct_option": "E",
     "explanation": "1 tetrat = 2 homolog kromozom (4 kromatit) içerir. Tetrat sayısı = Haploit kromozom sayısı (n) = 20 / 2 = 10 dur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8031,7 +8031,7 @@
     "correct_option": "D",
     "explanation": "Ayrılan her kardeş kromatit bağımsız birer kromozom sayıldığı için anafaz evresinde kromozom sayısı geçici olarak iki katına çıkar (örneğin 2n = 46 hücresi 92 kromozomlu olur).",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8050,7 +8050,7 @@
     "correct_option": "D",
     "explanation": "Hücre döngüsünde 'dur' ve 'devam et' sinyalleri bu üç kontrol noktasında çalışarak mutasyon ve anormallikleri engeller.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8069,7 +8069,7 @@
     "correct_option": "C",
     "explanation": "Mayoz-1 sonunda n = 4 kromozom oluşur. Anafaz-2'de kardeş kromatitler ayrıldığında her biri kromozom sayılır, geçici olarak kromozom sayısı 8 olur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8088,7 +8088,7 @@
     "correct_option": "B",
     "explanation": "Bal arılarında erkek arılar haploittir (n) ve spermlerini mitozla üretir. Dişi larvalar arı sütüyle beslenirse kraliçe (2n), polenle beslenirse kısır işçi (2n) olur.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8126,7 +8126,7 @@
     "correct_option": "B",
     "explanation": "Hasta anne XʳXʳ dir ve erkek çocuklarına Xʳ genini aktarır. Erkek çocuk babadan Y aldığı için kesinlikle XʳY (hasta) olur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8145,7 +8145,7 @@
     "correct_option": "E",
     "explanation": "0 kan grubu (00) anne yalnızca 0 aleli verir. Heterozigot A kan grubu (A0) baba A ya da 0 aleli verir. Çocuklar yarı yarıya A0 (A grubu) ve 00 (0 grubu) olur. Bu nedenle çocuğun 0 kan grubundan olma olasılığı $\\frac{1}{2}$, yani %50'dir. Baba homozigot AA olsaydı olasılık sıfır olurdu.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8164,7 +8164,7 @@
     "correct_option": "A",
     "explanation": "Gamet çeşidi formülü 2ⁿ dir (n heterozigot sayısı). Burada 3 heterozigot karakter vardır (Aa, Bb, Cc). 2³ = 8 çeşit gamet oluşur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8183,7 +8183,7 @@
     "correct_option": "B",
     "explanation": "Sağlıklı ebeveynlerden hasta çocuk doğması özelliğin çekinik olduğunu kanıtlar. Hasta birey kız çocuk olduğundan baba sağlamken kız hasta olamayacağı için X'e bağlı çekinik de olamaz; otozomal çekiniktir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8202,7 +8202,7 @@
     "correct_option": "D",
     "explanation": "Rh uyuşmazlığı, anne Rh negatif, bebek Rh pozitif olduğunda görülebilir. Bebek Rh pozitif geni babadan aldığı için baba Rh pozitif olmalıdır. İlk gebelikte anne antikor oluşturur, sonraki Rh pozitif gebeliklerde antikorlar bebeğin alyuvarlarını yıkabilir. Anne Rh pozitifse uyuşmazlık olmaz.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8221,7 +8221,7 @@
     "correct_option": "A",
     "explanation": "Krossing-over yoksa bağlı genler birlikte hareket eder: AB ve ab olmak üzere sadece 2 çeşit gamet oluşur.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8240,7 +8240,7 @@
     "correct_option": "C",
     "explanation": "0 Rh(-) çocuk doğduğuna göre anne A0 Rr, baba B0 Rr dir. AB olma olasılığı: 1/4. Rh(+) olma olasılığı: 3/4. Kız olma olasılığı: 1/2. Çarpım: (1/4) · (3/4) · (1/2) = 3/32.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8259,7 +8259,7 @@
     "correct_option": "E",
     "explanation": "Çok alellilikte genotip sayısı = n(n+1)/2 = 4·5/2 = 10 dur. Eşbaskınlık yoksa fenotip sayısı alel sayısına eşittir: 4.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8278,7 +8278,7 @@
     "correct_option": "B",
     "explanation": "Yeşil bitkiler fotosentez yaparak inorganik maddelerden organik madde üreten birincil üreticilerdir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8297,7 +8297,7 @@
     "correct_option": "E",
     "explanation": "İki canlının birlikte yaşadığı ve her ikisinin de yarar sağladığı (+/+) ilişki mutualizmdir; örneğin baklagiller ile azot bağlayıcı bakteriler. Kommensalizmde bir tür yarar sağlar, diğeri etkilenmez (+/0). Parazitizmde biri yarar sağlar, diğeri zarar görür (+/−). Amensalizmde biri zarar görür, diğeri etkilenmez (0/−). Rekabette ise iki tür de zarar görür.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8316,7 +8316,7 @@
     "correct_option": "D",
     "explanation": "Sera gazlarının yer yüzeyinden yansıyan kızılötesi ışınları tutarak gezegenin ısınmasına neden olması sera etkisidir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8335,7 +8335,7 @@
     "correct_option": "A",
     "explanation": "Tabandan tepeye çıkıldıkça aktarılan enerji azalır (her basamakta %90 kayıp), biyokütle azalır, vücut büyüklüğü genellikle artar ve dokularda biriken zehir artar.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8354,7 +8354,7 @@
     "correct_option": "C",
     "explanation": "Aşırı besin tuzu girişiyle su yüzeyinde alg patlaması ve dipte oksijensizlik oluşması ötrofikasyondur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8373,7 +8373,7 @@
     "correct_option": "A",
     "explanation": "Nitrifikasyon kemosentezle amonyağın nitrit ve nitrata yükseltgenmesi sürecidir; bitkilerin azotu alabileceği nitrat tuzlarını oluşturur.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8392,7 +8392,7 @@
     "correct_option": "D",
     "explanation": "Kilit taşı tür ekosistemdeki trofik dengeleri kontrol altında tutar; yokluğu trofik kaskada ve ekosistem dengesinin çökmesine yol açar.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8411,7 +8411,7 @@
     "correct_option": "E",
     "explanation": "Karbon ayak izi, bir birey veya kuruluşun faaliyetleriyle atmosfere doğrudan ve dolaylı olarak saldığı sera gazı miktarıdır ve CO₂ eşdeğeri olarak ifade edilir (I doğru). Toplu taşıma ve enerji tasarrufu ayak izini küçültür (II doğru). Fosil yakıt tüketimi arttıkça ayak izi büyür (III doğru). Üç yargı da doğrudur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8430,7 +8430,7 @@
     "correct_option": "C",
     "explanation": "Ağır metaller ve klorlu organik bileşikler yağ dokuda depolanır, sindirilemez/atılamaz; avlanan her avla birlikte üst trofik basamakta katlanarak artar.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8449,7 +8449,7 @@
     "correct_option": "A",
     "explanation": "Protein sentezinden sorumlu zarsız bir organel olan ribozom, hem prokaryot (bakteri, arke) hem de ökaryot (protista, mantar, bitki, hayvan) tüm hücresel canlılarda ortak olarak bulunur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8468,7 +8468,7 @@
     "correct_option": "B",
     "explanation": "Ototrof canlılar kendi besinini sentezlerken heterotroflar dışarıdan hazır alır (I ortak değildir). Fagositoz ise çepersiz ökaryotik hücrelere özgüdür (III ortak değildir). Ancak su ve madensel tuzlar (inorganik maddeler) hiçbir canlı tarafından üretilemez ve tüm canlılar tarafından dış ortamdan hazır alınır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8487,7 +8487,7 @@
     "correct_option": "C",
     "explanation": "Canlının iç çevresini değişen dış şartlara rağmen dinamik bir dengede ve sabit tutmasına homeostazi (iç denge) adı verilir. Vücut sıcaklığı, kan şekeri ve su dengesinin korunması birer homeostazi örneğidir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8506,7 +8506,7 @@
     "correct_option": "D",
     "explanation": "Glikoliz evresi, glikozun piruvata kadar parçalandığı ve substrat düzeyinde fosforilasyonla ATP üretildiği evredir. Bu evre tüm canlıların sitoplazmasında gerçekleşir ve ilgili enzimler ortaktır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8525,7 +8525,7 @@
     "correct_option": "E",
     "explanation": "Tek hücreli canlılarda hücre bölünmesi üremeyi (birey sayısının artışını) ifade eder, bu canlılarda büyüme sitoplazma hacminin ve kütlesinin artışıyla gerçekleşir. Çok hücrelilerde ise büyüme hücre bölünmeleri (sayıca artış) ve hücre büyümesi ile sağlanır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8544,7 +8544,7 @@
     "correct_option": "A",
     "explanation": "Tüm canlılar çevrelerinden gelen fiziksel ve kimyasal uyarılara tepki verirler. Öglenanın kamçısıyla ışığa yönelmesi aktif yer değiştirme, bitkilerdeki tropizma ve nasti hareketleri ise pasif durum değiştirme tepkileridir. Üç öncül de canlının uyarılara tepki verdiğini kanıtlar.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8563,7 +8563,7 @@
     "correct_option": "B",
     "explanation": "Dehidrasyon tepkimeleri ATP gerektirdiği için sadece canlı hücrelerin içinde gerçekleşebilir. Buna karşılık hidroliz tepkimelerinde ATP harcanmaz; bu nedenle hidroliz hem hücre içinde hem de hücre dışında (örneğin sindirim kanalında) gerçekleşebilir. B seçeneğindeki ifade ters verildiği için yanlıştır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8582,7 +8582,7 @@
     "correct_option": "C",
     "explanation": "Bazal metabolizma; canlının sadece yaşamını sürdürebilmesi için gereken minimum enerji miktarıdır. Tam dinlenme halinde, uyanıkken, en az 12 saatlik açlık sonrasında ve konforlu oda sıcaklığında ölçülür. Besin tüketilmesi sindirim aktivitesini başlatıp metabolizmayı artıracağından ölçüm kriterlerine aykırıdır.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8601,7 +8601,7 @@
     "correct_option": "D",
     "explanation": "Tek hücreli canlılar hücresel düzeyde bir organizmaya sahiptir. Onlarda doku, organ ve sistem basamakları bulunmaz; tüm yaşamsal faaliyetler tek bir hücre ve onun organelleri içerisinde yürütülür.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8620,7 +8620,7 @@
     "correct_option": "E",
     "explanation": "Su inorganik bir maddedir ve hiçbir canlı tarafından hücresel solunumda enerji verici besin olarak kullanılamaz. Enerji verici olarak karbonhidratlar, yağlar ve proteinler kullanılır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8639,7 +8639,7 @@
     "correct_option": "A",
     "explanation": "Riboz (RNA ve ATP yapısında) ve deoksiriboz (DNA yapısında) 5 karbonlu şekerlerdir ve yapısal moleküllerdir; hücresel solunumda enerji elde etmek amacıyla parçalanmazlar. Monosakkaritler monomer olduklarından aralarında glikozit bağı bulunmaz ve sindirime uğramadan zardan geçerler.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8658,7 +8658,7 @@
     "correct_option": "B",
     "explanation": "Trigliserit sentezinde 1 molekül gliserol ile 3 molekül yağ asidi arasında 3 adet ester bağı kurulur ve 3 molekül su açığa çıkar.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8677,7 +8677,7 @@
     "correct_option": "C",
     "explanation": "Bütün amino asitlerde merkezi karbona bağlı bir hidrojen atomu, bir amino grubu ve bir karboksil grubu ortaktır. Amino asitlerin çeşitliliğini ve kimyasal farklılığını sağlayan kısım radikal (değişken) gruptur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8696,7 +8696,7 @@
     "correct_option": "D",
     "explanation": "Enzimler biyolojik katalizörlerdir; tepkimeyi başlatmazlar (tepkimeyi başlatan aktivasyon enerjisidir), sadece aktivasyon enerjisini düşürüp reaksiyonu hızlandırırlar ve reaksiyondan hiçbir değişikliğe uğramadan ve harcanmadan çıkarlar.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8715,7 +8715,7 @@
     "correct_option": "E",
     "explanation": "Vitaminler organik düzenleyicilerdir ve sindirilmeden zardan geçerler. Yağda çözünenler depolanır, suda çözünenlerin fazlası atılır. Ancak vitaminler asla enerji verici olarak kullanılmazlar (IV yanlıştır).",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8734,7 +8734,7 @@
     "correct_option": "A",
     "explanation": "Hem DNA hem de RNA moleküllerinde ardışık nükleotitler bir nükleotidin şekeri ile diğerinin fosfatı arasında kurulan fosfodiester bağları ile bağlanır. Kendini eşleme ve Pürin=Pirimidin eşitliği çift zincirli DNA'ya özgüdür; riboz şekeri ve ribozom yapısına katılma (rRNA) ise RNA'ya özgüdür.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8753,7 +8753,7 @@
     "correct_option": "B",
     "explanation": "Ortamdaki substrat miktarının artırılması tepkime hızını sıfıra düşürmez; aksine ortamda enzim varsa hızı artırır veya enzimler doygunsa maksimum hızda devam etmesini sağlar. Yüksek sıcaklık, inhibitör, aşırı pH değişimi veya substratın bitmesi reaksiyonu durdurabilir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8772,7 +8772,7 @@
     "correct_option": "A",
     "explanation": "Üç bilgi de tamamen doğrudur. Substrat düzeyinde fosforilasyon tüm canlılarda glikolizde ortaktır; oksidatif fosforilasyon ETS ile hücresel solunumda gerçekleşir; fotofosforilasyon ise klorofilli ototroflarda fotosentez sırasında gerçekleşir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8791,7 +8791,7 @@
     "correct_option": "D",
     "explanation": "Difüzyon ve osmoz pasif taşıma çeşitleridir. Her iki olayda da moleküller çok yoğun oldukları ortamdan az yoğun ortama kendi kinetik enerjileriyle geçer ve ATP enerjisi harcanmaz.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8810,7 +8810,7 @@
     "correct_option": "E",
     "explanation": "Önce ribozomda polipeptit zinciri sentezlenir. Polipeptit granüllü endoplazmik retikuluma girerek katlanır ve taşınır. Ardından Golgi aygıtına gelerek şeker zincirleri eklenir (glikoprotein oluşur), paketlenir ve salgı kofulu ile hücre dışına gönderilir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8829,7 +8829,7 @@
     "correct_option": "A",
     "explanation": "Lizozom, fagositoz veya pinositozla alınan besinlerin ve işlevini yitirmiş hücresel yapıların parçalanmasından sorumlu hücre içi sindirim organelidir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8848,7 +8848,7 @@
     "correct_option": "B",
     "explanation": "Bitki, mantar ve bakteri gibi sert hücre çeperine (hücre duvarı) sahip hücrelerde zarın içeriye doğru çökmesi engellendiği için normal koşullarda endositoz (fagositoz ve pinositoz) gerçekleşemez.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8867,7 +8867,7 @@
     "correct_option": "C",
     "explanation": "Her iki organel de çift zarlıdır, kendilerine ait DNA, RNA ve ribozomları vardır ve çekirdeğin kontrolünde bölünebilirler. Ancak fotofosforilasyonla ATP üretimi sadece ışık enerjisini kullanan kloroplasta aittir; mitokondri oksidatif fosforilasyon yapar.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8886,7 +8886,7 @@
     "correct_option": "B",
     "explanation": "Sil ve kamçıların (ayrıca sentriyollerin) yapısını oluşturan tübülin alt birimlerinden meydana gelen yapı mikrotübüllerdir; mikrofilamentler aktin proteinlerinden oluşur ve kas kasılması, boğumlanma ve amipsi harekette görev alır.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8905,7 +8905,7 @@
     "correct_option": "E",
     "explanation": "B kolundaki çözelti daha derişik (hipertonik) olduğundan ozmotik basıncı (su çekme isteği) A kolundan fazladır. Su yarı geçirgen zardan A'dan B'ye doğru osmozla geçer. B kolunda sıvı seviyesi artar, A'da azalır. B koluna su girdikçe çözelti seyreleceğinden B kolunun ozmotik basıncı azalır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8924,7 +8924,7 @@
     "correct_option": "C",
     "explanation": "Hipertonik ortama konulan hücre su kaybederek büzülür (plazmoliz). Su kaybettikçe turgor basıncı düşer, madde yoğunluğu arttığı için ozmotik basıncı ve dolayısıyla emme kuvveti ($EK = OB - TB$) artar. Zar ile çeper arasındaki mesafe artar.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8943,7 +8943,7 @@
     "correct_option": "A",
     "explanation": "Peroksizomlar hem bitki hem hayvan hücrelerinde bulunan, toksik hidrojen peroksiti katalaz enzimiyle parçalayan ve yağ asitlerini $\\beta$-oksidasyonla kısaltabilen tek katlı zarlı organellerdir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8962,7 +8962,7 @@
     "correct_option": "A",
     "explanation": "İkili adlandırmada birinci kelime cins adını, ikinci kelime tanımlayıcı adı belirtir. Her iki türün de birinci kelimesi *Pinus* olduğundan aynı cins altında toplanırlar ve bu durum yakın akraba olduklarını gösterir. İki farklı tür oldukları için aralarında verimli döl veremezler.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -8981,7 +8981,7 @@
     "correct_option": "D",
     "explanation": "Türden âleme doğru gidildikçe basamak genişler; birey sayısı ve çeşitlilik artar, ancak canlılar arasındaki akrabalık, genetik benzerlik ve ortak özellik sayısı azalır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9000,7 +9000,7 @@
     "correct_option": "E",
     "explanation": "Arkeler ekstrem koşullarda (termofil, halofil, psikrofil vb.) yaşayabilen enzim ve zar yapılarına sahiptir ve metan gazı üreten metanojenik türleri sadece arkeler âleminde bulunur. Bakterilerin çeperinde peptidoglikan varken arkelerde pseudopeptidoglikan veya protein tabaka bulunur.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9019,7 +9019,7 @@
     "correct_option": "A",
     "explanation": "Öncüllerde verilen tüm özellikler amip, öglena ve paramesyum için MEB biyoloji müfredatında yer alan temel ayırt edici bilgilerdir ve hepsi doğrudur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9038,7 +9038,7 @@
     "correct_option": "B",
     "explanation": "Mantarlar âlemindeki hiçbir canlı kloroplast içermez ve fotosentez yapamaz. Mantarların tamamı heterotroftur (parazit veya saprofit olarak beslenirler).",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9057,7 +9057,7 @@
     "correct_option": "C",
     "explanation": "Açık tohumluların tohumları kozalak pulları üzerinde açıkta bulunur, meyve ve gerçek çiçek oluşturmazlar. Gerçek çiçek ve tohumun etrafını çevreleyen meyve yapısı sadece kapalı tohumlu (Angiospermae) bitkilere özgüdür.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9076,7 +9076,7 @@
     "correct_option": "D",
     "explanation": "Böcekler sınıfındaki canlılar trake solunumu yaparlar; örümceğimsiler kitapsı akciğerlerle, kabuklular (ıstakoz, yengeç) ise solungaç solunumu yapar. Böcekler asla solungaç solunumu yapmaz.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9095,7 +9095,7 @@
     "correct_option": "E",
     "explanation": "Alveollü akciğer, kaslı diyafram, çekirdeksiz olgun alyuvar, vücutta kıl örtüsü ve süt bezleri sadece ve sadece memeliler sınıfına özgü ayırt edici özelliklerdir. Dört öncül de canlının memeli olduğunu kesin olarak kanıtlar.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9114,7 +9114,7 @@
     "correct_option": "A",
     "explanation": "Virüsler hücre zarı, sitoplazma ve ribozoma sahip değildir. Kendi metabolizmaları olmadığı için çoğalmak için bir konak hücreye muhtaçtırlar (zorunlu hücre içi paraziti). Antibiyotikler virüslere etki etmez ve yapılarında DNA ya da RNA'dan sadece biri bulunur.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9133,7 +9133,7 @@
     "correct_option": "D",
     "explanation": "İnterfaz evresi $G_1$, S ve $G_2$ basamaklarından oluşur. Hücredeki DNA replikasyonu (DNA miktarının iki katına çıkması) S (sentez) evresinde gerçekleşir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9152,7 +9152,7 @@
     "correct_option": "A",
     "explanation": "Mitoz bölünme sonucunda ana hücre ile aynı genetik yapıda ve aynı kromozom sayısına ($2n=46$) sahip 2 yeni hücre oluşur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9171,7 +9171,7 @@
     "correct_option": "D",
     "explanation": "Mayoz bölünme kromozom sayısını yarıya ($2n \\rightarrow n$) indirir. Eşeyli üremede döllenme ($n + n \\rightarrow 2n$) ile birleştiğinde tür içi kromozom sayısının nesiller boyunca sabit kalmasını sağlar.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9190,7 +9190,7 @@
     "correct_option": "D",
     "explanation": "Mayozdaki kalıtsal çeşitliliğin iki temel kaynağı vardır: Profaz I'deki krossing-over (kardeş olmayan kromatitler arası parça değişimi) ve Anafaz I'de homolog kromozomların rastgele kutuplara çekilerek bağımsız dağılmasıdır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9209,7 +9209,7 @@
     "correct_option": "A",
     "explanation": "Planaryada vücudun parçalara ayrılması ve her parçadan yeni bir solucanın gelişmesi bir eşeysiz üreme çeşidi olan rejenerasyonla üremedir. Rejenerasyon mitoz bölünme ve hücre farklılaşması temeline dayanır; mayoz ve döllenme içermez.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9228,7 +9228,7 @@
     "correct_option": "B",
     "explanation": "Bitki hücrelerinde sert çeper bulunduğu için boğumlanma gerçekleşemez; sitokinez içeriden dışarıya doğru ara lamel (hücre plağı) oluşturularak tamamlanır. Hayvan hücrelerinde ise aktin mikrofilamentleri sayesinde dıştan içe boğumlanma görülür.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9247,7 +9247,7 @@
     "correct_option": "C",
     "explanation": "Anafaz I'de homolog kromozomlar ayrılır (yapılar çift kromatitlidir). Anafaz II'de ise kardeş kromatitler ayrılır ve her biri bağımsız bir kromozom sayıldığı için Anafaz II'de kromozom sayısı geçici olarak iki katına ($n \\rightarrow 2n$) çıkar.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9266,7 +9266,7 @@
     "correct_option": "D",
     "explanation": "Hücre döngüsünde $G_1, G_2$ ve M olmak üzere üç temel kontrol noktası bulunur. Öncüllerde verilen denetim mekanizmaları ve kontrolün bozulmasının kansere yol açtığı bilgisi tamamen doğrudur.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9285,7 +9285,7 @@
     "correct_option": "E",
     "explanation": "Bal arılarında kraliçe arı $2n$'dir ve mayozla yumurta üretir. Döllenmemiş yumurtadan erkek arı gelişimi partenogenezdir. Erkek arı haploit ($n$) olduğundan spermlerini mitozla üretir. Dişi larvaların beslenmeye göre kraliçe veya işçi arı olması modifikasyondur.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9304,7 +9304,7 @@
     "correct_option": "A",
     "explanation": "Mendel'in monohibrit çaprazlamasına göre: $Aa \\times Aa \\rightarrow 1/4\\text{ AA}, 2/4\\text{ Aa}, 1/4\\text{ aa}$ genotipleri oluşur (1:2:1). Fenotipte AA ve Aa sarı, aa yeşil olduğundan oran 3 Sarı : 1 Yeşil (3:1) olur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9323,7 +9323,7 @@
     "correct_option": "B",
     "explanation": "Çaprazlama: $AB \\times 00 \\rightarrow %50\\text{ A0 (A grubu)}, %50\\text{ B0 (B grubu)}$ dur. Anne ve babadan biri 00 olduğundan çocuğun AB veya 00 kan grubuna sahip olması imkansızdır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9342,7 +9342,7 @@
     "correct_option": "C",
     "explanation": "Baskın fenotipli bir bireyin genotipini öğrenmek için homozigot çekinik ($aa$) bir bireyle çaprazlanmasına kontrol (test) çaprazlaması denir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9361,7 +9361,7 @@
     "correct_option": "D",
     "explanation": "Bağımsız genlerde iki karakter yönüyle heterozigot bireylerin çaprazlanması sonucunda fenotip oranı Mendel'in dihibrit oranı olan $9 : 3 : 3 : 1$ ($9\\text{ A\\_B\\_} : 3\\text{ A\\_bb} : 3\\text{ aaB\\_} : 1\\text{ aabb}$) çıkar.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9380,7 +9380,7 @@
     "correct_option": "E",
     "explanation": "Çaprazlama: $X^R X^r \\times X^R Y \\rightarrow X^R X^R$ (sağlıklı kız), $X^R X^r$ (taşıyıcı kız), $X^R Y$ (sağlıklı erkek), $X^r Y$ (renk körü erkek). Doğacak erkek çocuklar ($X^R Y$ ve $X^r Y$) arasında renk körü olma olasılığı %50'dir. Baba sağlam olduğundan ($X^R$) hiçbir kız çocuğu renk körü olamaz.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9399,7 +9399,7 @@
     "correct_option": "A",
     "explanation": "Eğer özellik X'e bağlı çekinik olsaydı, hasta bir kız çocuğunun ($X^a X^a$) babası mutlaka hasta ($X^a Y$) olmak zorundaydı. Babanın sağlıklı olması özelliğin otozomal çekinik olduğunu gösterir (I). Anne ve baba sağlamken çocuk hasta ($aa$) ise ebeveynler $Aa$'dır (II). Sağlıklı çocuklar ($AA$ veya $Aa$) içinde heterozigot olma oranı $2/3$'tür (III).",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9418,7 +9418,7 @@
     "correct_option": "B",
     "explanation": "X kromozomuna bağlı baskın bir kalıtımda, hasta bir babanın ($X^A Y$) kız çocukları babadan kesinlikle $X^A$ alacağı için istisnasız hasta olmak zorundadır. Hasta bir babanın sağlıklı kız çocuğunun bulunması, özelliğin X'e bağlı baskın kalıtılamayacağını kesin olarak kanıtlar.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9437,7 +9437,7 @@
     "correct_option": "C",
     "explanation": "En uzak iki gen K ve M'dir (25 birim). L geni ikisinin arasında yer alır: K ile L arası 18 birim, L ile M arası 7 birimdir ($18 + 7 = 25$). Dolayısıyla diziliş K - L - M (veya M - L - K) şeklindedir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9456,7 +9456,7 @@
     "correct_option": "C",
     "explanation": "Genotip çeşidi sayısı $\\frac{n(n+1)}{2} = \\frac{4 \\cdot 5}{2} = 10$ dur. Normalde tam baskınlıkta fenotip çeşidi alel sayısı kadar ($4$) olur. Ancak $A_2$ ile $A_3$ arasında eşbaskınlık olduğundan ekstra bir heterozigot fenotip ($A_2A_3$) ortaya çıkar. Fenotip sayısı $4 + 1 = 5$ olur.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9475,7 +9475,7 @@
     "correct_option": "E",
     "explanation": "Ekolojik niş, bir canlının ekosistemdeki görevi, işi ve rolüdür (neyle beslendiği, kiminle yarıştığı vb.). Birey sayısını değil, canlının işlevsel rolünü ifade eder.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9494,7 +9494,7 @@
     "correct_option": "A",
     "explanation": "Ayrıştırıcılar (bazı bakteriler ve mantarlar) besin piramidinin her basamağında yer alır; hem üreticilerin hem de tüm dereceden tüketicilerin ölü dokularını ve metabolik atıklarını parçalayarak inorganik maddelere dönüştürürler.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9513,7 +9513,7 @@
     "correct_option": "B",
     "explanation": "Sucul ekosistemlerde aşırı mineral (azot, fosfor) girişi sonucu alg patlaması yaşanması, suyun ışık geçirgenliğinin kaybolması, oksijenin tükenmesi ve canlı ölümlerinin başlaması sürecine ötrofikasyon denir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9532,7 +9532,7 @@
     "correct_option": "E",
     "explanation": "Zararlı kimyasallar ve ağır metaller canlı vücudunda parçalanamaz ve yağ dokuda birikir. Bu nedenle üreticilerden son tüketicilere doğru çıkıldıkça biyolojik birikim (biyoakümülasyon) azalmaz, tam tersine katlanarak artar.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9551,7 +9551,7 @@
     "correct_option": "D",
     "explanation": "Nitrit ($Nitrosomonas$) ve nitrat ($Nitrobacter$) bakterileri kemosentetik prokaryotlardır. Amonyak ve nitriti oksitleyerek kimyasal enerji üretir, bu enerjiyle $CO_2$ ve $H_2O$'dan organik besin sentezlerler.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9570,7 +9570,7 @@
     "correct_option": "E",
     "explanation": "Sera gazları Güneş ışınlarını engellemez; yeryüzünden yansıyan ısının uzaya kaçmasını engelleyerek ısınmaya yol açar. Ozon tabakasının kalınlaşması gibi bir durum söz konusu değildir.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9589,7 +9589,7 @@
     "correct_option": "A",
     "explanation": "Ekolojideki sembiyotik ilişki modelleri (mutualizm +/+, kommensalizm +/0, parazitizm +/-, amensalizm -/0) tanımlarının tamamı doğrudur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9608,7 +9608,7 @@
     "correct_option": "B",
     "explanation": "S tipi büyüme eğrisinde denge evresinde çevre direnci (besin kıtlığı, alan daralması, hastalıklar vb.) maksimumdur; popülasyon taşıma kapasitesine ulaşmıştır ve doğum/ölüm oranları eşitlenerek büyüme hızı sıfıra yaklaşmıştır.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9627,7 +9627,7 @@
     "correct_option": "C",
     "explanation": "Ekolojik ayak izi, karbon ayak izi ve su ayak izi tanımlarının üçü de güncel çevre ekolojisi ve MEB müfredatında yer alan uluslararası kabul görmüş doğru tanımlardır.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -9640,7 +9640,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Ortak Özellikleri",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Aşağıdakilerden hangisi tüm canlı organizmaların sahip olduğu ortak özelliklerden biridir?",
     "option_a": "Glikozdan fotosentez ile organik besin sentezleme",
     "option_b": "Doku ve organ düzeyinde organizasyon gösterme",
@@ -9659,7 +9659,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Ortak Özellikleri",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Canlıların iç ortamlarını değişen çevre koşullarına rağmen belirli ve dengeli sınırlar içinde sabit tutma eğilimine ne ad verilir?",
     "option_a": "Adaptasyon",
     "option_b": "Homeostazi",
@@ -9678,7 +9678,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Ortak Özellikleri",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Aşağıdaki metabolik olaylardan hangisi tüm canlı hücrelerde ortak olarak gerçekleşir?",
     "option_a": "Ribozom organelinde polipeptit (protein) sentezi",
     "option_b": "Kloroplastta karbondioksit özümlemesi",
@@ -9697,7 +9697,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Ortak Özellikleri",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Canlılarda gerçekleşen anabolizma ve katabolizma tepkimeleriyle ilgili olarak aşağıdakilerden hangisi yanlıştır?",
     "option_a": "Dehidrasyon sentezleri anabolik reaksiyonlara örnektir.",
     "option_b": "Hücresel solunum organik moleküllerin yıkıldığı bir katabolizma örneğidir.",
@@ -9716,7 +9716,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Ortak Özellikleri",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Canlıların çevreye uyum sağlayarak yaşama ve üreme şansını artıran kalıtsal özellikler kazanmasına ne ad verilir?",
     "option_a": "Modifikasyon",
     "option_b": "Adaptasyon",
@@ -9735,7 +9735,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Ortak Özellikleri",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Aşağıdaki özelliklerden hangisi tek hücreli bir amip ile çok hücreli bir çam ağacında ortak değildir?",
     "option_a": "Glikoliz reaksiyonlarını sitoplazmada gerçekleştirme",
     "option_b": "Fosforilasyon ile ATP üretme ve tüketme",
@@ -9754,7 +9754,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Ortak Özellikleri",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Canlılarda gerçekleşen;\nI. Substrat düzeyinde fosforilasyon ile ATP sentezi\nII. mRNA molekülünün genetik koda uygun olarak üretilmesi\nIII. Peptit bağlarının kurulması sırasında su açığa çıkması\nIV. Fotofosforilasyon ile ışık enerjisinin kimyasal bağ enerjisine çevrilmesi\nolaylarından hangileri yeryüzündeki tüm canlı hücreler tarafından istisnasız gerçekleştirilir?",
     "option_a": "I ve II",
     "option_b": "II ve IV",
@@ -9773,7 +9773,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Ortak Özellikleri",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir bilim insanı mikroskopta incelediği yeni bir tek hücreli organizmanın prokaryot mu yoksa ökaryot mu olduğunu belirlemek istemektedir.\nBuna göre, organizmada aşağıdakilerden hangisinin tespit edilmesi kesinlikle ökaryot olduğuna kanıt oluşturur?",
     "option_a": "Hücre zarının dış kısmında hücre duvarının bulunması",
     "option_b": "Sitoplazmada ribozom organelinin bulunması",
@@ -9792,7 +9792,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Ortak Özellikleri",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Biyolojide 'organizasyon basamakları' atomdan organizmaya kadar hiyerarşik bir sıra izler.\nBuna göre, tek hücreli bir paramesyum için organizasyon basamağının sonlandığı en üst düzey aşağıdakilerden hangisidir?",
     "option_a": "Organel",
     "option_b": "Hücre",
@@ -9811,7 +9811,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Temel Bileşenleri (Organik-İnorganik)",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Aşağıdaki moleküllerden hangisi inorganik bileşikler sınıfına aittir?",
     "option_a": "Glikoz",
     "option_b": "Trigliserit",
@@ -9830,7 +9830,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Temel Bileşenleri (Organik-İnorganik)",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Bitki hücrelerinde depo edilen temel polisakkarit aşağıdakilerden hangisidir?",
     "option_a": "Glikojen",
     "option_b": "Selüloz",
@@ -9849,7 +9849,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Temel Bileşenleri (Organik-İnorganik)",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Proteinlerin yapı birimleri (monomerleri) olan amino asitlerin birbirine bağlanmasını sağlayan kimyasal bağ türü aşağıdakilerden hangisidir?",
     "option_a": "Glikozit bağı",
     "option_b": "Ester bağı",
@@ -9868,7 +9868,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Temel Bileşenleri (Organik-İnorganik)",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir nötr yağ (trigliserit) molekülünün dehidrasyon sentezi sonucunda açığa çıkan su molekülü sayısı ve kurulan ester bağı sayısı aşağıdakilerden hangisinde doğru verilmiştir?",
     "option_a": "1 su, 1 ester bağı",
     "option_b": "2 su, 2 ester bağı",
@@ -9887,7 +9887,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Temel Bileşenleri (Organik-İnorganik)",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Enzimlerin çalışma hızını etkileyen faktörlerle ilgili olarak aşağıdakilerden hangisi yanlıştır?",
     "option_a": "Optimum sıcaklığın çok üzerine çıkıldığında enzimlerin üç boyutlu protein yapısı denatüre olur.",
     "option_b": "Sıcaklık sıfır dereceye indirildiğinde enzimlerin yapısı bozulur ve tekrar ısıtılsa da çalışmaz.",
@@ -9906,7 +9906,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Temel Bileşenleri (Organik-İnorganik)",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "İnsan vücudunda vitaminlerle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
     "option_a": "Sindirilerek kana geçerler.",
     "option_b": "Hücre solunumunda enerji verici substrat olarak kullanılırlar.",
@@ -9925,7 +9925,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Temel Bileşenleri (Organik-İnorganik)",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Eşit miktarda glikoz molekülü içeren nişasta, glikojen ve selüloz polimerlerinin birbirinden farklı özelliklere sahip olmasının temel nedeni aşağıdakilerden hangisidir?",
     "option_a": "İçerdikleri monomerlerin kimyasal yapısının farklı olması",
     "option_b": "Glikoz molekülleri arasındaki glikozit bağlarının bağlanma biçimi ve dallanma derecelerinin farklı olması",
@@ -9944,7 +9944,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Temel Bileşenleri (Organik-İnorganik)",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir deney tüpüne belirli miktarda sükroz, sükraz enzimi ve su konularak optimum sıcaklık ve pH'ta bekletiliyor.\nTepkimenin tamamlanması sürecinde deney tüpündeki maddelerin değişimiyle ilgili aşağıdakilerden hangisi çizilemez?",
     "option_a": "Sükroz miktarının zamanla sıfıra inmesi",
     "option_b": "Serbest enzim miktarının önce azalıp sonra başlangıçtaki seviyesine dönmesi",
@@ -9963,7 +9963,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Temel Bileşenleri (Organik-İnorganik)",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Proteinlerin yapısı yüksek sıcaklık, kuvvetli asit veya baz etkisiyle bozulduğunda (denatürasyon);\nI. Peptit bağlarının kopması\nII. Üç boyutlu üçüncül (tersiyer) yapının bozulması\nIII. Biyolojik aktivitenin kaybedilmesi\ndurumlarından hangileri gerçekleşir?",
     "option_a": "Yalnız I",
     "option_b": "Yalnız II",
@@ -9982,7 +9982,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Teorisi, Organeller ve Madde Geçişleri",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Hücre zarından madde taşınmasında ATP harcanmayan ve moleküllerin çok yoğun ortamdan az yoğun ortama bir taşıyıcı protein yardımıyla geçtiği yöntem aşağıdakilerden hangisidir?",
     "option_a": "Aktif taşıma",
     "option_b": "Kolaylaştırılmış difüzyon",
@@ -10001,7 +10001,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Teorisi, Organeller ve Madde Geçişleri",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Aşağıdaki organellerden hangisi çift katlı zarla çevrilidir?",
     "option_a": "Lizozom",
     "option_b": "Endoplazmik retikulum",
@@ -10020,7 +10020,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Teorisi, Organeller ve Madde Geçişleri",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir bitki hücresi kendisinden daha yoğun (hipertonik) bir ortama bırakıldığında su kaybederek büzülür.\nBu olaya ne ad verilir?",
     "option_a": "Plazmoliz",
     "option_b": "Deplazmoliz",
@@ -10039,7 +10039,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Teorisi, Organeller ve Madde Geçişleri",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Ökaryotik bir hücrede lizozom organelinin işleviyle ilgili olarak aşağıdakilerden hangisi yanlıştır?",
     "option_a": "Hücre içi sindirim enzimlerini içerir.",
     "option_b": "İçerdiği hidrolitik enzimler granüllü endoplazmik retikulumdaki ribozomlarda üretilir.",
@@ -10058,7 +10058,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Teorisi, Organeller ve Madde Geçişleri",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Akıcı mozaik zar modeline göre hücre zarının yapısı incelendiğinde aşağıdakilerden hangisi gözlenmez?",
     "option_a": "Fosfolipitlerin hidrofilik baş kısımlarının iç ve dış yüzeye bakması",
     "option_b": "Fosfolipitlerin hidrofobik kuyruk kısımlarının zarın iç bölgesinde birbirine dönük olması",
@@ -10077,7 +10077,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Teorisi, Organeller ve Madde Geçişleri",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Bitki hücrelerinde turgor basıncının artması durumunda hücrede aşağıdaki değişimlerden hangisi gerçekleşir?",
     "option_a": "Hücre zarı ile hücre çeperi arasındaki mesafe azalır.",
     "option_b": "Emme kuvveti artar.",
@@ -10096,7 +10096,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Teorisi, Organeller ve Madde Geçişleri",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir hayvan hücresinde aktif taşıma sürecinde;\nI. Taşıyıcı proteinlerin görev alması\nII. ATP enerjisinin harcanması\nIII. Maddenin az yoğun ortamdan çok yoğun ortama taşınması\nIV. Hücre zarından koful oluşturularak madde alınması\nolaylarından hangileri kesinlikle gerçekleşir?",
     "option_a": "I ve II",
     "option_b": "II ve IV",
@@ -10115,7 +10115,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Teorisi, Organeller ve Madde Geçişleri",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Mitokondri ve kloroplast organellerinin her ikisi için aşağıdakilerden hangisi ortak bir özellik değildir?",
     "option_a": "Kendilerine ait halkasal DNA ve RNA moleküllerine sahip olma",
     "option_b": "Kendilerine ait 70S ribozomlarda protein sentezleyebilme",
@@ -10134,7 +10134,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Teorisi, Organeller ve Madde Geçişleri",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "U borusu deneyinde yarı geçirgen zar ile ayrılmış iki koldan A koluna %10'luk glikoz ve %5'lik nişasta, B koluna ise saf su konulmuştur.\nYeterli süre beklendikten sonra denge durumunda aşağıdakilerden hangisi gerçekleşir?",
     "option_a": "Nişasta molekülleri B koluna geçerek derişimleri eşitlenir.",
     "option_b": "A kolundaki sıvı seviyesi B kolundaki sıvı seviyesinden daha yüksek olur.",
@@ -10153,7 +10153,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Çeşitliliği ve Sınıflandırılması",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Linnaeus'un ikili adlandırma (binomial) sisteminde *Pinus nigra* (karaçam) tür adındaki ilk sözcük (*Pinus*) canlının hangi sınıflandırma basamağını belirtir?",
     "option_a": "Aile (Familya)",
     "option_b": "Cins (Genus)",
@@ -10172,7 +10172,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Çeşitliliği ve Sınıflandırılması",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Sınıflandırma birimlerinde türden aleme doğru gidildikçe aşağıdaki özelliklerden hangisi artış gösterir?",
     "option_a": "Bireyler arasındaki ortak gen sayısı",
     "option_b": "Protein benzerliği",
@@ -10191,7 +10191,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Çeşitliliği ve Sınıflandırılması",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Aşağıdaki canlı alemlerinden hangisinde bulunan tüm üyeler ökaryot hücre yapısına sahiptir?",
     "option_a": "Mantarlar",
     "option_b": "Arkeler",
@@ -10210,7 +10210,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Çeşitliliği ve Sınıflandırılması",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Omurgalılar şubesinde yer alan aşağıdaki canlı sınıflarından hangisinin tüm üyelerinde vücut sıcaklığı çevreye göre değişmeyen sabit ısılı (sıcakkanlı) olma özelliği görülür?",
     "option_a": "Balıklar",
     "option_b": "İki yaşamlılar (Amfibiler)",
@@ -10229,7 +10229,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Çeşitliliği ve Sınıflandırılması",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Arkeler (Archaea) alemiyle ilgili aşağıdaki özelliklerden hangisi bakterilerden ayırt edilmelerinde kullanılabilir?",
     "option_a": "Halkasal DNA molekülüne sahip olma",
     "option_b": "Tek hücreli ve prokaryot yapıda olma",
@@ -10248,7 +10248,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Çeşitliliği ve Sınıflandırılması",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Aşağıdaki özelliklerden hangisi yalnızca Memeliler (Mammalia) sınıfına özgü olup diğer omurgalılarda görülmez?",
     "option_a": "İç döllenme gerçekleştirme",
     "option_b": "Dört odacıklı kalbe sahip olma",
@@ -10267,7 +10267,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Çeşitliliği ve Sınıflandırılması",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Kökenleri aynı, görevleri benzer veya farklı olabilen organlara homolog organ adı verilir.\nBuna göre, aşağıda verilen organ çiftlerinden hangisi homolog organa örnek gösterilebilir?",
     "option_a": "Kuşun kanadı ile sineğin kanadı",
     "option_b": "İnsanın kolu ile balinanın ön yüzgeci",
@@ -10286,7 +10286,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Çeşitliliği ve Sınıflandırılması",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Aynı takım (ordo) içerisinde yer aldıkları bilinen iki farklı omurgalı canlı türü için aşağıdakilerden hangisi kesinlikle aynıdır?",
     "option_a": "Cinsleri",
     "option_b": "Familyaları",
@@ -10305,7 +10305,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Canlıların Çeşitliliği ve Sınıflandırılması",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Böcekler (Insecta) sınıfına ait canlılarla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
     "option_a": "Açık kan dolaşım sistemine sahiptirler.",
     "option_b": "Boşaltım organı olarak Malpighi tüplerini kullanırlar.",
@@ -10324,7 +10324,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Bölünmeleri (Mitoz ve Mayoz)",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "$2n = 46$ kromozomlu bir insan epitel hücresinin bir mitoz bölünme geçirmesi sonucunda oluşan yeni hücrelerin kromozom sayısı ve oluşan hücre sayısı kaçtır?",
     "option_a": "23 kromozom, 2 hücre",
     "option_b": "46 kromozom, 2 hücre",
@@ -10343,7 +10343,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Bölünmeleri (Mitoz ve Mayoz)",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Mitoz bölünme sürecinde sentromerlerin bölünmesi ve iğ ipliklerinin kısalmasıyla kardeş kromatitlerin zıt kutuplara hareket ettiği evre aşağıdakilerden hangisidir?",
     "option_a": "Profaz",
     "option_b": "Metafaz",
@@ -10362,7 +10362,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Bölünmeleri (Mitoz ve Mayoz)",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Mayoz I bölünmesinin profaz evresinde homolog kromozomların yan yana gelip birbirine sarılması (sinapsis) sonucu oluşan dört kromatitli yapı aşağıdakilerden hangisidir?",
     "option_a": "Sentromer",
     "option_b": "Kinetokor",
@@ -10381,7 +10381,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Bölünmeleri (Mitoz ve Mayoz)",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Bitki hücreleri ile hayvan hücrelerinin mitoz bölünmeleri karşılaştırıldığında aşağıdakilerden hangisi farklılık gösterir?",
     "option_a": "İnterfazda DNA'nın kendini eşlemesi (replikasyon)",
     "option_b": "Metafaz evresinde kromozomların ekvatoral düzlemde dizilmesi",
@@ -10400,7 +10400,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Bölünmeleri (Mitoz ve Mayoz)",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Mayoz bölünmede genetik çeşitliliğin (varyasyonun) ortaya çıkmasını sağlayan iki temel olay aşağıdakilerden hangisinde birlikte verilmiştir?",
     "option_a": "Krossing-over ve homolog kromozomların rastgele kutuplara çekilmesi",
     "option_b": "DNA replikasyonu ve sitokinez",
@@ -10419,7 +10419,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Bölünmeleri (Mitoz ve Mayoz)",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "$2n = 8$ kromozomlu bir üreme ana hücresinin Mayoz I ve Mayoz II bölünmeleri sonucunda oluşan hücrelerin kromozom sayısı sırasıyla aşağıdakilerden hangisidir?",
     "option_a": "Mayoz I sonu: 8, Mayoz II sonu: 4",
     "option_b": "Mayoz I sonu: 4, Mayoz II sonu: 4",
@@ -10438,7 +10438,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Bölünmeleri (Mitoz ve Mayoz)",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir memeli hayvanın somatik bir hücresinde hücre döngüsü sırasında DNA miktarı ölçülmüştür.\n$G_1$ evresindeki DNA miktarı $2x$ olduğuna göre; $S$, Metafaz ve sitokinez sonrası oluşan yavru hücrelerdeki DNA miktarları sırasıyla aşağıdakilerden hangisidir?",
     "option_a": "$2x - 2x - x$",
     "option_b": "$4x - 4x - 2x$",
@@ -10457,7 +10457,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Bölünmeleri (Mitoz ve Mayoz)",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Mayoz bölünme geçirmekte olan bir hücrede aşağıdakilerden hangisinin gerçekleşmesi hücrenin Mayoz II evresinde olduğunu kesin olarak kanıtlar?",
     "option_a": "Kardeş kromatitlerin zıt kutuplara çekilmesi ve kromozomların haploit ($n$) sayıda olması",
     "option_b": "İğ ipliklerinin kinetokorlara bağlanması",
@@ -10476,7 +10476,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Hücre Bölünmeleri (Mitoz ve Mayoz)",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Hücre döngüsünün kontrol noktalarında ($G_1, G_2, M$) gerçekleşen kontrollerle ilgili olarak aşağıdakilerden hangisi yanlıştır?",
     "option_a": "$G_1$ kontrol noktasında hücrenin yeterli büyüklüğe ulaşıp ulaşmadığı ve DNA hasarı denetlenir.",
     "option_b": "$G_2$ kontrol noktasında DNA replikasyonunun hatasız tamamlanıp tamamlanmadığı kontrol edilir.",
@@ -10495,7 +10495,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Kalıtımın Genel İlkeleri ve Soyağaçları",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Heterozigot kahverengi gözlü ($Aa$) iki bireyin çaprazlanması sonucunda mavi gözlü ($aa$) bir çocuklarının olma olasılığı kaçtır?",
     "option_a": "$\\frac{1}{8}$",
     "option_b": "$\\frac{1}{2}$",
@@ -10514,7 +10514,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Kalıtımın Genel İlkeleri ve Soyağaçları",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "İnsanlarda AB0 kan grubu sisteminde alyuvar zarında hem A hem de B antijeni bulunduran bir bireyin genotipi aşağıdakilerden hangisidir?",
     "option_a": "$AA$",
     "option_b": "$BB$",
@@ -10533,7 +10533,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Kalıtımın Genel İlkeleri ve Soyağaçları",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "İnsanlarda kırmızı-yeşil renk körlüğü X kromozomunda çekinik olarak taşınan bir hastalıktır.\nBuna göre, renk körü bir erkeğin genotipi aşağıdakilerden hangisidir?",
     "option_a": "$X^R Y$ (Sağlıklı erkek)",
     "option_b": "$X^R X^r$ (Taşıyıcı kadın)",
@@ -10552,7 +10552,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Kalıtımın Genel İlkeleri ve Soyağaçları",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "$AaBbCc$ genotipine sahip bir bireyde genlerin bağımsız olduğu bilinmektedir.\nBu bireyin $aBc$ genotipinde bir gamet oluşturma olasılığı kaçtır?",
     "option_a": "$\\frac{1}{2}$",
     "option_b": "$\\frac{1}{4}$",
@@ -10571,7 +10571,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Kalıtımın Genel İlkeleri ve Soyağaçları",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir ailede anne taşıyıcı renk körü ($X^R X^r$) ve baba sağlıklı ($X^R Y$)'dir.\nBu ailenin doğacak çocuklarıyla ilgili olarak aşağıdakilerden hangisi doğrudur?",
     "option_a": "Kız çocuklarının tamamı renk körü olur.",
     "option_b": "Kız çocuklarının renk körü olma olasılığı yoktur.",
@@ -10590,7 +10590,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Kalıtımın Genel İlkeleri ve Soyağaçları",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir soyağacında belirli bir özelliği fenotipinde gösteren bireyler taralı olarak verilmiştir. Sağlıklı anne ve babanın taralı (hasta) bir kız çocuğu olduğu görülmektedir.\nBuna göre, bu özellik aşağıdakilerden hangisi ile kalıtılıyor olamaz?",
     "option_a": "Otozomal çekinik",
     "option_b": "X'e bağlı çekinik",
@@ -10609,7 +10609,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Kalıtımın Genel İlkeleri ve Soyağaçları",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Anne ve babanın her ikisinin de $A$ kan grubundan ve Rh pozitif olduğu bir ailede, ilk çocuk $0$ kan grubundan ve Rh negatif ($0$ $\\text{Rh}^-$) doğmuştur.\nBu ailenin ikinci çocuklarının $A$ $\\text{Rh}^+$ kan grubunda bir erkek olma olasılığı kaçtır?",
     "option_a": "$\\frac{9}{64}$",
     "option_b": "$\\frac{9}{32}$",
@@ -10628,7 +10628,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Kalıtımın Genel İlkeleri ve Soyağaçları",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Baskın bir fenotipe sahip olan bireyin genotipinin homozigot ($AA$) mı yoksa heterozigot ($Aa$) mı olduğunu belirlemek amacıyla homozigot çekinik ($aa$) bir bireyle çaprazlanmasına ne ad verilir?",
     "option_a": "Monohibrit çaprazlama",
     "option_b": "Dihibrit çaprazlama",
@@ -10647,7 +10647,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Kalıtımın Genel İlkeleri ve Soyağaçları",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "$KkMmNn$ genotipine sahip bir hücrede $K$ ve $M$ genleri bağlı olup krossing-over gerçekleşmediği bilinmektedir.\nBuna göre, bu hücrenin mayoz bölünmesi sonucunda oluşturabileceği gamet çeşidi sayısı kaçtır?",
     "option_a": "$2$",
     "option_b": "$4$",
@@ -10666,7 +10666,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Bir besin piramidinde üreticilerden son tüketicilere doğru gidildikçe genellikle aşağıdakilerden hangisinde artış gözlenir?",
     "option_a": "Aktarılan enerji miktarı",
     "option_b": "Toplam biyokütle (biyomas)",
@@ -10685,7 +10685,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Aynı türden canlıların belirli bir zamanda ve belirli bir coğrafi alanda oluşturduğu topluluğa ne ad verilir?",
     "option_a": "Komünite",
     "option_b": "Popülasyon",
@@ -10704,7 +10704,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Azot döngüsünde havadaki serbest azotu ($N_2$) bağlayarak bitkilerin kullanabileceği azotlu bileşiklere dönüştüren canlı grubu aşağıdakilerden hangisidir?",
     "option_a": "Kemosentez yapan nitrit bakterileri",
     "option_b": "Denitrifikasyon bakterileri",
@@ -10723,7 +10723,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Sulak alanlara aşırı miktarda azot ve fosforlu gübrelerin karışması sonucu alg patlaması yaşanması, suyun ışık geçirgenliğinin azalması ve oksijensiz kalarak balık ölümlerinin görülmesi olayına ne ad verilir?",
     "option_a": "Erozyon",
     "option_b": "Sera etkisi",
@@ -10742,7 +10742,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "İki canlı arasındaki ortak yaşamda, bir tür bu birliktelikten fayda sağlarken diğer türün bu durumdan ne fayda ne de zarar görmesi (etkilenmemesi) şeklindeki simbiyotik ilişki aşağıdakilerden hangisidir?",
     "option_a": "Mutualizm",
     "option_b": "Kommensalizm",
@@ -10761,7 +10761,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Karbon döngüsü sürecinde atmosferdeki karbondioksit ($CO_2$) miktarını doğrudan azaltan biyolojik olay aşağıdakilerden hangisidir?",
     "option_a": "Oksijenli solunum",
     "option_b": "Fosil yakıtların yanması",
@@ -10780,7 +10780,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir ekosistemde kilit taşı türün ortamdan kaldırılması durumunda aşağıdakilerden hangisinin gerçekleşmesi beklenir?",
     "option_a": "Ekosistemin tür çeşitliliğinde ve yapısında büyük bir bozulma yaşanması",
     "option_b": "Besin piramidindeki tüm trofik düzeylerin biyokütlesinin artması",
@@ -10799,7 +10799,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Ayrıştırıcı (saprofit) organizmaların ekosistemdeki işleviyle ilgili olarak;\nI. Hücre dışına sindirim enzimleri salgılayarak organik atıkları hidroliz ederler.\nII. İnorganik maddeleri organik besinlere dönüştürerek ototrof beslenirler.\nIII. Azot döngüsünde amonyak ($NH_3$) oluşumunu sağlarlar.\nIV. Besin piramidinin yalnızca en alt basamağında bulunurlar.\nifadelerinden hangileri doğrudur?",
     "option_a": "I ve II",
     "option_b": "I ve III",
@@ -10818,7 +10818,7 @@
     "subject_name": "Biyoloji",
     "topic_name": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Küresel ısınmaya yol açan sera gazları atmosferde birikerek yer kabuğundan yansıyan ışınların uzaya kaçmasını engeller.\nAşağıdakilerden hangisi doğrudan bir sera gazı değildir?",
     "option_a": "Karbondioksit ($CO_2$)",
     "option_b": "Metan ($CH_4$)",
@@ -10843,7 +10843,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Ortak Özellikleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -10862,7 +10862,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Ortak Özellikleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -10881,7 +10881,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Ortak Özellikleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -10900,7 +10900,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Ortak Özellikleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -10919,7 +10919,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Ortak Özellikleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -10938,7 +10938,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Ortak Özellikleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -10957,7 +10957,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Ortak Özellikleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -10976,7 +10976,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Ortak Özellikleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -10995,7 +10995,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Ortak Özellikleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11014,7 +11014,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Temel Bileşenleri (Organik-İnorganik)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11033,7 +11033,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Temel Bileşenleri (Organik-İnorganik)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11052,7 +11052,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Temel Bileşenleri (Organik-İnorganik)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11071,7 +11071,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Temel Bileşenleri (Organik-İnorganik)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11090,7 +11090,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Temel Bileşenleri (Organik-İnorganik)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11109,7 +11109,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Temel Bileşenleri (Organik-İnorganik)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11128,7 +11128,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Temel Bileşenleri (Organik-İnorganik)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11147,7 +11147,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Temel Bileşenleri (Organik-İnorganik)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11166,7 +11166,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Temel Bileşenleri (Organik-İnorganik)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11185,7 +11185,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Teorisi, Organeller ve Madde Geçişleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11204,7 +11204,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Teorisi, Organeller ve Madde Geçişleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11223,7 +11223,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Teorisi, Organeller ve Madde Geçişleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11242,7 +11242,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Teorisi, Organeller ve Madde Geçişleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11261,7 +11261,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Teorisi, Organeller ve Madde Geçişleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11280,7 +11280,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Teorisi, Organeller ve Madde Geçişleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11299,7 +11299,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Teorisi, Organeller ve Madde Geçişleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11318,7 +11318,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Teorisi, Organeller ve Madde Geçişleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11337,7 +11337,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Teorisi, Organeller ve Madde Geçişleri' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11356,7 +11356,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Çeşitliliği ve Sınıflandırılması' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11375,7 +11375,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Çeşitliliği ve Sınıflandırılması' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11394,7 +11394,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Çeşitliliği ve Sınıflandırılması' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11413,7 +11413,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Çeşitliliği ve Sınıflandırılması' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11432,7 +11432,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Çeşitliliği ve Sınıflandırılması' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11451,7 +11451,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Çeşitliliği ve Sınıflandırılması' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11470,7 +11470,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Çeşitliliği ve Sınıflandırılması' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11489,7 +11489,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Çeşitliliği ve Sınıflandırılması' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11508,7 +11508,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Canlıların Çeşitliliği ve Sınıflandırılması' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11527,7 +11527,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11546,7 +11546,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11565,7 +11565,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11584,7 +11584,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11603,7 +11603,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11622,7 +11622,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11641,7 +11641,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11660,7 +11660,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11679,7 +11679,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11698,7 +11698,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Kalıtımın Genel İlkeleri ve Soyağaçları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11717,7 +11717,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Kalıtımın Genel İlkeleri ve Soyağaçları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11736,7 +11736,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Kalıtımın Genel İlkeleri ve Soyağaçları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11755,7 +11755,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Kalıtımın Genel İlkeleri ve Soyağaçları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11774,7 +11774,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Kalıtımın Genel İlkeleri ve Soyağaçları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11793,7 +11793,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Kalıtımın Genel İlkeleri ve Soyağaçları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11812,7 +11812,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Kalıtımın Genel İlkeleri ve Soyağaçları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11831,7 +11831,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Kalıtımın Genel İlkeleri ve Soyağaçları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11850,7 +11850,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Kalıtımın Genel İlkeleri ve Soyağaçları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11869,7 +11869,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11888,7 +11888,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; E seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11907,7 +11907,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11926,7 +11926,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; A seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11945,7 +11945,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11964,7 +11964,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -11983,7 +11983,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; C seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12002,7 +12002,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; D seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12021,7 +12021,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Biyolojik Değerlendirme: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusundaki hücresel mekanizma ve homeostazi süreçleri değerlendirildiğinde; B seçeneğindeki önermeler canlı sistemlerin temel prensiplerini doğrulamaktadır. Biyolojik sistemlerde enzim-substrat dengesi ve adaptasyon şartları göz önüne alındığında doğru yanıt B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12040,7 +12040,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Yaşam Bilimi Biyoloji ve Canlıların Ortak Özellikleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12059,7 +12059,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Yaşam Bilimi Biyoloji ve Canlıların Ortak Özellikleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12078,7 +12078,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Yaşam Bilimi Biyoloji ve Canlıların Ortak Özellikleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12097,7 +12097,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Yaşam Bilimi Biyoloji ve Canlıların Ortak Özellikleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12116,7 +12116,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Yaşam Bilimi Biyoloji ve Canlıların Ortak Özellikleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12135,7 +12135,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Yaşam Bilimi Biyoloji ve Canlıların Ortak Özellikleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12154,7 +12154,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Yaşam Bilimi Biyoloji ve Canlıların Ortak Özellikleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12173,7 +12173,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Yaşam Bilimi Biyoloji ve Canlıların Ortak Özellikleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12192,7 +12192,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Yaşam Bilimi Biyoloji ve Canlıların Ortak Özellikleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12211,7 +12211,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre ve Organelleri, Hücre Zarından Madde Geçişleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12230,7 +12230,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre ve Organelleri, Hücre Zarından Madde Geçişleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12249,7 +12249,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre ve Organelleri, Hücre Zarından Madde Geçişleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12268,7 +12268,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre ve Organelleri, Hücre Zarından Madde Geçişleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12287,7 +12287,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre ve Organelleri, Hücre Zarından Madde Geçişleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12306,7 +12306,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre ve Organelleri, Hücre Zarından Madde Geçişleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12325,7 +12325,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre ve Organelleri, Hücre Zarından Madde Geçişleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12344,7 +12344,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre ve Organelleri, Hücre Zarından Madde Geçişleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12363,7 +12363,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre ve Organelleri, Hücre Zarından Madde Geçişleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12382,7 +12382,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Canlılar Dünyası ve Sınıflandırma İlkeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12401,7 +12401,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Canlılar Dünyası ve Sınıflandırma İlkeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12420,7 +12420,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Canlılar Dünyası ve Sınıflandırma İlkeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12439,7 +12439,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Canlılar Dünyası ve Sınıflandırma İlkeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12458,7 +12458,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Canlılar Dünyası ve Sınıflandırma İlkeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12477,7 +12477,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Canlılar Dünyası ve Sınıflandırma İlkeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12496,7 +12496,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Canlılar Dünyası ve Sınıflandırma İlkeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12515,7 +12515,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Canlılar Dünyası ve Sınıflandırma İlkeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12534,7 +12534,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Canlılar Dünyası ve Sınıflandırma İlkeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12553,7 +12553,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12572,7 +12572,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12591,7 +12591,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12610,7 +12610,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12629,7 +12629,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12648,7 +12648,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12667,7 +12667,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12686,7 +12686,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12705,7 +12705,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Bölünmeleri (Mitoz ve Mayoz)' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12724,7 +12724,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Kalıtımın Genel Esasları ve Genetik' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12743,7 +12743,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Kalıtımın Genel Esasları ve Genetik' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12762,7 +12762,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Kalıtımın Genel Esasları ve Genetik' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12781,7 +12781,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Kalıtımın Genel Esasları ve Genetik' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12800,7 +12800,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Kalıtımın Genel Esasları ve Genetik' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12819,7 +12819,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Kalıtımın Genel Esasları ve Genetik' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12838,7 +12838,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Kalıtımın Genel Esasları ve Genetik' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12857,7 +12857,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Kalıtımın Genel Esasları ve Genetik' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12876,7 +12876,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Kalıtımın Genel Esasları ve Genetik' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12895,7 +12895,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12914,7 +12914,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12933,7 +12933,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12952,7 +12952,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12971,7 +12971,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -12990,7 +12990,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13009,7 +13009,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13028,7 +13028,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13047,7 +13047,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Ekosistem Ekolojisi ve Güncel Çevre Sorunları' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13066,7 +13066,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Teorisi ve Mikroskop İncelemeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13085,7 +13085,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Teorisi ve Mikroskop İncelemeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13104,7 +13104,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Teorisi ve Mikroskop İncelemeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13123,7 +13123,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Teorisi ve Mikroskop İncelemeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13142,7 +13142,7 @@
     "correct_option": "A",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Teorisi ve Mikroskop İncelemeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; A seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13161,7 +13161,7 @@
     "correct_option": "B",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Teorisi ve Mikroskop İncelemeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; B seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13180,7 +13180,7 @@
     "correct_option": "C",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Teorisi ve Mikroskop İncelemeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; C seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13199,7 +13199,7 @@
     "correct_option": "D",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Teorisi ve Mikroskop İncelemeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; D seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1
@@ -13218,7 +13218,7 @@
     "correct_option": "E",
     "explanation": "Biyolojik Değerlendirme ve Çözüm: 'Hücre Teorisi ve Mikroskop İncelemeleri' konusunda hücre, kalıtım veya ekosistem dinamikleri ele alındığında; E seçeneğindeki ifade biyoloji literatürüne ve MEB kazanımlarına tam olarak uygundur. Çeldirici seçeneklerde ise farklı organel veya canlı gruplarına ait yanıltıcı özellikler verilmiştir. Bu sebeple sorunun doğru yanıtı E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 6,
     "subject_name": "Biyoloji",
     "version": 1

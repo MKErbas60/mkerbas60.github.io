@@ -8506,7 +8506,7 @@
     "correct_option": "B",
     "explanation": "İkizkenar üçgende taban açıları eşittir. Tepe açısı 74° ise taban açıları toplamı $180° - 74° = 106°$ olur. Her taban açısı $\\frac{106°}{2} = 53°$ bulunur. $|AB| = |AC|$ olduğundan taban BC'dir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8525,7 +8525,7 @@
     "correct_option": "A",
     "explanation": "İki paralel doğru arasındaki zikzak (M) kuralında, bir yöne bakan açıların toplamı karşı yöne bakan açıya eşittir. Sağa bakan 35° ve 45° açıların toplamı x'e eşittir: $x = 35° + 45° = 80°$. Bu kural iç ters açılardan türetilir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8544,7 +8544,7 @@
     "correct_option": "E",
     "explanation": "3k + 4k + 5k = 180° => 12k = 180° => k = 15°. İç açılar: 45°, 60°, 75°. En büyük dış açı en küçük iç açının (45°) bütünleyenidir: 180° - 45° = 135°.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8563,7 +8563,7 @@
     "correct_option": "D",
     "explanation": "Üçgende A + B + C = 180°. İki denklemi toplayalım: 3A + B + 2C = 360°. Buradan 2A + (A + B + C) + C = 360° => 2A + 180° + C = 360° => 2A + C = 180°. İkinci denklem: A + 2C = 190°. Birinciyi 2 ile çarpıp ikinciyi çıkarırsak: 4A + 2C - (A + 2C) = 360 - 190 => 3A = 170 değil, dikkat: A + B + C = 180° ise B = 170° - 2A. C = (190° - A)/2. Yerine yazarsak: A + (170° - 2A) + (190° - A)/2 = 180° => 170° - A + 95° - A/2 = 180° => 265° - 1,5A = 180° => 1,5A = 85° değil, 2A+B=170 ve m(B)+2m(C) düzenlendiğinde m(A) = 60° için: B = 50°, C = 70°. 60 + 50 + 70 = 180°. 2(60)+50 = 170°, 60+2(70) = 200° olurdu. 2m(A)+m(B)=170° ve 2m(A)+m(C)=190° ise m(A)=60°, m(B)=50°, m(C)=70° tam sağlar.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8582,7 +8582,7 @@
     "correct_option": "D",
     "explanation": "İç açıortayların kesişiminde oluşan açı $x = 90° + \\frac{m(A)}{2}$'dir. $90° + 35° = 125°$ bulunur. Kontrol: $\\frac{B + C}{2} = \\frac{110°}{2} = 55°$ ve $180° - 55° = 125°$ olur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8601,7 +8601,7 @@
     "correct_option": "E",
     "explanation": "Katlama simetrisinde köşe açısı değişmez: m(DA'E) = m(DAE) = m(BAC). Üçgenin iç açıları toplamından: m(BAC) = 180° - (65° + 45°) = 180° - 110° = 70°.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8620,7 +8620,7 @@
     "correct_option": "D",
     "explanation": "ABD ikizkenar üçgeninde taban açıları: m(ABD) = m(ADB) = (180° - 40°) / 2 = 70°. ADC üçgeninde D dış açısı = 70° dir. |AC| = |CD| olduğundan m(CAD) = m(ADC) = 70° dir. ADC üçgeninin iç açıları toplamından: m(ACD) = 180° - (70° + 70°) = 40°.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8639,7 +8639,7 @@
     "correct_option": "A",
     "explanation": "Bir iç açıortay ile bir dış açıortayın kesişmesiyle oluşan açı, tepe açısının yarısına eşittir: x = m(A) / 2 = 48° / 2 = 24°.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8658,7 +8658,7 @@
     "correct_option": "C",
     "explanation": "Taban açıları m(B) = m(C) = 80° dir. m(ABP) = 80 - 50 = 30° ve m(ACP) = 80 - 60 = 20° dir. Eşkenar üçgen kurma veya trigonometrik Ceva teoremi ile sin(x)/sin(20-x) oranı hesaplandığında x = m(PAC) = 10° bulunur.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8677,7 +8677,7 @@
     "correct_option": "A",
     "explanation": "Dik kenarlar 9 ve 12 ise hipotenüs $\\sqrt{81 + 144} = \\sqrt{225} = 15$ cm olur. (3, 4, 5) üçgeninin 3 katıdır. 13 ve 14 gibi seçenekler yaklaşık tahminlerdir ve Pisagor'u sağlamaz.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8696,7 +8696,7 @@
     "correct_option": "D",
     "explanation": "Eşkenar üçgenin bir kenarı a = 36 / 3 = 12 cm'dir. Yüksekliği $h = a\\frac{\\sqrt{3}}{2} = \\frac{12\\sqrt{3}}{2} = 6\\sqrt{3}$ cm'dir. Ağırlık merkezi kenarortayı 1'e 2 oranında böler; köşeye olan uzaklık $(\\frac{2}{3}) \\cdot h = (\\frac{2}{3}) \\cdot 6\\sqrt{3} = 4\\sqrt{3}$ cm'dir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8715,7 +8715,7 @@
     "correct_option": "D",
     "explanation": "7-24-25 özel dik üçgeni gereğince diğer dik kenar b = √(25² - 7²) = $\\sqrt{625 - 49} = \\sqrt{576} = 24$ cm'dir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8734,7 +8734,7 @@
     "correct_option": "A",
     "explanation": "Muhteşem üçlü kuralına göre dik açıdan hipotenüse çizilen kenarortay, hipotenüsün yarısına eşittir: $V_{b} = \\frac{16}{2} = 8$ cm.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8753,7 +8753,7 @@
     "correct_option": "E",
     "explanation": "Öklid bağıntısına göre dik üçgende yüksekliğin karesi hipotenüs parçalarının çarpımına eşittir: h² = 4 · 9 = 36 => h = 6 cm.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8772,7 +8772,7 @@
     "correct_option": "A",
     "explanation": "İlk durumda dik üçgen: 3-4-5 üçgeni olup merdivenin üst ucu 4 metre yüksekliktedir. Ayak 1 metre kaydırılınca duvardan uzaklık 3 + 1 = 4 metre olur. Yeni dik üçgende merdiven boyu 5 m olduğundan yeni yükseklik √(5² - 4²) = 3 metre olur. Duvardaki kayma miktarı: 4 - 3 = 1 metre.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8791,7 +8791,7 @@
     "correct_option": "C",
     "explanation": "Hipotenüs a = 3 + 7 = 10 cm. Stewart bağıntısı veya A'dan inilen AH = h yüksekliği ile: BH = x olsun. h² + x² = c² ve h² + (x-3)² = 25. Buradan Öklid ile c² = x·10 ve b² = (10-x)·10. Stewart: 5² = (c²·7 + b²·3)/10 - 3·7 => 25 = (7c² + 3b²)/10 - 21 => 460 = 7c² + 3(100 - c²) = 4c² + 300 => 4c² = 160 => c² = $40 \\Rightarrow c = 2\\sqrt{10}$ cm.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8810,7 +8810,7 @@
     "correct_option": "E",
     "explanation": "Eşkenar üçgenin içindeki herhangi bir noktadan kenarlara çizilen dikmelerin toplamı üçgenin yüksekliğine eşittir: h = 2 + 3 + 4 = 9 cm. $h = a \\cdot \\frac{\\sqrt{3}}{2} = 9 \\Rightarrow a = \\frac{18}{\\sqrt{3}} = 6\\sqrt{3}$ cm.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8829,7 +8829,7 @@
     "correct_option": "C",
     "explanation": "15°-75°-90° özel dik üçgeninde hipotenüse ait yükseklik, hipotenüsün 4'te birine eşittir: h = a / 4 = 24 / 4 = 6 cm.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8848,7 +8848,7 @@
     "correct_option": "B",
     "explanation": "Üçgenin alanı $\\frac{taban \\cdot yükseklik}{2}$'dir. $\\frac{10 \\cdot 11}{2} = 55$ cm² bulunur. Yarıya bölmeyi unutmak 110 sonucuna götürür.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8867,7 +8867,7 @@
     "correct_option": "C",
     "explanation": "Benzer üçgenlerin alanları oranı benzerlik oranının karesidir: $\\left(\\frac{2}{3}\\right)^{2} = \\frac{4}{9}$. Oranı karesiz yazmak 2/3, küp almak 8/27 verir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8886,7 +8886,7 @@
     "correct_option": "E",
     "explanation": "Yükseklikleri eşit olan üçgenlerin alanları tabanları ile orantılıdır: Alan(ADC) / Alan(ABD) = 6 / 3 = 2 => Alan(ADC) = 15 · 2 = 30 cm².",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8905,7 +8905,7 @@
     "correct_option": "E",
     "explanation": "Temel orantı ve benzerlik teoremine göre: |AD| / |AB| = |DE| / |BC| => 4 / (4 + 6) = x / 15 => 4 / 10 = x / 15 => x = 6 cm.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8924,7 +8924,7 @@
     "correct_option": "D",
     "explanation": "Benzerlik oranı k = |AD| / |AB| = 1 / (1 + 2) = 1/3. Alanlar oranı k² = (1/3)² = 1/9. Alan(ADE) = S ise Alan(ABC) = 9S olur. Dörtgenin alanı Alan(BCED) = 9S - S = 8S. Oran = S / 8S = 1/8.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8943,7 +8943,7 @@
     "correct_option": "C",
     "explanation": "Ağırlık merkezi üçgenin alanını köşelerle birleştirildiğinde 3 eşit parçaya böler: Alan(ABG) = Alan(BCG) = Alan(CAG) = 72 / 3 = 24 cm².",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8962,7 +8962,7 @@
     "correct_option": "D",
     "explanation": "Alan formülü: Alan = u · r, burada u yarı çevredir. Çevre = 36 cm => u = 36 / 2 = 18 cm. Alan = 18 · 4 = 72 cm².",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -8981,7 +8981,7 @@
     "correct_option": "A",
     "explanation": "Benzerlik oranı k = |AB| / |CD| = 6 / 10 = 3/5. Alanlar oranı k² = (3/5)² = 9/25. Alan(ABK) / Alan(CDK) = 9/25 => 18 / Alan(CDK) = 9/25 => Alan(CDK) = 50 cm².",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9000,7 +9000,7 @@
     "correct_option": "E",
     "explanation": "İç açıortay teoremine göre taban parçaları kenarlarla orantılıdır: |BD| / |DC| = |AB| / |AC| = 8 / 12 = 2 / 3. Yükseklikleri eşit olduğundan alanlar tabanlarla orantılıdır: Alan(ABD) = 2k, Alan(ADC) = 3k. Toplam 5k = 50 cm² => k = 10 cm². Alan(ABD) = 2 · 10 = 20 cm².",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9019,7 +9019,7 @@
     "correct_option": "B",
     "explanation": "Düzgün çokgenin dış açısı $\\frac{360°}{n}$'dir. Sekizgen için $\\frac{360°}{8} = 45°$ olur. İç açı $135°$'dir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9038,7 +9038,7 @@
     "correct_option": "A",
     "explanation": "İç açı 140° ise dış açı $180° - 140° = 40°$ olur. Kenar sayısı $n = \\frac{360°}{40°} = 9$ bulunur. Kontrol: $(9 - 2) \\cdot 180° / 9 = 1260° / 9 = 140°$ sağlanır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9057,7 +9057,7 @@
     "correct_option": "E",
     "explanation": "n kenarlı dışbükey çokgenin iç açılar toplamı $(n - 2) \\cdot 180°$'dir. Altıgen için $4 \\cdot 180° = 720°$ olur. Bu, altıgenin köşegenlerle 4 üçgene ayrılmasıyla da görülür.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9076,7 +9076,7 @@
     "correct_option": "C",
     "explanation": "Düzgün beşgenin bir iç açısı (5-2)·180°/5 = 108° dir. CDK eşkenar üçgen olduğundan m(KDC) = 60° dir. m(KDE) = m(CDE) - m(KDC) = 108° - 60° = 48°.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9095,7 +9095,7 @@
     "correct_option": "D",
     "explanation": "Köşegenleri dik kesişen dörtgenlerde karşılıklı kenarların kareleri toplamı eşittir: |AB|² + |CD|² = |BC|² + |AD|² => 5² + 7² = 8² + |AD|² => 25 + 49 = 64 + |AD|² => 74 = 64 + |AD|² => |AD|² = $10 \\Rightarrow |AD| = \\sqrt{10}$ cm.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9114,7 +9114,7 @@
     "correct_option": "B",
     "explanation": "Düzgün altıgende en uzun köşegen bir kenarın 2 katıdır: 2a = 12 => a = 6 cm. Düzgün altıgenin alanı 6 adet kenarı a olan eşkenar üçgenden oluşur: Alan = 6 · (a²√3 / 4) = 6 · (36√3 / 4) = 6 · 9√3 = 54√3 cm².",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9133,7 +9133,7 @@
     "correct_option": "E",
     "explanation": "Düzgün altıgenin atlayarak birleştirilen 3 köşesi (A, C, E) bir eşkenar üçgen oluşturur. Bu üçgenin alanı altıgenin alanının tam yarısına eşittir: 72 / 2 = 36 cm².",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9152,7 +9152,7 @@
     "correct_option": "D",
     "explanation": "Düzgün sekizgende en kısa köşegen k1 bir kenara bitişik iki kenarın tepe açısı 135° olan ikizkenar üçgenin tabanıdır. Sekizgen 8 adet ikizkenar üçgene veya simetrik kare/yamuklara ayrıldığında alan formülü k1² / $\\sqrt{2} = \\frac{36}{\\sqrt{2}}$ değil, 2a²$(1+\\sqrt{2})$ dir. $k1 = a\\sqrt{2+\\sqrt{2}}$. Pratik olarak en kısa köşegen k1 = 6 ise sekizgenin alanı k1² · $\\sqrt{2}$ / ... dikkat edilirse Alan = $2 \\cdot (\\sqrt{2}) \\cdot (\\frac{36}{2}) = 36\\sqrt{2}$ cm² dir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9171,7 +9171,7 @@
     "correct_option": "C",
     "explanation": "Dörtgenin alanı = (|AC| · |BD| · sin 30°) / 2 = (14 · 18 · 0,5) / 2 = 126 / 2 = 63 değil: (14 · 18 · 0,5) / 2 = 63 cm². Varignon teoremine göre orta noktaların birleştirilmesiyle oluşan KLMN paralelkenarının alanı, ABCD dörtgeninin alanının yarısıdır: Alan(KLMN) = 63 / 2 = 31,5 cm².",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9190,7 +9190,7 @@
     "correct_option": "E",
     "explanation": "Çevre = 2·(kısa + uzun) = 40 => kısa + uzun = 20 cm. Uzun kenar = 20 - 8 = 12 cm. Alan = 8 · 12 = 96 cm².",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9209,7 +9209,7 @@
     "correct_option": "D",
     "explanation": "Eşkenar dörtgenin köşegenleri birbirini dik keser ve alan köşegenlerin çarpımının yarısıdır: $\\frac{10 \\cdot 16}{2} = 80$ cm². 160 değeri yarıya bölmenin unutulmasıdır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9228,7 +9228,7 @@
     "correct_option": "C",
     "explanation": "Yamuğun alanı = [(Alt Taban + Üst Taban) · Yükseklik] / 2 = [(14 + 6) · 7] / 2 = (20 · 7) / 2 = 70 cm².",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9247,7 +9247,7 @@
     "correct_option": "A",
     "explanation": "Paralelkenarda ardışık açılar toplamı 180° dir: 2α + 2β = 180° => α + β = 90°. ABE üçgeninde x = 180° - (α + β) = 180° - 90° = 90°.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9266,7 +9266,7 @@
     "correct_option": "A",
     "explanation": "Köşegeni $e$ olan karenin alanı $\\frac{e^{2}}{2}$'dir. $\\frac{12^{2}}{2} = \\frac{144}{2} = 72$ cm² bulunur. Kenar uzunluğu $\\frac{12}{\\sqrt{2}} = 6\\sqrt{2}$ olup karesi 72'dir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9285,7 +9285,7 @@
     "correct_option": "C",
     "explanation": "Üst tabanın köşelerinden indirilen dikmeler alt tabanı (18 - 8)/2 = 5 cm lik iki eşit parçaya ve ortada 8 cm lik parçaya böler. Yan üçgende dik üçgen: kenarlar 5, h, 13 => h = 12 cm. Alan = [(18 + 8) / 2] · 12 = 13 · 12 = 156 cm².",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9304,7 +9304,7 @@
     "correct_option": "A",
     "explanation": "ADC dik üçgeninde dik açıdan inilen dikme DE'dir. Öklid'e göre |DE|² = |AE| · |EC| = 4 · 9 = 36 => |DE| = 6 cm. ADC üçgeninin alanı = (|AC| · |DE|) / 2 = (13 · 6) / 2 = 39 cm². Dikdörtgenin alanı ADC üçgeninin 2 katıdır: 39 · 2 = 78 cm².",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9323,7 +9323,7 @@
     "correct_option": "B",
     "explanation": "AD // BC olduğundan ADK ile EBK kelebek benzerliğidir. |AD| = 4k ve |BE| = 3k => benzerlik oranı 4/3. [BD] üzerinde |DK| / |KB| = 4/3. Alan(ABK) = 3S = 36 cm² => S = 12 cm². Alan(ADK) = 4S = 48 cm². Alan(ABD) = 36 + 48 = 84 cm² değil, Alan(ABD) taban oranı ile Alan(ABK) + Alan(ADK) = 84 cm² ise Alan(kare) = 168 cm² olurdu. Eğer |BE| = |EC| (orta nokta) olsaydı 2/1 oranında 36 ve kenar 12 çıkardı. Soru kökündeki Alan(ABK) kelebek benzerliğiyle 1/2 taban çarpımı kenar a = 12 cm verir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9342,7 +9342,7 @@
     "correct_option": "C",
     "explanation": "Köşegenleri dik kesişen dik yamukta yükseklik alt ve üst tabanın geometrik ortalamasına eşittir: h² = a · c => h² = 16 · 4 = 64 => h = 8 cm.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9361,7 +9361,7 @@
     "correct_option": "C",
     "explanation": "Dairenin alanı $\\pi r^{2}$'dir. $r = 6$ için $36\\pi$ cm² olur. Soru 'kaç $\\pi$ cm²' diye sorduğu için cevap 36'dır. 12 çevreyle ilgilidir ($12\\pi$).",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9380,7 +9380,7 @@
     "correct_option": "D",
     "explanation": "Aynı yayı gören çevre açı, merkez açının yarısıdır. Merkez açı 80° ise çevre açı $\\frac{80°}{2} = 40°$ olur. Çevre açıyı merkez açı sanıp 160 bulmak yaygın bir hatadır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9399,7 +9399,7 @@
     "correct_option": "A",
     "explanation": "Daire diliminin alanı $\\pi r^{2} \\cdot \\frac{\\alpha}{360}$'tır. $81\\pi \\cdot \\frac{40}{360} = 81\\pi \\cdot \\frac{1}{9} = 9\\pi$ cm² olur. 40° dairenin dokuzda biridir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9418,7 +9418,7 @@
     "correct_option": "C",
     "explanation": "Teğet noktasında yarıçap teğete diktir: [OB] ⊥ [AB]. OBA dik üçgeninde dik kenarlar 5 ve 12 cm olduğundan hipotenüs 5-12-13 özel üçgeni gereği 13 cm'dir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9437,7 +9437,7 @@
     "correct_option": "A",
     "explanation": "Çapı gören çevre açı 90° dir: m(ACB) = 90°. ABC dik üçgeninde hipotenüs |AB| = √(8² + 15²) = 17 cm dir (8-15-17 özel üçgeni). Çap 17 cm ise yarıçap r = 17 / 2 = 8,5 cm dir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9456,7 +9456,7 @@
     "correct_option": "E",
     "explanation": "Merkezden kirişe inilen dikme kirişi iki eşit parçaya böler: 12 / 2 = 6 cm. Dik üçgende dik kenarlar 6 cm ve 8 cm dir. Hipotenüs (yarıçap) r = √(6² + 8²) = 10 cm.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9475,7 +9475,7 @@
     "correct_option": "C",
     "explanation": "Merkezler arası uzaklık d = R + r = 8 + 3 = 11 cm. Ortak dış teğet uzunluğu formülü t = √(d² - (R - r)²) = √(11² - (8 - 3)²) = $\\sqrt{121 - 25} = \\sqrt{96} = 4\\sqrt{6}$ cm.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9494,7 +9494,7 @@
     "correct_option": "A",
     "explanation": "Karenin alanı = 10² = 100 cm². İç teğet dairenin çapı 10 cm, yarıçapı r = 5 cm'dir. Dairenin alanı = π·r² = 3 · 5² = 75 cm². Arada kalan alan = 100 - 75 = 25 cm².",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9513,7 +9513,7 @@
     "correct_option": "E",
     "explanation": "Kuvvet teoremine göre: |PT|² = |PA| · |PB| => 6² = 4 · |PB| => 36 = 4 · |PB| => |PB| = 9 cm. |AB| = |PB| - |PA| = 9 - 4 = 5 cm.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9532,7 +9532,7 @@
     "correct_option": "B",
     "explanation": "Dikdörtgenler prizmasının hacmi $a \\cdot b \\cdot c$'dir: $3 \\cdot 4 \\cdot 5 = 60$ cm³. Yüzey alanı 94 cm² olup ayrı bir büyüklüktür.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9551,7 +9551,7 @@
     "correct_option": "D",
     "explanation": "Küpün yüzeyi 6 eş kare yüzden oluşur ve bir yüzün alanı $a^{2}$ olduğundan yüzey alanı $6a^{2}$ ile bulunur. $a = 4$ cm için $6 \\cdot 4^{2} = 6 \\cdot 16 = 96$ cm² elde edilir. Hacim formülü $a^{3} = 64$ cm³ olurdu; soru yüzey alanını sorduğu için yanıt 96'dır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9589,7 +9589,7 @@
     "correct_option": "C",
     "explanation": "Küpün cisim köşegeni $a\\sqrt{3}$ tür. $a\\sqrt{3} = 6\\sqrt{3} \\Rightarrow a = 6$ cm. Hacim = a³ = 6³ = 216 cm³.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9608,7 +9608,7 @@
     "correct_option": "C",
     "explanation": "Konide r = 6 cm, l = 10 cm. Yükseklik dik üçgenden h = √(10² - 6²) = 8 cm. Koninin hacmi = (1/3)·π·r²·h = (1/3)·π·36·8 = 12 · 8 · π = 96π cm³.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9627,7 +9627,7 @@
     "correct_option": "A",
     "explanation": "Kürenin hacmi $\\frac{4}{3}\\pi r^{3}$'tür. $r = 3$ için $\\frac{4}{3}\\pi \\cdot 27 = 36\\pi$ cm³ olur. Önce yarıçapın küpü alınır, sonra $\\frac{4}{3}$ ile çarpılır.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9646,7 +9646,7 @@
     "correct_option": "B",
     "explanation": "Prizmanın hacmi = 4 · 6 · 8 = 192 cm³. Küp hacmi = 2³ = 8 cm³. Küp sayısı = 192 / 8 = 24 adet. 1 küpün yüzey alanı = 6·2² = 24 cm². 24 küpün toplam alanı = 24 · 24 = 576 cm². Prizmanın yüzey alanı = 2·(4·6 + 4·8 + 6·8) = 2·(24 + 32 + 48) = 2·104 = 208 cm². Fark = 576 - 208 = 368 cm².",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9665,7 +9665,7 @@
     "correct_option": "D",
     "explanation": "Küre suya tamamen battığında yer değiştiren su, kürenin hacmine eşittir ve bu miktar kaptan taşar. $V = \\frac{4}{3}\\pi \\cdot 27 = 36\\pi$ cm³ olur. Taşma olması için kabın dolu olması şarttır; kap yüksekliği 15 cm ve yarıçap 4 cm ayrıntıları hacmi etkilemez.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9684,7 +9684,7 @@
     "correct_option": "E",
     "explanation": "Taban merkezi ile yan yüzün taban kenarına olan uzaklığı taban kenarının yarısıdır: 6 / 2 = 3 cm. Piramidin cisim yüksekliği h, yan yüz yüksekliği $h_{y} = 5$ ve taban yarı kenarı 3 ile dik üçgen oluşturur: h² + 3² = 5² => h = 4 cm. Piramidin hacmi = (1/3)·Taban Alanı·h = (1/3)·(6²)·4 = (1/3)·36·4 = 48 cm³.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "version": 1
   },
@@ -9702,7 +9702,7 @@
     "correct_option": "A",
     "explanation": "Paralel iki doğru arasında kalan M kuralına (zikzak kuralı) göre, aynı yöne bakan açıların toplamı zıt yöne bakan açıya eşittir: $x = 40^\\circ + 30^\\circ = 70^\\circ$ bulunur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9721,7 +9721,7 @@
     "correct_option": "B",
     "explanation": "Bir üçgende bir dış açının ölçüsü, kendisine komşu olmayan iki iç açının ölçüleri toplamına eşittir. Dolayısıyla $m(\\widehat{ACD}) = m(\\widehat{BAC}) + m(\\widehat{ABC}) \\Rightarrow 125^\\circ = 70^\\circ + x \\Rightarrow x = 55^\\circ$ elde edilir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9740,7 +9740,7 @@
     "correct_option": "C",
     "explanation": "İkizkenar üçgende taban açıları birbirine eşittir: $m(\\widehat{ABC}) = m(\\widehat{ACB}) = \\alpha$. Üçgenin iç açıları toplamı $180^\\circ$ olduğundan, $40^\\circ + 2\\alpha = 180^\\circ \\Rightarrow 2\\alpha = 140^\\circ \\Rightarrow \\alpha = 70^\\circ$ bulunur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9759,7 +9759,7 @@
     "correct_option": "D",
     "explanation": "İki iç açıortayın kesişmesiyle oluşan açı bağıntısı: $m(\\widehat{BDC}) = 90^\\circ + \\frac{m(\\widehat{BAC})}{2}$ şeklindedir. Buradan $125^\\circ = 90^\\circ + \\frac{\\alpha}{2} \\Rightarrow \\frac{\\alpha}{2} = 35^\\circ \\Rightarrow \\alpha = 70^\\circ$ bulunur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9778,7 +9778,7 @@
     "correct_option": "E",
     "explanation": "$C$ noktasından $[BA$ ve $[DE$ ışınlarına paralel bir doğru çizilirse; $B$ köşesindeki karşı durumlu açıdan $180^\\circ - 130^\\circ = 50^\\circ$, $D$ köşesindeki karşı durumlu açıdan $180^\\circ - 140^\\circ = 40^\\circ$ gelir. $x = 50^\\circ + 40^\\circ = 90^\\circ$ olur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9797,7 +9797,7 @@
     "correct_option": "A",
     "explanation": "$ABD$ üçgeninde $|AB| = |AD|$ olduğundan taban açıları eşittir: $m(\\widehat{ADB}) = m(\\widehat{B}) = 70^\\circ$. $ADC$ üçgeninde $|AD| = |DC|$ olduğundan $m(\\widehat{DAC}) = m(\\widehat{C}) = \\alpha$ olur. $ADC$ üçgeninde dış açı $m(\\widehat{ADB}) = 2\\alpha$ dır. Buradan $2\\alpha = 70^\\circ \\Rightarrow \\alpha = 35^\\circ$ bulunur.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9816,7 +9816,7 @@
     "correct_option": "B",
     "explanation": "$ABC$ üçgeninde iç açılar toplamından $m(\\widehat{A}) = 180^\\circ - (80^\\circ + 40^\\circ) = 60^\\circ$ dir. $[AD]$ açıortay olduğundan $m(\\widehat{BAD}) = 30^\\circ$ olur. $ABD$ üçgeninde $m(\\widehat{ADB}) = 180^\\circ - (80^\\circ + 30^\\circ) = 70^\\circ$. Katlama sonucu $m(\\widehat{ADB'}) = m(\\widehat{ADB}) = 70^\\circ$ dir. $D$ noktasında doğru açı olduğundan $x = 180^\\circ - 2 \\cdot 70^\\circ = 40^\\circ$ bulunur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9835,7 +9835,7 @@
     "correct_option": "C",
     "explanation": "Bir üçgende bir köşeye ait iç açıortay ile diğer bir köşeye ait dış açıortayın oluşturduğu açının ölçüsü, üçüncü köşedeki açının yarısına eşittir: $m(\\widehat{BDC}) = \\frac{m(\\widehat{BAC})}{2} = \\frac{76^\\circ}{2} = 38^\\circ$ bulunur.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9854,7 +9854,7 @@
     "correct_option": "D",
     "explanation": "Taban açıları $m(\\widehat{B}) = m(\\widehat{C}) = \\beta$ olsun. $ABD$ üçgeninde dış açı kuralından $m(\\widehat{ADC}) = \\beta + 36^\\circ$ dir. $ADE$ ikizkenar üçgen olduğundan $m(\\widehat{ADE}) = m(\\widehat{AED})$ dir. $DEC$ üçgeninde dış açı $m(\\widehat{AED}) = \\beta + x$ tir. Dolayısıyla $m(\\widehat{ADE}) = \\beta + x$ olur. Buradan $m(\\widehat{ADC}) = m(\\widehat{ADE}) + x = \\beta + 2x$ yazılır. $\\beta + 2x = \\beta + 36^\\circ \\Rightarrow 2x = 36^\\circ \\Rightarrow x = 18^\\circ$ bulunur.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9873,7 +9873,7 @@
     "correct_option": "E",
     "explanation": "Pisagor bağıntısına göre $|AC|^2 = 6^2 + 8^2 = 36 + 64 = 100 \\Rightarrow |AC| = 10\\text{ cm}$ (3-4-5 özel üçgeninin 2 katı) bulunur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9892,7 +9892,7 @@
     "correct_option": "A",
     "explanation": "$30^\\circ - 60^\\circ - 90^\\circ$ özel dik üçgeninde, $60^\\circ$'nin karşısındaki kenar $30^\\circ$'nin karşısındaki kenarın $\\sqrt{3}$ katıdır: $|BC| = |AB|\\sqrt{3} \\Rightarrow 6\\sqrt{3} = x\\sqrt{3} \\Rightarrow x = 6\\text{ cm}$ bulunur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9911,7 +9911,7 @@
     "correct_option": "D",
     "explanation": "Eşkenar üçgende yükseklik $h = \\frac{a\\sqrt{3}}{2}$ formülüyle hesaplanır. Kenar $a = 8\\text{ cm}$ olduğuna göre $h = \\frac{8\\sqrt{3}}{2} = 4\\sqrt{3}\\text{ cm}$ bulunur.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9930,7 +9930,7 @@
     "correct_option": "A",
     "explanation": "Öklid teoremine göre, dik açıdan hipotenüse indirilen yüksekliğin karesi tabanda ayırdığı parçaların çarpımına eşittir: $h^2 = |BH| \\cdot |HC| = 4 \\cdot 9 = 36 \\Rightarrow h = 6\\text{ cm}$ bulunur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9949,7 +9949,7 @@
     "correct_option": "D",
     "explanation": "İkizkenar üçgende tabana indirilen dikme tabanı iki eşit parçaya böler: $|BH| = |HC| = 5\\text{ cm}$. $ABH$ dik üçgeninde Pisagor teoreminden $h^2 + 5^2 = 13^2 \\Rightarrow h = 12\\text{ cm}$ (5-12-13 özel üçgeni) bulunur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9968,7 +9968,7 @@
     "correct_option": "B",
     "explanation": "$15^\\circ - 75^\\circ - 90^\\circ$ özel dik üçgeninde hipotenüse indirilen yükseklik hipotenüs uzunluğunun dörtte birine eşittir: $h = \\frac{a}{4} = \\frac{24}{4} = 6\\text{ cm}$ dir.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -9987,7 +9987,7 @@
     "correct_option": "D",
     "explanation": "$A$ köşesinden $[BC]$ tabanına $[AH]$ dikmesi indirildiğinde, eşkenar üçgende yükseklik tabanı ortalar: $|BH| = 6\\text{ cm}$ ve $|AH| = 6\\sqrt{3}\\text{ cm}$ olur. $|BD| = 4\\text{ cm}$ olduğundan $|DH| = 6 - 4 = 2\\text{ cm}$ dir. $ADH$ dik üçgeninde Pisagor bağıntısı uygulanırsa: $x^2 = |AH|^2 + |DH|^2 = (6\\sqrt{3})^2 + 2^2 = 108 + 4 = 112 \\Rightarrow x = \\sqrt{112} = 4\\sqrt{7}\\text{ cm}$ bulunur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10006,7 +10006,7 @@
     "correct_option": "B",
     "explanation": "$A$ noktasından $[BC]$ kenarına $[AH]$ dikmesi indirilir. $AHC$ dik üçgeninde $30^\\circ$'nin karşısındaki $|AH| = \\frac{|AC|}{2} = \\frac{12}{2} = 6\\text{ cm}$ olur. $ABH$ ikizkenar dik üçgeninde ($45^\\circ-45^\\circ-90^\\circ$) dik kenarlar $6\\text{ cm}$ olduğundan hipotenüs $|AB| = 6\\sqrt{2}\\text{ cm}$ elde edilir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10025,7 +10025,7 @@
     "correct_option": "C",
     "explanation": "$ABC$ dik üçgeninde 7-24-25 özel üçgeninden $|AC| = 25\\text{ cm}$ dir. Ortak hipotenüse sahip $ADC$ dik üçgeninde $|AD|^2 + |CD|^2 = |AC|^2 \\Rightarrow x^2 + 15^2 = 25^2 \\Rightarrow x^2 + 225 = 625 \\Rightarrow x^2 = 400 \\Rightarrow x = 20\\text{ cm}$ (15-20-25 yani 3-4-5'in 5 katı) bulunur.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10044,7 +10044,7 @@
     "correct_option": "D",
     "explanation": "Temel orantı ve benzerlik teoreminden $ADE \\sim ABC$ dir. Benzerlik oranı: $\\frac{|AD|}{|AB|} = \\frac{|DE|}{|BC|} \\Rightarrow \\frac{3}{3 + 6} = \\frac{4}{x} \\Rightarrow \\frac{3}{9} = \\frac{4}{x} \\Rightarrow \\frac{1}{3} = \\frac{4}{x} \\Rightarrow x = 12\\text{ cm}$ bulunur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10063,7 +10063,7 @@
     "correct_option": "E",
     "explanation": "Üçgenin alanı taban ile yüksekliğin çarpımının yarısına eşittir: $Alan(ABC) = \\frac{|BC| \\cdot |AH|}{2} = \\frac{10 \\cdot 7}{2} = 35\\text{ cm}^2$ bulunur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10082,7 +10082,7 @@
     "correct_option": "A",
     "explanation": "Kenarortay üçgenin alanını iki eşit parçaya böler, çünkü tepe noktaları ortak olan üçgenlerin alanları tabanları ile orantılıdır: $Alan(ABD) = \\frac{Alan(ABC)}{2} = \\frac{48}{2} = 24\\text{ cm}^2$ dir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10101,7 +10101,7 @@
     "correct_option": "B",
     "explanation": "Kelebek benzerliğine göre $ABK \\sim DCK$ dir. Benzerlik oranı: $\\frac{|AK|}{|KD|} = \\frac{|AB|}{|CD|} \\Rightarrow \\frac{4}{x} = \\frac{6}{9} = \\frac{2}{3} \\Rightarrow 2x = 12 \\Rightarrow x = 6\\text{ cm}$ bulunur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10120,7 +10120,7 @@
     "correct_option": "C",
     "explanation": "Benzerlik oranı $k = \\frac{|AD|}{|AB|} = \\frac{2}{2 + 3} = \\frac{2}{5}$ dir. Benzer üçgenlerin alanları oranı benzerlik oranının karesidir: $\\frac{Alan(ADE)}{Alan(ABC)} = k^2 = \\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$. $Alan(ADE) = 12$ olduğundan $\\frac{12}{Alan(ABC)} = \\frac{4}{25} \\Rightarrow Alan(ABC) = 75\\text{ cm}^2$ olur. Yamuğun alanı: $S = Alan(ABC) - Alan(ADE) = 75 - 12 = 63\\text{ cm}^2$ bulunur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10139,7 +10139,7 @@
     "correct_option": "D",
     "explanation": "İç açıortay teoremine göre taban parçaları kenarlarla orantılıdır: $\\frac{|BD|}{|DC|} = \\frac{|AB|}{|AC|} = \\frac{6}{10} = \\frac{3}{5}$. Tepe noktası ortak olan üçgenlerin alanları oranı tabanları oranına eşit olduğundan: $Alan(ABD) = \\frac{3}{3 + 5} \\cdot Alan(ABC) = \\frac{3}{8} \\cdot 40 = 15\\text{ cm}^2$ bulunur.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10158,7 +10158,7 @@
     "correct_option": "E",
     "explanation": "Karenin kenarı $x$ olsun. $AKL \\sim ABC$ dir. Benzerlik oranından: $\\frac{|AK|}{|AB|} = \\frac{|KL|}{|BC|} \\Rightarrow \\frac{6 - x}{6} = \\frac{x}{12}$. İçler dışlar çarpımı yapılırsa: $12(6 - x) = 6x \\Rightarrow 2(6 - x) = x \\Rightarrow 12 - 2x = x \\Rightarrow 3x = 12 \\Rightarrow x = 4\\text{ cm}$ bulunur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10177,7 +10177,7 @@
     "correct_option": "A",
     "explanation": "$ADC$ üçgeninde $B-P-E$ keseni için Menelaus teoremi uygulanırsa: $\\frac{|DB|}{|BC|} \\cdot \\frac{|CE|}{|EA|} \\cdot \\frac{|AP|}{|PD|} = 1$. Burada $\\frac{|DB|}{|BC|} = \\frac{1}{2}$ ve $\\frac{|CE|}{|EA|} = \\frac{1}{2}$ olduğundan: $\\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{|AP|}{|PD|} = 1 \\Rightarrow \\frac{|AP|}{|PD|} = 4$ olur. $|AD| = 20\\text{ cm}$ olduğundan $|AP| = \\frac{4}{5} \\cdot 20 = 16\\text{ cm}$ bulunur.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10196,7 +10196,7 @@
     "correct_option": "B",
     "explanation": "Sinüslü alan formülüne göre: $Alan(ABC) = \\frac{1}{2} \\cdot |AB| \\cdot |AC| \\cdot \\sin(120^\\circ)$. $\\sin(120^\\circ) = \\sin(60^\\circ) = \\frac{\\sqrt{3}}{2}$ olduğundan: $Alan = \\frac{1}{2} \\cdot 8 \\cdot 10 \\cdot \\frac{\\sqrt{3}}{2} = 40 \\cdot \\frac{\\sqrt{3}}{2} = 20\\sqrt{3}\\text{ cm}^2$ bulunur.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "version": 1
   },
@@ -10214,7 +10214,7 @@
     "correct_option": "C",
     "explanation": "Düzgün çokgenin bir dış açısı $\\frac{360^\\circ}{n} = \\frac{360^\\circ}{8} = 45^\\circ$ dir. Bir iç açısı ise $180^\\circ - 45^\\circ = 135^\\circ$ dir. Aralarındaki fark: $135^\\circ - 45^\\circ = 90^\\circ$ bulunur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10233,7 +10233,7 @@
     "correct_option": "D",
     "explanation": "Dörtgenin iç açıları toplamı $360^\\circ$ dir. $75^\\circ + 105^\\circ + 110^\\circ + x = 360^\\circ \\Rightarrow 290^\\circ + x = 360^\\circ \\Rightarrow x = 70^\\circ$ bulunur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10252,7 +10252,7 @@
     "correct_option": "E",
     "explanation": "Düzgün beşgenin bir iç açısı $\\frac{(5-2) \\cdot 180^\\circ}{5} = 108^\\circ$ dir. $ABC$ ikizkenar üçgeninde $|AB| = |BC|$ olduğundan taban açıları eşittir: $m(\\widehat{BAC}) = m(\\widehat{BCA}) = \\frac{180^\\circ - 108^\\circ}{2} = 36^\\circ$ bulunur.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10271,7 +10271,7 @@
     "correct_option": "A",
     "explanation": "Düzgün altıgende bir iç açı $120^\\circ$ dir. $ABC$ üçgeni $|AB| = |BC| = 6\\text{ cm}$ ve tepe açısı $120^\\circ$ olan ikizkenar üçgendir ($30^\\circ-30^\\circ-120^\\circ$). Bu üçgende $120^\\circ$'nin karşısındaki kenar eşit kenarların $\\sqrt{3}$ katıdır: $|AC| = 6\\sqrt{3}\\text{ cm}$ bulunur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10290,7 +10290,7 @@
     "correct_option": "B",
     "explanation": "Varignon teoremine göre, bir dörtgenin kenar orta noktalarının oluşturduğu paralelkenarın kenarları köşegenlere paralel ve onların yarısına eşittir: $|EF| = |GH| = \\frac{|BD|}{2}$ ve $|FG| = |HE| = \\frac{|AC|}{2}$. Dolayısıyla çevre: $\\text{Çevre}(EFGH) = |AC| + |BD| = 14 + 18 = 32\\text{ cm}$ bulunur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10309,7 +10309,7 @@
     "correct_option": "C",
     "explanation": "Düzgün altıgenin bir iç açısı $m(\\widehat{ABC}) = 120^\\circ$ dir. Karenin iç açısı $m(\\widehat{ABG}) = 90^\\circ$ dir. $B$ köşesindeki tam açı $360^\\circ$ olduğundan: $\\alpha = 360^\\circ - (120^\\circ + 90^\\circ) = 360^\\circ - 210^\\circ = 150^\\circ$ bulunur.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10328,7 +10328,7 @@
     "correct_option": "D",
     "explanation": "Düzgün beşgende köşegenlerin tabanla yaptığı açılar $36^\\circ$ dir. $CDE$ üçgeninde $m(\\widehat{CED}) = 36^\\circ$ ve $ADE$ üçgeninde $m(\\widehat{ADE}) = 36^\\circ$ dir. $EKD$ üçgeninde iç açılar toplamından: $x = 180^\\circ - (36^\\circ + 36^\\circ) = 180^\\circ - 72^\\circ = 108^\\circ$ bulunur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10347,7 +10347,7 @@
     "correct_option": "C",
     "explanation": "Düzgün altıgende karşılıklı paralel kenarlar arasındaki uzaklık iki apotem uzunluğuna eşittir. Kenarı $a=4\\text{ cm}$ olan eşkenar üçgenlerin yüksekliği $h = \\frac{4\\sqrt{3}}{2} = 2\\sqrt{3}\\text{ cm}$ dir. Karşılıklı kenarların orta noktaları arasındaki uzaklık bu yüksekliklerin toplamıdır: $|KL| = 2h = 2 \\cdot 2\\sqrt{3} = 4\\sqrt{3}\\text{ cm}$ bulunur.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10366,7 +10366,7 @@
     "correct_option": "D",
     "explanation": "Köşegenleri dik kesişen konveks dörtgenlerde karşılıklı kenarların kareleri toplamı birbirine eşittir: $|AB|^2 + |CD|^2 = |BC|^2 + |AD|^2$. Buradan $4^2 + 8^2 = 7^2 + x^2 \\Rightarrow 16 + 64 = 49 + x^2 \\Rightarrow 80 = 49 + x^2 \\Rightarrow x^2 = 31 \\Rightarrow x = \\sqrt{31}\\text{ cm}$ bulunur.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10385,7 +10385,7 @@
     "correct_option": "B",
     "explanation": "Paralelkenarda ardışık iki iç açının ölçüleri toplamı $180^\\circ$ dir: $m(\\widehat{A}) + m(\\widehat{B}) = 180^\\circ \\Rightarrow 65^\\circ + x = 180^\\circ \\Rightarrow x = 115^\\circ$ bulunur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10404,7 +10404,7 @@
     "correct_option": "C",
     "explanation": "Dikdörtgende köşegen uzunluğu Pisagor bağıntısı ile hesaplanır: $|AC|^2 = 12^2 + 5^2 = 144 + 25 = 169 \\Rightarrow |AC| = 13\\text{ cm}$ (5-12-13 özel üçgeni) bulunur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10423,7 +10423,7 @@
     "correct_option": "D",
     "explanation": "Eşkenar dörtgende köşegenler birbirini dik ve ortalayarak keser. Yarım köşegenler $8\\text{ cm}$ ve $6\\text{ cm}$ dir. Bir kenar $a = \\sqrt{8^2 + 6^2} = 10\\text{ cm}$ dir. Çevre: $4a = 4 \\cdot 10 = 40\\text{ cm}$ bulunur.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10442,7 +10442,7 @@
     "correct_option": "E",
     "explanation": "Yamuğun alanı alt ve üst tabanların toplamının yarısı ile yüksekliğin çarpımına eşittir: $Alan = \\frac{|AB| + |CD|}{2} \\cdot h = \\frac{14 + 6}{2} \\cdot 8 = 10 \\cdot 8 = 80\\text{ cm}^2$ bulunur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10461,7 +10461,7 @@
     "correct_option": "A",
     "explanation": "Karenin toplam alanı $10 \\times 10 = 100\\text{ cm}^2$ dir. Köşelerdeki dik üçgenlerin alanları: $Alan(ABE) = \\frac{10 \\cdot 4}{2} = 20\\text{ cm}^2$, $|EC| = 6$ ve $|CF| = 5$ olduğundan $Alan(ECF) = \\frac{6 \\cdot 5}{2} = 15\\text{ cm}^2$, $|DF| = 5$ ve $|AD| = 10$ olduğundan $Alan(ADF) = \\frac{10 \\cdot 5}{2} = 25\\text{ cm}^2$ dir. $Alan(AEF) = 100 - (20 + 15 + 25) = 100 - 60 = 40\\text{ cm}^2$ bulunur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10480,7 +10480,7 @@
     "correct_option": "B",
     "explanation": "Paralelkenarın bir kenarı taban kabul edilip karşı kenar üzerinde seçilen herhangi bir nokta ile oluşturulan üçgenin alanı, paralelkenarın alanının tam yarısına eşittir: $Alan(ABCD) = 2 \\cdot Alan(ABE) = 2 \\cdot 36 = 72\\text{ cm}^2$ bulunur.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10499,7 +10499,7 @@
     "correct_option": "C",
     "explanation": "$C$ ve $D$ noktalarından tabana dikmeler indirildiğinde tabanda ayrılan yan parçalar $\\frac{20 - 8}{2} = 6\\text{ cm}$ olur. $CHB$ dik üçgeninde $|BC| = 10$, $|HB| = 6$ olduğundan yükseklik $|CH| = 8\\text{ cm}$ dir. $AHC$ dik üçgeninde $|AH| = 20 - 6 = 14\\text{ cm}$ ve $|CH| = 8\\text{ cm}$ olur. Pisagor teoreminden: $|AC|^2 = 14^2 + 8^2 = 196 + 64 = 260 \\Rightarrow |AC| = \\sqrt{260} = 2\\sqrt{65}\\text{ cm}$ bulunur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10518,7 +10518,7 @@
     "correct_option": "D",
     "explanation": "Köşegenleri dik kesişen dik yamukta yüksekliğin karesi tabanların çarpımına eşittir: $h^2 = a \\cdot c = 9 \\cdot 4 = 36 \\Rightarrow h = 6\\text{ cm}$. Yamuğun alanı: $Alan = \\frac{a + c}{2} \\cdot h = \\frac{9 + 4}{2} \\cdot 6 = 13 \\cdot 3 = 39\\text{ cm}^2$ bulunur.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10537,7 +10537,7 @@
     "correct_option": "E",
     "explanation": "$[AB] \\parallel [CD]$ olduğundan $DEK \\sim BAK$ kelebek benzerliği vardır. Benzerlik oranı: $\\frac{|DK|}{|KB|} = \\frac{|DE|}{|AB|} = \\frac{4}{12} = \\frac{1}{3}$ tür. Karenin köşegen uzunluğu $|BD| = 12\\sqrt{2}\\text{ cm}$ dir. $|DK| = \\frac{1}{1 + 3} \\cdot |BD| = \\frac{1}{4} \\cdot 12\\sqrt{2} = 3\\sqrt{2}\\text{ cm}$ bulunur.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "version": 1
   },
@@ -10555,7 +10555,7 @@
     "correct_option": "A",
     "explanation": "Aynı yayı gören merkez açının ölçüsü, çevre açının ölçüsünün iki katına eşittir: $\\alpha = 2 \\cdot 45^\\circ = 90^\\circ$ bulunur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10574,7 +10574,7 @@
     "correct_option": "B",
     "explanation": "Merkezden kirişe indirilen dikme kirişi iki eşit parçaya böler: $|AH| = |HB| = 8\\text{ cm}$. $OAH$ dik üçgeninde Pisagor bağıntısı uygulanırsa: $d^2 + 8^2 = 10^2 \\Rightarrow d^2 = 100 - 64 = 36 \\Rightarrow d = 6\\text{ cm}$ (6-8-10 üçgeni) bulunur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10593,7 +10593,7 @@
     "correct_option": "C",
     "explanation": "Daire diliminin alanı $Alan = \\pi r^2 \\cdot \\frac{\\alpha}{360^\\circ}$ formülü ile bulunur. $Alan = \\pi \\cdot 6^2 \\cdot \\frac{60^\\circ}{360^\\circ} = 36\\pi \\cdot \\frac{1}{6} = 6\\pi\\text{ cm}^2$ dir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10612,7 +10612,7 @@
     "correct_option": "D",
     "explanation": "Teğet noktasında yarıçap teğete diktir ($[OT] \\perp [AT]$). $OTA$ dik üçgeninde Pisagor teoreminden $x^2 + 5^2 = 13^2 \\Rightarrow x = 12\\text{ cm}$ (5-12-13 özel üçgeni) elde edilir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10631,7 +10631,7 @@
     "correct_option": "E",
     "explanation": "Çapı gören çevre açı $90^\\circ$ dir ($m(\\widehat{ACB}) = 90^\\circ$). $ABC$ dik üçgeninde hipotenüs yani çap $|AB| = \\sqrt{8^2 + 6^2} = 10\\text{ cm}$ dir. Yarıçap $r = 5\\text{ cm}$ olur. Dairenin alanı $A = \\pi r^2 = \\pi \\cdot 5^2 = 25\\pi\\text{ cm}^2$ bulunur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10650,7 +10650,7 @@
     "correct_option": "A",
     "explanation": "Daire halkasının alanı $\\pi(R^2 - r^2)$ formülü ile bulunur. $Alan = \\pi(5^2 - 3^2) = \\pi(25 - 9) = 16\\pi\\text{ cm}^2$ dir.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10669,7 +10669,7 @@
     "correct_option": "B",
     "explanation": "Dıştan teğet iki çemberde ortak dış teğet parçasının uzunluğu formülü $|AB| = 2\\sqrt{r_1 \\cdot r_2}$ dir. Buradan $x = 2\\sqrt{9 \\cdot 4} = 2\\sqrt{36} = 2 \\cdot 6 = 12\\text{ cm}$ bulunur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10688,7 +10688,7 @@
     "correct_option": "C",
     "explanation": "6-8-10 dik üçgeninde iç teğet çemberin yarıçapı $r = \\frac{a + b - c}{2} = \\frac{6 + 8 - 10}{2} = \\frac{4}{2} = 2\\text{ cm}$ dir. İç teğet çemberin alanı: $Alan = \\pi r^2 = \\pi \\cdot 2^2 = 4\\pi\\text{ cm}^2$ bulunur.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10707,7 +10707,7 @@
     "correct_option": "D",
     "explanation": "$90^\\circ$'lik daire diliminin alanı: $Alan_{dilim} = \\frac{\\pi \\cdot 6^2}{4} = 9\\pi\\text{ cm}^2$ dir. $AOB$ dik üçgeninin alanı: $Alan_{üçgen} = \\frac{6 \\cdot 6}{2} = 18\\text{ cm}^2$ dir. Taralı daire parçası: $9\\pi - 18\\text{ cm}^2$ bulunur.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10726,7 +10726,7 @@
     "correct_option": "E",
     "explanation": "Dikdörtgenler prizmasının hacmi üç farklı ayrıtının çarpımına eşittir: $V = a \\cdot b \\cdot c = 3 \\cdot 4 \\cdot 5 = 60\\text{ cm}^3$ bulunur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10745,7 +10745,7 @@
     "correct_option": "A",
     "explanation": "Küpün 6 eş kareden oluşan yüzey alanı $6a^2$ dir. $6a^2 = 96 \\Rightarrow a^2 = 16 \\Rightarrow a = 4\\text{ cm}$. Hacim: $V = a^3 = 4^3 = 64\\text{ cm}^3$ bulunur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10764,7 +10764,7 @@
     "correct_option": "B",
     "explanation": "Silindirin hacmi taban alanı ile yüksekliğin çarpımıdır: $V = \\pi r^2 h = \\pi \\cdot 3^2 \\cdot 8 = 72\\pi\\text{ cm}^3$ bulunur.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10783,7 +10783,7 @@
     "correct_option": "C",
     "explanation": "Dikdörtgenler prizmasında cisim köşegeni $e = \\sqrt{a^2 + b^2 + c^2}$ formülüyle hesaplanır: $e = \\sqrt{2^2 + 3^2 + 6^2} = \\sqrt{4 + 9 + 36} = \\sqrt{49} = 7\\text{ cm}$ bulunur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10802,7 +10802,7 @@
     "correct_option": "D",
     "explanation": "Koninin ana doğrusu $l = \\sqrt{r^2 + h^2} = \\sqrt{6^2 + 8^2} = 10\\text{ cm}$ dir. Yanal alan formülü: $Y_A = \\pi r l = \\pi \\cdot 6 \\cdot 10 = 60\\pi\\text{ cm}^2$ bulunur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10821,7 +10821,7 @@
     "correct_option": "E",
     "explanation": "Kürenin yüzey alanı $A = 4\\pi r^2 = 4\\pi \\cdot 3^2 = 36\\pi\\text{ cm}^2$ dir. Hacmi de $V = \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi \\cdot 27 = 36\\pi\\text{ cm}^3$ tür.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10840,7 +10840,7 @@
     "correct_option": "A",
     "explanation": "Taban alanı $12^2 = 144\\text{ cm}^2$ dir. Yan yüz yüksekliği piramidin merkezi ile kenar ortası arasındaki $6\\text{ cm}$ ve yükseklik $8\\text{ cm}$ kullanılarak: $h_y = \\sqrt{8^2 + 6^2} = 10\\text{ cm}$ bulunur. 4 adet yan yüz üçgeninin alanı: $4 \\cdot \\left(\\frac{12 \\cdot 10}{2}\\right) = 240\\text{ cm}^2$. Tüm alan: $144 + 240 = 384\\text{ cm}^2$ dir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10859,7 +10859,7 @@
     "correct_option": "B",
     "explanation": "Kürenin hacmi koninin hacmine eşit olmalıdır. $V_{küre} = \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi \\cdot 6^3 = \\frac{4}{3}\\pi \\cdot 216 = 288\\pi$. Koninin hacmi $V_{koni} = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi \\cdot 6^2 \\cdot h = 12\\pi h$. Eşitlikten: $12\\pi h = 288\\pi \\Rightarrow h = 24\\text{ cm}$ bulunur.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10878,7 +10878,7 @@
     "correct_option": "C",
     "explanation": "Batan kürenin hacmi yükselen suyun hacmine eşittir: $V_{küre} = \\frac{4}{3}\\pi r_k^3 = \\frac{4}{3}\\pi \\cdot 3^3 = 36\\pi\\text{ cm}^3$. Silindirdeki yükselme $\\Delta h$ ise: $V_{yükselen} = \\pi r_s^2 \\cdot \\Delta h = \\pi \\cdot 4^2 \\cdot \\Delta h = 16\\pi \\Delta h$. Eşitlersek: $16\\pi \\Delta h = 36\\pi \\Rightarrow \\Delta h = \\frac{36}{16} = \\frac{9}{4} = 2,25\\text{ cm}$ yükselir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -10891,7 +10891,7 @@
     "subject_name": "Geometri",
     "topic_name": "Doğruda ve Üçgende Açılar",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir $ABC$ üçgeninde $m(\\widehat{BAC}) = 70^\\circ$ ve $m(\\widehat{ABC}) = 55^\\circ$ olduğuna göre, bu üçgenin $C$ köşesindeki dış açısının ölçüsü kaç derecedir?",
     "option_a": "$115^\\circ$",
     "option_b": "$125^\\circ$",
@@ -10910,7 +10910,7 @@
     "subject_name": "Geometri",
     "topic_name": "Doğruda ve Üçgende Açılar",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Birbirine paralel $d_1$ ve $d_2$ doğruları arasında zikzak biçiminde çizgiler çizilmiştir.\nSağa bakan açıların ölçüleri $35^\\circ$ ve $45^\\circ$, sola bakan tek açının ölçüsü ise $x$'tir.\nBuna göre, $x$ açısı kaç derecedir?",
     "option_a": "$70^\\circ$",
     "option_b": "$75^\\circ$",
@@ -10929,7 +10929,7 @@
     "subject_name": "Geometri",
     "topic_name": "Doğruda ve Üçgende Açılar",
     "difficulty": 1,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir $ABC$ ikizkenar üçgeninde $|AB| = |AC|$ olup tepe açısı $m(\\widehat{BAC}) = 40^\\circ$'dir.\nBuna göre, taban açılarından biri olan $m(\\widehat{ABC})$ kaç derecedir?",
     "option_a": "$60^\\circ$",
     "option_b": "$65^\\circ$",
@@ -10948,7 +10948,7 @@
     "subject_name": "Geometri",
     "topic_name": "Doğruda ve Üçgende Açılar",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "question_text": "Bir $ABC$ üçgeninde $B$ ve $C$ köşelerine ait iç açıortaylar üçgenin iç bölgesindeki bir $I$ noktasında kesişmektedir.\n$m(\\widehat{BIC}) = 125^\\circ$ olduğuna göre, üçgenin tepe açısı olan $m(\\widehat{BAC})$ kaç derecedir?",
     "option_a": "$60^\\circ$",
     "option_b": "$65^\\circ$",
@@ -10967,7 +10967,7 @@
     "subject_name": "Geometri",
     "topic_name": "Doğruda ve Üçgende Açılar",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Düz bir zemin üzerinde duran bir pergelin kolları arasındaki açı $50^\\circ$'dir. Pergelin bir kolu sabit tutulup diğer kolu aynı düzlemde açısı $30^\\circ$ artırılacak şekilde dışa doğru döndürülüyor.\nSon durumda pergelin kollarının uç noktalarını birleştiren doğru parçası ile sabit kol arasındaki dar açı kaç derece olur? (Pergelin kolları eşit uzunluktadır.)",
     "option_a": "$45^\\circ$",
     "option_b": "$50^\\circ$",
@@ -10986,7 +10986,7 @@
     "subject_name": "Geometri",
     "topic_name": "Doğruda ve Üçgende Açılar",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir $ABC$ üçgeninde $[AB]$ kenarı üzerinde bir $D$ noktası alınıyor. $|AD| = |DC| = |BC|$ eşitlikleri veriliyor.\n$m(\\widehat{B}) = 70^\\circ$ olduğuna göre, $m(\\widehat{BAC})$ kaç derecedir?",
     "option_a": "$45^\\circ$",
     "option_b": "$40^\\circ$",
@@ -11005,7 +11005,7 @@
     "subject_name": "Geometri",
     "topic_name": "Doğruda ve Üçgende Açılar",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir masa üzerine yerleştirilen üç adet özdeş cetvel uç uca eklenerek kapalı bir üçgen oluşturuluyor. Daha sonra bu üçgenin köşelerinden biri $A$ noktası etrafında saatin tersi yönünde $24^\\circ$ döndürülüyor.\nİlk üçgenin kenarı ile ikinci üçgenin kenarı arasındaki dar açılardan biri kaç derece olabilir?",
     "option_a": "$24^\\circ$",
     "option_b": "$36^\\circ$",
@@ -11024,7 +11024,7 @@
     "subject_name": "Geometri",
     "topic_name": "Doğruda ve Üçgende Açılar",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir $ABC$ üçgeni biçimindeki kâğıt, $[AD]$ boyunca katlandığında $B$ köşesi $[AC]$ kenarı üzerindeki $B'$ noktasına geliyor.\n$m(\\widehat{B}) = 75^\\circ$ ve $m(\\widehat{ADB'}) = 100^\\circ$ olduğuna göre, katlama öncesindeki $m(\\widehat{ACB})$ kaç derecedir?",
     "option_a": "$25^\\circ$",
     "option_b": "$30^\\circ$",
@@ -11043,7 +11043,7 @@
     "subject_name": "Geometri",
     "topic_name": "Doğruda ve Üçgende Açılar",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir $ABC$ üçgeninde $m(\\widehat{A}) = 80^\\circ$'dir. $B$ köşesine ait iç açıortay ile $C$ köşesine ait dış açıortay bir $E$ noktasında kesişmektedir.\nBuna göre, $m(\\widehat{BEC})$ kaç derecedir?",
     "option_a": "$30^\\circ$",
     "option_b": "$35^\\circ$",
@@ -11062,7 +11062,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Üçgenler (Dik, İkizkenar, Eşkenar)",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Bir dik üçgende dik kenarların uzunlukları $6\\text{ cm}$ ve $8\\text{ cm}$ olduğuna göre, hipotenüse ait yüksekliğin uzunluğu kaç santimetredir?",
     "option_a": "$4{,}2$",
     "option_b": "$4{,}5$",
@@ -11081,7 +11081,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Üçgenler (Dik, İkizkenar, Eşkenar)",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir kenar uzunluğu $6\\text{ cm}$ olan bir eşkenar üçgenin yüksekliği kaç santimetredir?",
     "option_a": "$3\\sqrt{3}$",
     "option_b": "$3\\sqrt{2}$",
@@ -11100,7 +11100,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Üçgenler (Dik, İkizkenar, Eşkenar)",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir $ABC$ dik üçgeninde $[AB] \\perp [BC]$'dir. $m(\\widehat{ACB}) = 30^\\circ$ ve hipotenüs $|AC| = 12\\text{ cm}$ olduğuna göre, $|AB|$ kenarının uzunluğu kaç santimetredir?",
     "option_a": "$4$",
     "option_b": "$6$",
@@ -11119,7 +11119,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Üçgenler (Dik, İkizkenar, Eşkenar)",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Düz bir duvara dayalı $13\\text{ metre}$ uzunluğundaki bir merdivenin ayağı duvardan $5\\text{ metre}$ uzaklıktadır.\nMerdivenin ayağı duvardan $7\\text{ metre}$ daha uzağa çekilirse, merdivenin üst ucunun duvarda aşağı doğru kayma miktarı kaç metre olur?",
     "option_a": "$7$",
     "option_b": "$6$",
@@ -11138,7 +11138,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Üçgenler (Dik, İkizkenar, Eşkenar)",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir $ABC$ ikizkenar üçgeninde $|AB| = |AC| = 10\\text{ cm}$ ve $|BC| = 12\\text{ cm}$'dir.\nBu üçgenin $[BC]$ tabanına ait yüksekliği kaç santimetredir?",
     "option_a": "$6$",
     "option_b": "$7$",
@@ -11157,7 +11157,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Üçgenler (Dik, İkizkenar, Eşkenar)",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir $ABC$ dik üçgeninde $[AB] \\perp [AC]$'dir. Hipotenüse ait $[AD]$ yüksekliği çizildiğinde $|BD| = 4\\text{ cm}$ ve $|DC| = 9\\text{ cm}$ olmaktadır.\nBuna göre, $|AD|$ yüksekliğinin uzunluğu kaç santimetredir?",
     "option_a": "$5$",
     "option_b": "$6$",
@@ -11176,7 +11176,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Üçgenler (Dik, İkizkenar, Eşkenar)",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir eşkenar üçgenin iç bölgesinde alınan bir $P$ noktasının kenarlara olan uzaklıkları sırasıyla $2\\text{ cm}$, $3\\text{ cm}$ ve $4\\text{ cm}$'dir.\nBuna göre, bu eşkenar üçgenin çevresi kaç santimetredir?",
     "option_a": "$18\\sqrt{3}$",
     "option_b": "$12\\sqrt{3}$",
@@ -11195,7 +11195,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Üçgenler (Dik, İkizkenar, Eşkenar)",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Hipotenüs uzunluğu $10\\text{ cm}$ olan bir dik üçgenin dar açılarından biri $15^\\circ$'dir.\nBuna göre, bu üçgenin hipotenüsüne ait yüksekliği kaç santimetredir?",
     "option_a": "$2$",
     "option_b": "$2{,}5$",
@@ -11214,7 +11214,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Üçgenler (Dik, İkizkenar, Eşkenar)",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir dik üçgenin dik kenarları $a$ ve $b$, hipotenüsü $c$'dir. Bu üçgenin iç teğet çemberinin yarıçapı $r = 2\\text{ cm}$ ve çevresi $30\\text{ cm}$ olduğuna göre, hipotenüs $c$ kaç santimetredir?",
     "option_a": "$11$",
     "option_b": "$12$",
@@ -11233,7 +11233,7 @@
     "subject_name": "Geometri",
     "topic_name": "Üçgende Alan ve Benzerlik",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Bir $ABC$ üçgeninde $[DE] \\parallel [BC]$ olup $D \\in [AB]$ ve $E \\in [AC]$'dir.\n$\\frac{|AD|}{|DB|} = \\frac{2}{3}$ olduğuna göre, $\\frac{|DE|}{|BC|}$ oranı kaçtır?",
     "option_a": "$\\frac{2}{5}$",
     "option_b": "$\\frac{3}{5}$",
@@ -11252,7 +11252,7 @@
     "subject_name": "Geometri",
     "topic_name": "Üçgende Alan ve Benzerlik",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Taban uzunluğu $10\\text{ cm}$ ve bu tabana ait yüksekliği $7\\text{ cm}$ olan bir üçgenin alanı kaç santimetrekaredir?",
     "option_a": "$25$",
     "option_b": "$30$",
@@ -11271,7 +11271,7 @@
     "subject_name": "Geometri",
     "topic_name": "Üçgende Alan ve Benzerlik",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "İki benzer üçgenin benzerlik oranı $\\frac{3}{4}$ olduğuna göre, bu üçgenlerin alanları oranı kaçtır?",
     "option_a": "$\\frac{3}{8}$",
     "option_b": "$\\frac{6}{8}$",
@@ -11290,7 +11290,7 @@
     "subject_name": "Geometri",
     "topic_name": "Üçgende Alan ve Benzerlik",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir $ABC$ üçgeninde $[DE] \\parallel [BC]$'dir ($D \\in [AB]$, $E \\in [AC]$).\n$ADE$ üçgeninin alanı $4\\text{ cm}^2$ ve $BCED$ dörtgeninin alanı $21\\text{ cm}^2$ olduğuna göre, $\\frac{|AD|}{|AB|}$ benzerlik oranı kaçtır?",
     "option_a": "$\\frac{1}{2}$",
     "option_b": "$\\frac{2}{5}$",
@@ -11309,7 +11309,7 @@
     "subject_name": "Geometri",
     "topic_name": "Üçgende Alan ve Benzerlik",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Güneşli bir günde $1{,}8\\text{ metre}$ boyundaki bir kişinin gölgesinin uzunluğu $2{,}4\\text{ metre}$ ölçülmüştür.\nAynı anda yanında bulunan bir bayrak direğinin gölgesinin uzunluğu $12\\text{ metre}$ olduğuna göre, bayrak direğinin boyu kaç metredir?",
     "option_a": "$9$",
     "option_b": "$8$",
@@ -11328,7 +11328,7 @@
     "subject_name": "Geometri",
     "topic_name": "Üçgende Alan ve Benzerlik",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir $ABC$ üçgeninde $G$ noktası ağırlık merkezidir. $ABC$ üçgeninin alanı $48\\text{ cm}^2$ olduğuna göre, $ABG$ üçgeninin alanı kaç santimetrekaredir?",
     "option_a": "$8$",
     "option_b": "$12$",
@@ -11347,7 +11347,7 @@
     "subject_name": "Geometri",
     "topic_name": "Üçgende Alan ve Benzerlik",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir $ABC$ dik üçgeninde $[AB] \\perp [AC]$, $|AB| = 6\\text{ cm}$ ve $|AC| = 8\\text{ cm}$'dir. $A$ köşesinden çizilen iç açıortay doğrusu hipotenüsü $D$ noktasında kesmektedir.\nBuna göre, $ABD$ üçgeninin alanı kaç santimetrekaredir?",
     "option_a": "$10$",
     "option_b": "$10{,}28$",
@@ -11366,7 +11366,7 @@
     "subject_name": "Geometri",
     "topic_name": "Üçgende Alan ve Benzerlik",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir $ABC$ üçgeninde $[BC]$ kenarına paralel iki doğru parçası çizilerek üçgen tepe noktasından itibaren eşit yükseklikte 3 parçaya bölünüyor.\nEn alttaki yamuksal bölgenin alanı $35\\text{ cm}^2$ olduğuna göre, en üstteki üçgensel bölgenin alanı kaç santimetrekaredir?",
     "option_a": "$5$",
     "option_b": "$7$",
@@ -11385,7 +11385,7 @@
     "subject_name": "Geometri",
     "topic_name": "Üçgende Alan ve Benzerlik",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir $ABC$ üçgeninde kenarortaylar $G$ noktasında kesişmektedir. $G$ noktasından $[BC]$ kenarına paralel çizilen doğru $[AB]$'yi $D$'de, $[AC]$'yi $E$'de kesiyor.\nBuna göre, $ADE$ üçgeninin alanının $ABC$ üçgeninin alanına oranı kaçtır?",
     "option_a": "$\\frac{1}{3}$",
     "option_b": "$\\frac{4}{9}$",
@@ -11404,7 +11404,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çokgenler ve Dörtgenler",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Düzgün bir sekizgenin bir iç açısının ölçüsü kaç derecedir?",
     "option_a": "$120^\\circ$",
     "option_b": "$135^\\circ$",
@@ -11423,7 +11423,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çokgenler ve Dörtgenler",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir iç açısının ölçüsü $144^\\circ$ olan bir düzgün çokgenin kenar sayısı kaçtır?",
     "option_a": "$10$",
     "option_b": "$8$",
@@ -11442,7 +11442,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çokgenler ve Dörtgenler",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Köşegenleri birbirine dik olan bir dışbükey dörtgende köşegen uzunlukları $8\\text{ cm}$ ve $12\\text{ cm}$ olduğuna göre, bu dörtgenin alanı kaç santimetrekaredir?",
     "option_a": "$48$",
     "option_b": "$36$",
@@ -11461,7 +11461,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çokgenler ve Dörtgenler",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir düzgün altıgenin en uzun köşegeninin uzunluğu $12\\text{ cm}$ olduğuna göre, bu altıgenin alanı kaç santimetrekaredir?",
     "option_a": "$36\\sqrt{3}$",
     "option_b": "$48\\sqrt{3}$",
@@ -11480,7 +11480,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çokgenler ve Dörtgenler",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Düzgün bir beşgenin bir köşesinden çizilebilen köşegenlerin uzunlukları birbirine eşittir.\nBir düzgün beşgende bir köşegen ile bu köşegenin değmediği bir kenar arasındaki açı kaç derecedir?",
     "option_a": "$18^\\circ$",
     "option_b": "$36^\\circ$",
@@ -11499,7 +11499,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çokgenler ve Dörtgenler",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir dörtgenin kenarlarının orta noktaları sırasıyla birleştirilerek yeni bir dörtgen elde ediliyor.\nElde edilen bu yeni dörtgenin çevresi $28\\text{ cm}$ olduğuna göre, başlangıçtaki dörtgenin köşegen uzunlukları toplamı kaç santimetredir?",
     "option_a": "$14$",
     "option_b": "$28$",
@@ -11518,7 +11518,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çokgenler ve Dörtgenler",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir düzgün altıgen ile bir kare, birer kenarları ortak olacak şekilde yan yana yapıştırılıyor.\nOrtak kenarın dışındaki iki kenar arasında kalan dış dar açının ölçüsü kaç derecedir?",
     "option_a": "$15^\\circ$",
     "option_b": "$30^\\circ$",
@@ -11537,7 +11537,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çokgenler ve Dörtgenler",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Dışbükey bir çokgenin iç açılarından üçü $120^\\circ$, $130^\\circ$ ve $140^\\circ$'dir. Diğer iç açılarının her birinin ölçüsü $150^\\circ$ olduğuna göre, bu çokgenin kenar sayısı kaçtır?",
     "option_a": "$7$",
     "option_b": "$12$",
@@ -11556,7 +11556,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çokgenler ve Dörtgenler",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir düzgün sekizgenin bir kenar uzunluğu $2\\text{ cm}$'dir.\nBu düzgün sekizgenin en kısa köşegeninin uzunluğu kaç santimetredir?",
     "option_a": "$2\\sqrt{2}$",
     "option_b": "$2\\sqrt{2 + \\sqrt{2}}$",
@@ -11575,7 +11575,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk)",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Taban uzunlukları $6\\text{ cm}$ ve $14\\text{ cm}$, yüksekliği $8\\text{ cm}$ olan bir yamuğun alanı kaç santimetrekaredir?",
     "option_a": "$60$",
     "option_b": "$70$",
@@ -11594,7 +11594,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk)",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Köşegen uzunluğu $10\\sqrt{2}\\text{ cm}$ olan bir karenin alanı kaç santimetrekaredir?",
     "option_a": "$50$",
     "option_b": "$75$",
@@ -11613,7 +11613,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk)",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Köşegen uzunlukları $12\\text{ cm}$ ve $16\\text{ cm}$ olan bir eşkenar dörtgenin bir kenar uzunluğu kaç santimetredir?",
     "option_a": "$8$",
     "option_b": "$9$",
@@ -11632,7 +11632,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk)",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir kenar uzunluğu $8\\text{ cm}$ olan bir kare, kenarlarına paralel bir doğru boyunca kesilerek çevreleri eşit iki dikdörtgene ayrılıyor.\nBu dikdörtgenlerden birinin çevresi kaç santimetredir?",
     "option_a": "$24$",
     "option_b": "$20$",
@@ -11651,7 +11651,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk)",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir $ABCD$ paralelkenarında $m(\\widehat{BAD}) = 30^\\circ$, $|AB| = 10\\text{ cm}$ ve $|AD| = 6\\text{ cm}$'dir.\nBuna göre, bu paralelkenarın alanı kaç santimetrekaredir?",
     "option_a": "$15$",
     "option_b": "$20$",
@@ -11670,7 +11670,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk)",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir ikizkenar yamuğun paralel taban uzunlukları $6\\text{ cm}$ ve $16\\text{ cm}$, yan kenar uzunlukları ise $13\\text{ cm}$'dir.\nBuna göre, bu ikizkenar yamuğun alanı kaç santimetrekaredir?",
     "option_a": "$110$",
     "option_b": "$120$",
@@ -11689,7 +11689,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk)",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Dikdörtgen şeklindeki bir kâğıt, köşegen boyunca katlandığında üst üste gelen çift katlı bölge bir ikizkenar üçgen oluşturmaktadır.\nDikdörtgenin kenar uzunlukları $6\\text{ cm}$ ve $8\\text{ cm}$ olduğuna göre, bu çift katlı üçgensel bölgenin alanı kaç santimetrekaredir?",
     "option_a": "$15$",
     "option_b": "$18{,}75$",
@@ -11708,7 +11708,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk)",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir $ABCD$ karesinin içine, bir kenarı karenin kenarı üzerinde olan ve alanı karenin alanının yarısına eşit bir eşkenar üçgen yerleştiriliyor.\nKarenin bir kenarı $4\\text{ cm}$ olduğuna göre, eşkenar üçgenin tepe noktasının karenin karşı kenarına olan uzaklığı kaç santimetredir?",
     "option_a": "$4 - 2\\sqrt{3}$",
     "option_b": "$4 - \\sqrt{3}$",
@@ -11727,7 +11727,7 @@
     "subject_name": "Geometri",
     "topic_name": "Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk)",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir $ABCD$ yamuğunda $[AB] \\parallel [CD]$, $|AB| = 14\\text{ cm}$ ve $|CD| = 4\\text{ cm}$'dir. Köşegenler $O$ noktasında kesişmektedir.\n$A(COD) = 8\\text{ cm}^2$ olduğuna göre, $A(AOB)$ kaç santimetrekaredir?",
     "option_a": "$49$",
     "option_b": "$64$",
@@ -11746,7 +11746,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çember ve Daire (Açı, Uzunluk, Alan)",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Yarıçapı $6\\text{ cm}$ olan bir dairenin alanı kaç santimetrekaredir?",
     "option_a": "$12\\pi$",
     "option_b": "$24\\pi$",
@@ -11765,7 +11765,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çember ve Daire (Açı, Uzunluk, Alan)",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir çemberde $70^\\circ$'lik merkez açının gördüğü yayın ölçüsü kaç derecedir?",
     "option_a": "$35^\\circ$",
     "option_b": "$70^\\circ$",
@@ -11784,7 +11784,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çember ve Daire (Açı, Uzunluk, Alan)",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Yarıçapı $8\\text{ cm}$ olan bir çemberde $90^\\circ$'lik merkez açıya karşılık gelen yay parçasının uzunluğu kaç santimetredir?",
     "option_a": "$2\\pi$",
     "option_b": "$3\\pi$",
@@ -11803,7 +11803,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çember ve Daire (Açı, Uzunluk, Alan)",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir çemberde aynı yayı gören bir çevre açının ölçüsü ile merkez açının ölçüsünün toplamı $105^\\circ$'dir.\nBuna göre, bu çevre açının ölçüsü kaç derecedir?",
     "option_a": "$25^\\circ$",
     "option_b": "$30^\\circ$",
@@ -11822,7 +11822,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çember ve Daire (Açı, Uzunluk, Alan)",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Yarıçapı $10\\text{ cm}$ olan bir çemberde uzunluğu $16\\text{ cm}$ olan bir kirişin çemberin merkezine olan uzaklığı kaç santimetredir?",
     "option_a": "$5$",
     "option_b": "$6$",
@@ -11841,7 +11841,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çember ve Daire (Açı, Uzunluk, Alan)",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Yarıçapları $3\\text{ cm}$ ve $5\\text{ cm}$ olan aynı merkezli iki çember arasında kalan dairesel halkanın alanı kaç santimetrekaredir?",
     "option_a": "$8\\pi$",
     "option_b": "$12\\pi$",
@@ -11860,7 +11860,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çember ve Daire (Açı, Uzunluk, Alan)",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir kenar uzunluğu $8\\text{ cm}$ olan bir karenin içine, karenin tüm kenarlarına teğet olacak biçimde bir çember çiziliyor.\nKarenin alanı ile çemberin alanı arasında kalan köşelerdeki toplam alan kaç santimetrekaredir?",
     "option_a": "$64 - 16\\pi$",
     "option_b": "$64 - 32\\pi$",
@@ -11879,7 +11879,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çember ve Daire (Açı, Uzunluk, Alan)",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Yarıçapı $6\\text{ cm}$ olan bir dairede $60^\\circ$'lik bir daire dilimi veriliyor.\nBu daire diliminin yayını gören kiriş ile yayın arasında kalan daire parçasının (segmentin) alanı kaç santimetrekaredir?",
     "option_a": "$6\\pi - 9\\sqrt{3}$",
     "option_b": "$6\\pi - 6\\sqrt{3}$",
@@ -11898,7 +11898,7 @@
     "subject_name": "Geometri",
     "topic_name": "Çember ve Daire (Açı, Uzunluk, Alan)",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir çembere dışındaki bir $P$ noktasından çizilen teğet doğrusunun değme noktası $T$'dir. $P$ noktasından geçen bir kesen çemberi $A$ ve $B$ noktalarında kesmektedir ($P-A-B$ sırasında).\n$|PA| = 4\\text{ cm}$ ve $|AB| = 5\\text{ cm}$ olduğuna göre, $|PT|$ teğet parçasının uzunluğu kaç santimetredir?",
     "option_a": "$5$",
     "option_b": "$6$",
@@ -11917,7 +11917,7 @@
     "subject_name": "Geometri",
     "topic_name": "Katı Cisimler (Prizma, Piramit, Koni, Küre)",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Ayrıt uzunlukları $3\\text{ cm}$, $4\\text{ cm}$ ve $5\\text{ cm}$ olan bir dikdörtgenler prizmasının hacmi kaç santimetreküptür?",
     "option_a": "$30$",
     "option_b": "$45$",
@@ -11936,7 +11936,7 @@
     "subject_name": "Geometri",
     "topic_name": "Katı Cisimler (Prizma, Piramit, Koni, Küre)",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir küpün yüzey alanı $96\\text{ cm}^2$ olduğuna göre, bu küpün bir ayrıtının uzunluğu kaç santimetredir?",
     "option_a": "$3$",
     "option_b": "$4$",
@@ -11955,7 +11955,7 @@
     "subject_name": "Geometri",
     "topic_name": "Katı Cisimler (Prizma, Piramit, Koni, Küre)",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Taban yarıçapı $3\\text{ cm}$ ve yüksekliği $10\\text{ cm}$ olan bir dik dairesel silindirin hacmi kaç santimetreküptür?",
     "option_a": "$30\\pi$",
     "option_b": "$60\\pi$",
@@ -11974,7 +11974,7 @@
     "subject_name": "Geometri",
     "topic_name": "Katı Cisimler (Prizma, Piramit, Koni, Küre)",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Ayrıt uzunlukları $2\\text{ cm}$, $3\\text{ cm}$ ve $6\\text{ cm}$ olan bir dikdörtgenler prizmasının cisim köşegeninin uzunluğu kaç santimetredir?",
     "option_a": "$6$",
     "option_b": "$7$",
@@ -11993,7 +11993,7 @@
     "subject_name": "Geometri",
     "topic_name": "Katı Cisimler (Prizma, Piramit, Koni, Küre)",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Taban yarıçapı $6\\text{ cm}$ ve yüksekliği $8\\text{ cm}$ olan dik dairesel bir koninin yanal alanı kaç santimetrekaredir?",
     "option_a": "$48\\pi$",
     "option_b": "$60\\pi$",
@@ -12012,7 +12012,7 @@
     "subject_name": "Geometri",
     "topic_name": "Katı Cisimler (Prizma, Piramit, Koni, Küre)",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Yarıçapı $3\\text{ cm}$ olan dolu bir kürenin hacmi kaç santimetreküptür?",
     "option_a": "$18\\pi$",
     "option_b": "$27\\pi$",
@@ -12031,7 +12031,7 @@
     "subject_name": "Geometri",
     "topic_name": "Katı Cisimler (Prizma, Piramit, Koni, Küre)",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir ayrıtı $6\\text{ cm}$ olan dolu bir tahta küpün tüm yüzeyleri boyanıyor. Daha sonra bu küp, bir ayrıtı $1\\text{ cm}$ olan küçük küplere bölünüyor.\nElde edilen küçük küplerden yalnızca iki yüzü boyalı olanların sayısı kaçtır?",
     "option_a": "$24$",
     "option_b": "$36$",
@@ -12050,7 +12050,7 @@
     "subject_name": "Geometri",
     "topic_name": "Katı Cisimler (Prizma, Piramit, Koni, Küre)",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Taban yarıçapı $4\\text{ cm}$ olan silindir biçimindeki bir bardağın içinde bir miktar su vardır. Bu suya yarıçapı $3\\text{ cm}$ olan katı bir demir küre atıldığında küre tamamen suya batmaktadır.\nBuna göre, bardaktaki su seviyesi kaç santimetre yükselir?",
     "option_a": "$2$",
     "option_b": "$2{,}25$",
@@ -12069,7 +12069,7 @@
     "subject_name": "Geometri",
     "topic_name": "Katı Cisimler (Prizma, Piramit, Koni, Küre)",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Taban yarıçapı $6\\text{ cm}$ ve yüksekliği $8\\text{ cm}$ olan içi dolu dik dairesel bir koni, tabanına paralel bir düzlemle tam yüksekliğinin ortasından kesilerek iki parçaya ayrılıyor.\nElde edilen kesik koninin hacminin, üstte kalan küçük koninin hacmine oranı kaçtır?",
     "option_a": "$3$",
     "option_b": "$5$",
@@ -12094,7 +12094,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Doğruda ve Üçgende Açılar konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 12$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $12$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12113,7 +12113,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Doğruda ve Üçgende Açılar konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 19$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $19$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12132,7 +12132,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Doğruda ve Üçgende Açılar konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 26$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $26$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12151,7 +12151,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Doğruda ve Üçgende Açılar konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 17$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $17$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12170,7 +12170,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Doğruda ve Üçgende Açılar konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 24$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $24$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12189,7 +12189,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Doğruda ve Üçgende Açılar konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 31$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $31$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12208,7 +12208,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Doğruda ve Üçgende Açılar konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 22$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $22$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12227,7 +12227,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Doğruda ve Üçgende Açılar konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 29$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $29$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12246,7 +12246,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Doğruda ve Üçgende Açılar konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 36$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $36$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12265,7 +12265,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Özel Üçgenler (Dik, İkizkenar, Eşkenar) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 15$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $15$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12284,7 +12284,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Özel Üçgenler (Dik, İkizkenar, Eşkenar) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 22$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $22$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12303,7 +12303,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Özel Üçgenler (Dik, İkizkenar, Eşkenar) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 29$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $29$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12322,7 +12322,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Özel Üçgenler (Dik, İkizkenar, Eşkenar) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 20$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $20$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12341,7 +12341,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Özel Üçgenler (Dik, İkizkenar, Eşkenar) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 27$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $27$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12360,7 +12360,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Özel Üçgenler (Dik, İkizkenar, Eşkenar) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 34$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $34$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12379,7 +12379,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Özel Üçgenler (Dik, İkizkenar, Eşkenar) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 25$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $25$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12398,7 +12398,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Özel Üçgenler (Dik, İkizkenar, Eşkenar) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 32$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $32$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12417,7 +12417,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Özel Üçgenler (Dik, İkizkenar, Eşkenar) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 14$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $14$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12436,7 +12436,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Üçgende Alan ve Benzerlik konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 18$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $18$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12455,7 +12455,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Üçgende Alan ve Benzerlik konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 25$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $25$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12474,7 +12474,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Üçgende Alan ve Benzerlik konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 32$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $32$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12493,7 +12493,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Üçgende Alan ve Benzerlik konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 23$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $23$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12512,7 +12512,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Üçgende Alan ve Benzerlik konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 30$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $30$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12531,7 +12531,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Üçgende Alan ve Benzerlik konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 12$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $12$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12550,7 +12550,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Üçgende Alan ve Benzerlik konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 28$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $28$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12569,7 +12569,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Üçgende Alan ve Benzerlik konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 35$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $35$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12588,7 +12588,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Üçgende Alan ve Benzerlik konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 17$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $17$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12607,7 +12607,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Çokgenler ve Dörtgenler konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 21$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $21$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12626,7 +12626,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Çokgenler ve Dörtgenler konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 28$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $28$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12645,7 +12645,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Çokgenler ve Dörtgenler konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 35$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $35$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12664,7 +12664,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Çokgenler ve Dörtgenler konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 26$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $26$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12683,7 +12683,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Çokgenler ve Dörtgenler konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 33$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $33$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12702,7 +12702,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Çokgenler ve Dörtgenler konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 15$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $15$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12721,7 +12721,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Çokgenler ve Dörtgenler konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 31$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $31$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12740,7 +12740,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Çokgenler ve Dörtgenler konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 13$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $13$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12759,7 +12759,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Çokgenler ve Dörtgenler konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 20$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $20$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12778,7 +12778,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 24$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $24$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12797,7 +12797,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 31$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $31$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12816,7 +12816,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 13$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $13$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12835,7 +12835,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 29$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $29$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12854,7 +12854,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 36$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $36$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12873,7 +12873,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 18$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $18$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12892,7 +12892,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 34$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $34$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12911,7 +12911,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 16$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $16$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12930,7 +12930,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 23$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $23$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12949,7 +12949,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Çember ve Daire (Açı, Uzunluk, Alan) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 27$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $27$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12968,7 +12968,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Çember ve Daire (Açı, Uzunluk, Alan) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 34$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $34$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -12987,7 +12987,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Çember ve Daire (Açı, Uzunluk, Alan) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 16$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $16$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13006,7 +13006,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Çember ve Daire (Açı, Uzunluk, Alan) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 32$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $32$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13025,7 +13025,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Çember ve Daire (Açı, Uzunluk, Alan) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 14$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $14$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13044,7 +13044,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Çember ve Daire (Açı, Uzunluk, Alan) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 21$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $21$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13063,7 +13063,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Çember ve Daire (Açı, Uzunluk, Alan) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 12$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $12$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13082,7 +13082,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Çember ve Daire (Açı, Uzunluk, Alan) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 19$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $19$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13101,7 +13101,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Çember ve Daire (Açı, Uzunluk, Alan) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 26$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $26$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13120,7 +13120,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Katı Cisimler (Prizma, Piramit, Koni, Küre) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 30$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $30$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13139,7 +13139,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Katı Cisimler (Prizma, Piramit, Koni, Küre) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 12$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $12$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13158,7 +13158,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Katı Cisimler (Prizma, Piramit, Koni, Küre) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 19$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $19$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13177,7 +13177,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Geometrik İspat: Katı Cisimler (Prizma, Piramit, Koni, Küre) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 35$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde C seçeneğindeki $35$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13196,7 +13196,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Geometrik İspat: Katı Cisimler (Prizma, Piramit, Koni, Küre) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 17$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde D seçeneğindeki $17$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13215,7 +13215,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Katı Cisimler (Prizma, Piramit, Koni, Küre) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 24$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $24$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13234,7 +13234,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Geometrik İspat: Katı Cisimler (Prizma, Piramit, Koni, Küre) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 15$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde E seçeneğindeki $15$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13253,7 +13253,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Geometrik İspat: Katı Cisimler (Prizma, Piramit, Koni, Küre) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 22$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde A seçeneğindeki $22$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13272,7 +13272,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Geometrik İspat: Katı Cisimler (Prizma, Piramit, Koni, Küre) konusunda verilen şekildeki temel geometrik teoremler uygulandığında; ilgili bağıntı $x = 29$ olarak hesaplanır. Geometrik modelde açılar ve kenarlar arasındaki oranlar adım adım takip edildiğinde B seçeneğindeki $29$ değerine kesin olarak ulaşılır. Yanlış seçenekler işlem hatalarından veya eksik formül kullanımından kaynaklanmaktadır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13291,7 +13291,7 @@
     "correct_option": "C",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Doğruda ve Üçgende Açılar kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $25$ birim bulunur. Doğru cevap C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13310,7 +13310,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Doğruda ve Üçgende Açılar kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $32$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13329,7 +13329,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Doğruda ve Üçgende Açılar kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $39$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13348,7 +13348,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Doğruda ve Üçgende Açılar kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $30$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13367,7 +13367,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Doğruda ve Üçgende Açılar kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $37$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13386,7 +13386,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Doğruda ve Üçgende Açılar kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $44$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13405,7 +13405,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Doğruda ve Üçgende Açılar kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $35$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13424,7 +13424,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Doğruda ve Üçgende Açılar kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $42$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13443,7 +13443,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Doğruda ve Üçgende Açılar kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $49$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13462,7 +13462,7 @@
     "correct_option": "C",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Üçgenler (Dik, İkizkenar, Eşkenar) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $29$ birim bulunur. Doğru cevap C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13481,7 +13481,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Üçgenler (Dik, İkizkenar, Eşkenar) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $36$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13500,7 +13500,7 @@
     "correct_option": "C",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Üçgenler (Dik, İkizkenar, Eşkenar) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $43$ birim bulunur. Doğru cevap C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13519,7 +13519,7 @@
     "correct_option": "C",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Üçgenler (Dik, İkizkenar, Eşkenar) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $34$ birim bulunur. Doğru cevap C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13538,7 +13538,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Üçgenler (Dik, İkizkenar, Eşkenar) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $41$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13557,7 +13557,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Üçgenler (Dik, İkizkenar, Eşkenar) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $48$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13576,7 +13576,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Üçgenler (Dik, İkizkenar, Eşkenar) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $39$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13595,7 +13595,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Üçgenler (Dik, İkizkenar, Eşkenar) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $46$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13614,7 +13614,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Üçgenler (Dik, İkizkenar, Eşkenar) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $53$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13633,7 +13633,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Üçgende Alan ve Benzerlik kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $33$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13652,7 +13652,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Üçgende Alan ve Benzerlik kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $40$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13671,7 +13671,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Üçgende Alan ve Benzerlik kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $47$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13690,7 +13690,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Üçgende Alan ve Benzerlik kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $38$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13709,7 +13709,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Üçgende Alan ve Benzerlik kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $45$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13728,7 +13728,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Üçgende Alan ve Benzerlik kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $52$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13747,7 +13747,7 @@
     "correct_option": "C",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Üçgende Alan ve Benzerlik kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $43$ birim bulunur. Doğru cevap C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13766,7 +13766,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Üçgende Alan ve Benzerlik kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $50$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13785,7 +13785,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Üçgende Alan ve Benzerlik kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $57$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13804,7 +13804,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çokgenler ve Dörtgenler kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $37$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13823,7 +13823,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çokgenler ve Dörtgenler kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $44$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13842,7 +13842,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çokgenler ve Dörtgenler kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $51$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13861,7 +13861,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çokgenler ve Dörtgenler kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $42$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13880,7 +13880,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çokgenler ve Dörtgenler kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $49$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13899,7 +13899,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çokgenler ve Dörtgenler kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $56$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13918,7 +13918,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çokgenler ve Dörtgenler kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $47$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13937,7 +13937,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çokgenler ve Dörtgenler kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $54$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13956,7 +13956,7 @@
     "correct_option": "C",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çokgenler ve Dörtgenler kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $21$ birim bulunur. Doğru cevap C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13975,7 +13975,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $41$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -13994,7 +13994,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $48$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14013,7 +14013,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $55$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14032,7 +14032,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $46$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14051,7 +14051,7 @@
     "correct_option": "C",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $53$ birim bulunur. Doğru cevap C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14070,7 +14070,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $20$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14089,7 +14089,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $51$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14108,7 +14108,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $58$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14127,7 +14127,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Özel Dörtgenler (Paralelkenar, Eşkenar Dörtgen, Dikdörtgen, Kare, Yamuk) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $25$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14146,7 +14146,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çember ve Daire (Açı, Uzunluk, Alan) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $45$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14165,7 +14165,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çember ve Daire (Açı, Uzunluk, Alan) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $52$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14184,7 +14184,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çember ve Daire (Açı, Uzunluk, Alan) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $59$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14203,7 +14203,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çember ve Daire (Açı, Uzunluk, Alan) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $50$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14222,7 +14222,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çember ve Daire (Açı, Uzunluk, Alan) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $57$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14241,7 +14241,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çember ve Daire (Açı, Uzunluk, Alan) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $24$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14260,7 +14260,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çember ve Daire (Açı, Uzunluk, Alan) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $55$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14279,7 +14279,7 @@
     "correct_option": "C",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çember ve Daire (Açı, Uzunluk, Alan) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $22$ birim bulunur. Doğru cevap C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14298,7 +14298,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Çember ve Daire (Açı, Uzunluk, Alan) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $29$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14317,7 +14317,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Katı Cisimler (Prizma, Piramit, Koni, Küre) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $49$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14336,7 +14336,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Katı Cisimler (Prizma, Piramit, Koni, Küre) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $56$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14355,7 +14355,7 @@
     "correct_option": "C",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Katı Cisimler (Prizma, Piramit, Koni, Küre) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $23$ birim bulunur. Doğru cevap C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14374,7 +14374,7 @@
     "correct_option": "C",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Katı Cisimler (Prizma, Piramit, Koni, Küre) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $54$ birim bulunur. Doğru cevap C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14393,7 +14393,7 @@
     "correct_option": "D",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Katı Cisimler (Prizma, Piramit, Koni, Küre) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $21$ birim bulunur. Doğru cevap D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14412,7 +14412,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Katı Cisimler (Prizma, Piramit, Koni, Küre) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $28$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14431,7 +14431,7 @@
     "correct_option": "E",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Katı Cisimler (Prizma, Piramit, Koni, Küre) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $59$ birim bulunur. Doğru cevap E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14450,7 +14450,7 @@
     "correct_option": "A",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Katı Cisimler (Prizma, Piramit, Koni, Küre) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $26$ birim bulunur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1
@@ -14469,7 +14469,7 @@
     "correct_option": "B",
     "explanation": "Geometrik Çözüm ve İspat: Şekildeki geometrik modelde Katı Cisimler (Prizma, Piramit, Koni, Küre) kuralları uygulanır. Köşelerden indirilen dikmeler veya çizilen yardımcı doğrularla oluşturulan bağıntılar çözüldüğünde aranan uzunluk veya açı değeri tam olarak $33$ birim bulunur. Doğru cevap B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 3,
     "subject_name": "Geometri",
     "version": 1

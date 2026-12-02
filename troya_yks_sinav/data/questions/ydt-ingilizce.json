@@ -5479,7 +5479,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 1,
-    "year": "2024 YDT Benzeri",
+    "year": null,
     "question_text": "Due to unexpected technical difficulties, the organizers decided to ---- the annual international conference until next spring.",
     "option_a": "accelerate",
     "option_b": "postpone",
@@ -5498,7 +5498,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 2,
-    "year": "2023 YDT Benzeri",
+    "year": null,
     "question_text": "The government launched an ambitious campaign to ---- poverty and improve healthcare infrastructure in rural areas.",
     "option_a": "stimulate",
     "option_b": "eradicate",
@@ -5517,7 +5517,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 3,
-    "year": "2022 YDT Benzeri",
+    "year": null,
     "question_text": "Scientists are working tirelessly to ---- an innovative solution that can efficiently filter microplastics out of drinking water reservoirs.",
     "option_a": "run out of",
     "option_b": "get away with",
@@ -5536,7 +5536,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 1,
-    "year": "2024 YDT Benzeri",
+    "year": null,
     "question_text": "---- the weather was extremely stormy and cold, thousands of dedicated fans arrived at the stadium to support their team.",
     "option_a": "Unless",
     "option_b": "Since",
@@ -5555,7 +5555,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 2,
-    "year": "2023 YDT Benzeri",
+    "year": null,
     "question_text": "By the time the rescue team finally ---- the remote mountain village, the volunteers ---- most of the damaged houses.",
     "option_a": "was reaching / have repaired",
     "option_b": "reached / had already repaired",
@@ -5574,7 +5574,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 3,
-    "year": "2022 YDT Benzeri",
+    "year": null,
     "question_text": "Had the engineers inspected the bridge cables more thoroughly prior to the storm, the tragic collapse ----.",
     "option_a": "could have been prevented",
     "option_b": "had been prevented",
@@ -5593,7 +5593,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 1,
-    "year": "2024 YDT Benzeri",
+    "year": null,
     "question_text": "----, many developing countries are heavily investing in solar and wind farms to meet their rising energy demands.",
     "option_a": "Even though coal is completely harmless to the atmosphere",
     "option_b": "As long as electric vehicles are banned worldwide",
@@ -5612,7 +5612,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 2,
-    "year": "2023 YDT Benzeri",
+    "year": null,
     "question_text": "While regular physical exercise significantly boosts cardiovascular health and cognitive function, ----.",
     "option_a": "athletes rarely need to pay attention to their daily hydration",
     "option_b": "most physicians recommend avoiding all forms of physical activity",
@@ -5631,7 +5631,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 3,
-    "year": "2022 YDT Benzeri",
+    "year": null,
     "question_text": "Archaeologists were astonished by the intricate craftsmanship of the golden artifacts discovered in the royal tomb, ----.",
     "option_a": "until all remaining relics were destroyed by modern erosion",
     "option_b": "which clearly indicated that the ancient civilization possessed advanced metallurgical techniques",
@@ -5650,7 +5650,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 1,
-    "year": "2024 YDT Benzeri",
+    "year": null,
     "question_text": "'Artificial intelligence has begun to transform healthcare by assisting doctors in diagnosing complex diseases accurately.'\nBu cümlenin en doğru Türkçe çevirisi aşağıdakilerden hangisidir?",
     "option_a": "Sağlık sektörü, yapay zekânın doktorların yerini almasıyla birlikte tamamen değişmiştir.",
     "option_b": "Doktorlar yapay zekâ sayesinde karmaşık hastalıkları kolayca teşhis ederek sağlık sistemini değiştirmişlerdir.",
@@ -5669,7 +5669,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 2,
-    "year": "2023 YDT Benzeri",
+    "year": null,
     "question_text": "'Temiz içme suyuna erişim, temel bir insan hakkı olmasına rağmen dünya genelinde milyonlarca insan hâlâ bu kaynaktan yoksundur.'\nBu cümlenin en uygun İngilizce çevirisi hangisidir?",
     "option_a": "Clean water is a human right, but governments refuse to distribute it to millions of citizens.",
     "option_b": "If clean drinking water were a basic right, millions of individuals would not suffer from thirst.",
@@ -5688,7 +5688,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 3,
-    "year": "2022 YDT Benzeri",
+    "year": null,
     "question_text": "'Bilim insanları, küresel ısınmanın deniz ekosistemleri üzerindeki yıkıcı etkilerini azaltmak için acil önlemler alınması gerektiğini ısrarla vurgulamaktadır.'\nBu cümlenin en doğru İngilizce dengi hangisidir?",
     "option_a": "Marine ecosystems have been destroyed by global warming, so scientists are taking urgent actions.",
     "option_b": "Scientists believe that preventing global warming is impossible without protecting all marine creatures.",
@@ -5707,7 +5707,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 1,
-    "year": "2024 YDT Benzeri",
+    "year": null,
     "question_text": "Honeybees play an indispensable role in maintaining terrestrial ecosystems and agriculture. By transferring pollen between flowering plants, they enable the reproduction of countless crops, including apples, almonds, and berries. However, widespread pesticide usage, habitat destruction, and climate anomalies have severely threatened bee colonies worldwide, endangering global food security.\nAccording to the passage, honeybees are crucial because ----.",
     "option_a": "their pollination activity enables the reproduction of numerous agricultural crops",
     "option_b": "their honey is the primary energy source for all mammals",
@@ -5726,7 +5726,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 2,
-    "year": "2023 YDT Benzeri",
+    "year": null,
     "question_text": "Deep-sea trenches, plunging thousands of meters beneath the ocean surface, represent one of Earth's most extreme environments. Deprived of sunlight and subjected to crushing hydrostatic pressure, these regions were once assumed to be barren wastelands. Nevertheless, oceanographic expeditions have uncovered thriving communities of bizarre organisms that derive their sustenance not from photosynthesis, but from chemosynthesis fueled by mineral-rich hydrothermal vents.\nIt can be inferred from the passage that life in deep-sea trenches ----.",
     "option_a": "consists exclusively of photosynthetic algae and giant coral reefs",
     "option_b": "is identical to the biodiversity found in shallow coastal waters",
@@ -5745,7 +5745,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 3,
-    "year": "2022 YDT Benzeri",
+    "year": null,
     "question_text": "The Library of Alexandria was renowned as the intellectual pinnacle of the ancient Mediterranean world. Founded in the 3rd century BCE under the Ptolemaic dynasty, it sought to compile a universal collection of all human knowledge. Scribes were dispatched across known lands to purchase, copy, or confiscate scrolls from arriving merchant ships. Although popularized myth attributes its demise to a single catastrophic inferno, historical consensus suggests it suffered a gradual decline punctuated by multiple fires, political upheaval, and dwindling imperial patronage.\nThe author emphasizes that the destruction of the Library of Alexandria ----.",
     "option_a": "was the outcome of a prolonged decay and various crises rather than a single sudden blaze",
     "option_b": "had absolutely no impact on the development of Western philosophy",
@@ -5764,7 +5764,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 1,
-    "year": "2024 YDT Benzeri",
+    "year": null,
     "question_text": "Emma: Are you planning to attend the guest lecture on renewable energy tomorrow?\nLiam: I really want to, but I have a major chemistry laboratory exam right after lunch.\nEmma: ----\nLiam: That would be fantastic! Please take comprehensive notes for me.",
     "option_a": "I forgot to register for the lecture as well.",
     "option_b": "Don't worry, I can share my detailed lecture notes and slides with you afterwards.",
@@ -5783,7 +5783,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 2,
-    "year": "2023 YDT Benzeri",
+    "year": null,
     "question_text": "Dr. Aris: Our recent clinical trial demonstrates that mindfulness meditation significantly lowers cortisol levels in chronic stress patients.\nJournalist: That sounds promising. Does this mean meditation could completely replace prescribed psychiatric medications?\nDr. Aris: ----\nJournalist: Understood. So it acts as a supportive lifestyle intervention rather than a standalone cure.",
     "option_a": "We have not analyzed any statistical data from our patients yet.",
     "option_b": "Not entirely; it serves as a complementary therapy alongside clinical treatment rather than a full substitute.",
@@ -5802,7 +5802,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 3,
-    "year": "2022 YDT Benzeri",
+    "year": null,
     "question_text": "Professor Vance: Notice how the author employs unreliable narration to mirror the protagonist's disintegrating mental equilibrium.\nStudent: But wouldn't an unreliable narrator alienate the readers and diminish their emotional investment in the plot?\nProfessor Vance: ----\nStudent: Ah, I see. By forcing us to decipher the truth ourselves, we become active participants in the narrative.",
     "option_a": "The author simply lacked the technical skill to construct a coherent plotline.",
     "option_b": "You are correct; most literary critics consider this technique a disastrous flaw.",
@@ -5821,7 +5821,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 1,
-    "year": "2024 YDT Benzeri",
+    "year": null,
     "question_text": "'No other land mammal on the African continent can match the exceptional sprinting velocity of the cheetah.'\nCümlesine anlamca en yakın olan seçenek hangisidir?",
     "option_a": "The cheetah rarely uses its speed when hunting prey in the grasslands.",
     "option_b": "The cheetah is faster over short distances than any other land mammal found in Africa.",
@@ -5840,7 +5840,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 2,
-    "year": "2023 YDT Benzeri",
+    "year": null,
     "question_text": "'Had the government not implemented stringent conservation quotas, several Atlantic fish stocks would have faced irreversible extinction.'\nCümlesine anlamca en yakın ifade hangisidir?",
     "option_a": "Fishermen voluntarily ceased all operations before the government could pass any quotas.",
     "option_b": "The strict quotas enforced by the government successfully prevented the permanent demise of various Atlantic fish species.",
@@ -5859,7 +5859,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 3,
-    "year": "2022 YDT Benzeri",
+    "year": null,
     "question_text": "'Only by integrating renewable energy with cutting-edge carbon capture technologies can heavily industrialized nations hope to achieve carbon neutrality by 2050.'\nCümlesine anlamca en yakın seçenek hangisidir?",
     "option_a": "Unless major industrial powers combine green energy sources with advanced carbon capture, reaching net-zero emissions by 2050 will remain unachievable.",
     "option_b": "Neither renewable energy nor carbon capture will play any substantial role in future climate policy.",
@@ -5878,7 +5878,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 1,
-    "year": "2024 YDT Benzeri",
+    "year": null,
     "question_text": "(I) The James Webb Space Telescope has revolutionized observational astrophysics since its deployment. (II) Operating primarily in the infrared spectrum, it can peer through dense cosmic dust clouds to view the earliest galaxies. (III) Its massive gold-coated beryllium mirror enables unprecedented light sensitivity. (IV) Commercial airline tickets have become significantly more expensive over the past decade due to fuel prices. (V) These groundbreaking capabilities allow astronomers to probe the atmospheric composition of distant exoplanets.\nNumaralanmış cümlelerden hangisi parçanın anlam akışını bozmaktadır?",
     "option_a": "IV",
     "option_b": "V",
@@ -5897,7 +5897,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 2,
-    "year": "2023 YDT Benzeri",
+    "year": null,
     "question_text": "(I) Urban green spaces, such as parks, botanical gardens, and rooftop forests, provide critical ecological benefits to modern metropolises. (II) They act as natural sponges, absorbing stormwater runoff and reducing the risk of urban flash floods. (III) Furthermore, tree canopies mitigate the urban heat island effect by shading concrete surfaces and cooling the air through evapotranspiration. (IV) Modern skyscrapers frequently feature underground parking facilities for corporate executives. (V) In addition to environmental advantages, accessible urban nature fosters psychological well-being and stress recovery among residents.\nParçanın anlam bütünlüğünü bozan cümle hangisidir?",
     "option_a": "I",
     "option_b": "V",
@@ -5916,7 +5916,7 @@
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "difficulty": 3,
-    "year": "2022 YDT Benzeri",
+    "year": null,
     "question_text": "Bioluminescence—the production and emission of light by living organisms—is widespread across marine taxa. ----. Some organisms, like the anglerfish, utilize a glowing lure dangling near their jaws to entice unwary prey. Others, including certain squid and jellyfish species, emit blinding flashes of light or luminous clouds to startle and evade encroaching predators. In still other cases, counterillumination enables animals to match ambient downwelling sunlight, effectively cloaking their silhouettes from observers below.\nParagrafta boş bırakılan yere düşüncenin akışına göre hangisi getirilmelidir?",
     "option_a": "Most land animals have completely abandoned the ability to produce bioluminescent enzymes",
     "option_b": "Deep-sea creatures are completely blind and cannot perceive any wavelengths of visible light",
@@ -5941,7 +5941,7 @@
     "correct_option": "D",
     "explanation": "Cümlede hızlı teknolojik gelişmeler nedeniyle birçok geleneksel makinenin 'artık kullanılmayan / modası geçmiş / işlevsiz' (obsolete) hale geldiği ve bu durumun fabrikaları ekipmanlarını yenilemeye zorladığı ifade edilmektedir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -5960,7 +5960,7 @@
     "correct_option": "A",
     "explanation": "Cümlede uzay ajanslarının yeni fırlatılan gözlemevinin uzak galaksiler ve ötegezegenler hakkında paha biçilmez veriler 'sağlamasını / sunmasını' (provide) umduğu belirtilmektedir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -5979,7 +5979,7 @@
     "correct_option": "D",
     "explanation": "Havalimanı pistlerini kaplayan yoğun sis nedeniyle uçuş koordinatörünün tüm sabah kalkışlarını görüş mesafesi düzelene kadar 'iptal etmek / ertelemek' (call off) zorunda kaldığı anlatılmaktadır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -5998,7 +5998,7 @@
     "correct_option": "C",
     "explanation": "'Although' ile kurulan tezatlık yapısında, teknik engellere rağmen ekibin prototipi teslim etmek için 'aralıksız, durup dinlenmeksizin, gayretle' (relentlessly) çalıştığı belirtilmektedir. B: isteksizce, C: belirsizce, D: yüzeysel olarak, E: neredeyse hiç.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6017,7 +6017,7 @@
     "correct_option": "A",
     "explanation": "Antik ticaret yolunu incelerken arkeologların kumların altına gömülü bozulmamış bir mermer lahitle 'tesadüfen karşılaştığı / bulduğu' (came across) ifade edilmektedir. Turn down: reddetmek, break into: zorla girmek, fall behind: geride kalmak, back down: geri adım atmak.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6036,7 +6036,7 @@
     "correct_option": "B",
     "explanation": "'Reliant on' kalıbı (dependent on / based on gibi) bir şeye bağımlı/dayalı olmayı ifade eder. Kurak tarım yerleşimlerinin istikrarının yeraltı suyu besleme sistemlerine dayalı olduğu belirtilmektedir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6055,7 +6055,7 @@
     "correct_option": "C",
     "explanation": "Mikroplastiklerin birikiminin yırtıcıların doğurganlığı ve hücresel bütünlüğü üzerinde 'zararlı / yıkıcı' (detrimental) bir etki yarattığı ifade edilmektedir. Plausible: makul, redundant: gereksiz/fazlalık, frivolous: ciddiyetsiz/boş, negligible: göz ardı edilebilir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6074,7 +6074,7 @@
     "correct_option": "D",
     "explanation": "Orman komisyonlarının yangınları hafifletmek için proaktif kontrollü yakma protokollerine ve çalı temizleme girişimlerine 'başlaması / girişmesi' (embark on) gerektiği belirtilmektedir. Rule out: elemek/hariç tutmak, put up with: katlanmak, do away with: yürürlükten kaldırmak/ortadan kaldırmak, back out of: caymak/vazgeçmek.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6093,7 +6093,7 @@
     "correct_option": "E",
     "explanation": "İklim bilimi literatüründe sera gazlarının kutupsal ısınmayı tetiklediği konusunda ezici bir 'fikir birliği / uzlaşı' (consensus) bulunduğu ifade edilmektedir. Discrepancy: tutarsızlık/çelişki, contradiction: tezat, deficiency: eksiklik, ambiguity: belirsizlik.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6112,7 +6112,7 @@
     "correct_option": "A",
     "explanation": "'By the time + Past Simple' (reached) yapısı, o andan daha önce tamamlanan bir geçmiş eylemi ifade etmek için Past Perfect (had already evacuated) gerektirir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6131,7 +6131,7 @@
     "correct_option": "B",
     "explanation": "Kesin yasaklama ve güvenlik kuralı bildirildiğinde 'must not' (girmemelidir / girmesi yasaktır) kullanılır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6150,7 +6150,7 @@
     "correct_option": "D",
     "explanation": "Havanın olağanüstü soğuk ve rüzgarlı olmasına rağmen binlerce koşucunun maratonu tamamladığı zıtlık ilişkisi 'Although' (-e rağmen) bağlacı ile sağlanır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6169,7 +6169,7 @@
     "correct_option": "C",
     "explanation": "'The ancient manuscripts (which were) discovered...' yapısında kısaltma (participle reduction) edilgen olduğu için Past Participle olan 'discovered' (keşfedilen) kullanılır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6188,7 +6188,7 @@
     "correct_option": "A",
     "explanation": "Devrik Type 3 koşul cümlesidir (Inverted Conditional: 'Had + Subject + V3'). 'If the engineers had identified...' yapısı 'Had the structural engineers identified...' şeklinde devrilir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6207,7 +6207,7 @@
     "correct_option": "E",
     "explanation": "İlk cümlede elektrikli araçların egzoz emisyonu üretmediği olumlu yönü, noktalı virgülden sonra ise çevresel ayak izinin elektriğin nasıl üretildiğine bağlı olduğu zıtlığı verilir. Bu geçişi 'however' (ancak / bununla birlikte) sağlar.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6226,7 +6226,7 @@
     "correct_option": "B",
     "explanation": "'Subject + be believed + to infinitive' yapısında, inanılan durum geçmişte tamamlanmış bir süreci ('millions of years before') anlattığı için Perfect Infinitive olan 'to have developed' kullanılır.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6245,7 +6245,7 @@
     "correct_option": "B",
     "explanation": "'Scarcely / Hardly ... when' ve 'No sooner ... than' kalıpları zaman zıtlığı ve ardışıklık bildirir. 'Scarcely had + S + V3 ... when + S + V2' kuralına göre doğru bağlaç 'when'dir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6264,7 +6264,7 @@
     "correct_option": "C",
     "explanation": "Geçmişe yönelik güçlü kanıta dayalı kesin çıkarım (past deduction) yapıldığında 'must have + V3' (olmuş olmalı / kesinlikle öyleydi) kullanılır. Bazalt tabakasının devasa kalınlığı geçmişteki patlamanın modellerden çok daha şiddetli olduğunu kanıtlamaktadır.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6283,7 +6283,7 @@
     "correct_option": "B",
     "explanation": "Üniversitelerin esnek akşam ve online programlar sunmasının gerekçesi 'çalışan profesyonellere imkan sağlamak amacıyla' (In order to accommodate working professionals) ifadesidir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6302,7 +6302,7 @@
     "correct_option": "B",
     "explanation": "'Unless + Present' (sulama teknikleri modernize edilmedikçe) şartına bağlı gelecekteki olumsuz sonuç Main Clause'da Future Simple ile verilir: 'bölgesel akiferler geri döndürülemez bir tükeniş yaşayacaktır' (regional aquifers will suffer irreversible depletion).",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6321,7 +6321,7 @@
     "correct_option": "A",
     "explanation": "Çatı güneş panellerinin yaygınlaşmasının mantıksal nedeni 'ev faturalarını ve karbon ayak izini önemli ölçüde düşürmeleridir' (because they substantially cut household utility bills and carbon footprints).",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6340,7 +6340,7 @@
     "correct_option": "A",
     "explanation": "'While' (iken / -e karşın) zıtlık bildirir: Nörobilimciler beyin kabuğunun birçok bölgesini haritalandırmış olmalarına rağmen, bilinçli algının altında yatan kesin mekanizmalar hâlâ büyük ölçüde gizemini korumaktadır (remain largely elusive).",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6359,7 +6359,7 @@
     "correct_option": "B",
     "explanation": "Antibiyotiklerin tıp alanındaki büyük başarısına karşın ('Although...'), yaygın aşırı kullanımlarının ilaca dirençli patojenlerin (süper bakterilerin) ortaya çıkışını hızlandırdığı zıtlığı anlamı tamamlar.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6378,7 +6378,7 @@
     "correct_option": "D",
     "explanation": "'Just as ... so / main clause' benzerlik ve paralellik kurar: Biyoçeşitliliğin ekolojik habitatların dengesi için temel olması gibi, kültürel ve dilsel çeşitlilik de insan toplumlarında dayanıklılık ve yaratıcı sorun çözmeyi teşvik eder.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6397,7 +6397,7 @@
     "correct_option": "A",
     "explanation": "'So + adj + verb + subject + that ...' (devrik so...that kalıbı) yapısı: Yağmur ormanlarındaki karşılıklı ağlar o kadar karmaşık ve hassas dengededir ki, tek bir tohum dağıtıcı kuş türünün bölgesel yok oluşu bile zincirleme bitki kayıplarını tetikleyebilir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6416,7 +6416,7 @@
     "correct_option": "D",
     "explanation": "'Far from being...' (yerel bir kriz olmaktan çok uzak olan 1873 paniği), uluslararası bankacılık ağlarının o dönemde ne kadar iç içe geçmiş ve birbirine bağlı hale geldiğini kanıtlamıştır.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6435,7 +6435,7 @@
     "correct_option": "A",
     "explanation": "'Despite...' (derin deniz tabanlarının cansız çöller olduğu yönündeki köklü kabule rağmen), okyanusbilimciler tamamen kemosentezle beslenen gelişkin ekosistemlerin varlığını ortaya çıkarmışlardır.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6454,7 +6454,7 @@
     "correct_option": "B",
     "explanation": "'not only ... but also ...' yapısı Türkçede 'yalnızca ... kalmaz, aynı zamanda ... de' kalıbı ile tam olarak B seçeneğinde doğru ve eksiksiz çevrilmiştir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6473,7 +6473,7 @@
     "correct_option": "D",
     "explanation": "'Yapay zekâ teknolojileri' (özne -> Artificial intelligence technologies), 'hayati bir rol oynamaktadır' (yüklem -> play a vital role), 'sağlık sektöründe hastalıkların erken teşhis edilmesinde' (in the early diagnosis of diseases in the healthcare sector) tam karşılığı A'dır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6492,7 +6492,7 @@
     "correct_option": "B",
     "explanation": "'Many migratory bird species' (Birçok göçmen kuş türü), 'travel thousands of kilometers each autumn' (her sonbaharda binlerce kilometre yol kateder), 'to find warmer climates and abundant food sources' (daha sıcak iklimler ve bol besin kaynakları bulmak için). Doğru çeviri B'dir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6511,7 +6511,7 @@
     "correct_option": "B",
     "explanation": "'Küresel iklim krizinin etkilerini hafifletmek amacıyla' (In order to mitigate the impacts of the global climate crisis), 'hükümetler ... yatırımlarını hızlandırmak zorundadır' (governments must accelerate renewable energy investments). Tam ve doğru karşılık B seçeneğidir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6530,7 +6530,7 @@
     "correct_option": "C",
     "explanation": "'The James Webb Space Telescope' (özne), 'has provided astronomers with unprecedented images of the earliest galaxies formed after the Big Bang' (sağlamıştır). C seçeneği kelimesi kelimesine ve dilbilgisel yapısıyla örtüşmektedir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6549,7 +6549,7 @@
     "correct_option": "D",
     "explanation": "'Since ancient times' (Antik çağlardan beri), 'humans have created calendars and navigated' (insanlar takvimler oluşturmuş ve yönlerini bulmuşlardır), 'by observing the movements of stars in the night sky' (yıldızların hareketlerini gözlemleyerek). Doğru yanıt D'dır.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6568,7 +6568,7 @@
     "correct_option": "B",
     "explanation": "'Recent neuroimaging studies suggest that...' (Son nörogörüntüleme çalışmaları ... öne sürmektedir), 'bilingual individuals exhibit greater cognitive flexibility' (iki dilli bireylerin daha yüksek bilişsel esneklik sergilediğini), 'and are better equipped to delay the onset of age-related mental decline' (ve yaşa bağlı zihinsel gerilemenin başlangıcını geciktirmede daha donanımlı olduğunu). B eksiksiz çeviridir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6587,7 +6587,7 @@
     "correct_option": "B",
     "explanation": "'Derin deniz hidrotermal bacalarının keşfi' (The discovery of deep-sea hydrothermal vents), 'biyolojideki temel kabulleri kökten sarsmıştır' (has fundamentally shaken core assumptions in biology), 'yaşamın güneş ışığının tamamen yokluğunda bile kimyasal enerjiyle gelişebileceğini kanıtlayarak' (by proving that life can thrive on chemical energy even in the complete absence of sunlight). Doğru çeviri B'dir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6606,7 +6606,7 @@
     "correct_option": "C",
     "explanation": "'Although quantum computing promises to revolutionize...' (Kuantum hesaplama ... devrim yaratmayı vadetse de), 'overcoming quantum decoherence remains the most formidable technological hurdle' (kuantum uyumsuzluğunun üstesinden gelmek en zorlu teknolojik engel olmaya devam etmektedir). Tam eşleşme C seçeneğidir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6625,7 +6625,7 @@
     "correct_option": "B",
     "explanation": "Parçada İpek Yolu'nun tek bir yol değil, Doğu Asya ile Akdeniz'i birbirine bağlayan, ticaret mallarının yanı sıra fikirleri ve sanatı da taşıyan karmaşık bir rotalar ağı ('an intricate network of overland trade routes... served as a dynamic conduit for ideas') olduğu belirtilmiştir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6644,7 +6644,7 @@
     "correct_option": "B",
     "explanation": "Metinde 'alongside commercial commodities, the Silk Road served as a dynamic conduit for ideas, scientific knowledge, artistic styles, and religious philosophies' ifadesiyle B seçeneği açıkça belirtilmektedir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6663,7 +6663,7 @@
     "correct_option": "E",
     "explanation": "Metinde uykunun pasif bir dinlenme olmadığı, beynin anıları pekiştirip düzenlediği ve hücresel atıkları (beta-amiloid gibi) temizlediği ifade edilmektedir ('actively processes memories and flushes out metabolic waste products').",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6682,7 +6682,7 @@
     "correct_option": "E",
     "explanation": "Metinde canlıların bu ışığı avlanma (av çekme), kamuflaj (counterillumination) ve avcıları şaşırtma gibi çeşitli hayatta kalma amaçları için kullandığı açıkça açıklanmıştır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6701,7 +6701,7 @@
     "correct_option": "D",
     "explanation": "Metindeki 'where sunlight fails to penetrate beyond two hundred meters' ifadesinden, 200 metrenin ötesindeki derinliklerde güneş ışığının ortamı aydınlatmaya yetmediği (karanlık olduğu) çıkarımı yapılır.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6720,7 +6720,7 @@
     "correct_option": "C",
     "explanation": "Metinde yerleşik tarıma geçişin artılarına (nüfus artışı, uzmanlaşma, hiyerarşi) karşın, erken çiftçilerin daha fazla bulaşıcı hastalık ve beslenme yetersizliği çektiği ('greater infectious disease burdens and nutritional deficiencies') belirtilerek, karmaşık toplumsal yapılara olanak sağlamasına rağmen biyolojik bedelleri de olduğu (significant biological trade-offs) ima edilmektedir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6739,7 +6739,7 @@
     "correct_option": "B",
     "explanation": "Metinde kentsel ısı adalarının bitki örtüsünün yerini asfalt ve beton gibi koyu ve geçirimsiz yüzeylerin alması ve araçlardan/klimalardan kaynaklanan yapay atık ısının salınmasıyla şiddetlendiği açıkça belirtilmiştir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6758,7 +6758,7 @@
     "correct_option": "E",
     "explanation": "Parçada yüksek yansıtıcılığa sahip çatılar ve bitkilendirilmiş alanların aşırı ısı adası etkisine karşı pasif müdahaleler olarak önerildiği belirtilmiştir; bu da güneş ışığını yansıtarak ve terleme/buharlaşma sağlayarak ısı birikimini azalttığı çıkarımını doğrular.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6777,7 +6777,7 @@
     "correct_option": "C",
     "explanation": "Metin kentsel ısı adalarının tanımını, oluşum nedenlerini (sürücülerini/dinamiklerini) ve mimari çözüm yollarını (hafifletme yöntemlerini) ele aldığı için en uygun başlık 'Urban Heat Islands: Drivers, Dynamics, and Architectural Mitigation'dır.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6796,7 +6796,7 @@
     "correct_option": "A",
     "explanation": "Selin'in 'That's a wonderful suggestion! The university library has private silent cubicles...' cevabından, Mert'in yurt yerine üniversite kütüphanesinde çalışmayı önerdiği anlaşılmaktadır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6815,7 +6815,7 @@
     "correct_option": "B",
     "explanation": "Demir düşüklüğüne bağlı yorgunluk şikayetinde doktorun yapacağı uygun ve tıbbi tavsiye: Demir takviyesi yazıp koyu yeşil yapraklı sebzeler ve baklagiller tüketmesini önermektir (B seçeneği).",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6834,7 +6834,7 @@
     "correct_option": "A",
     "explanation": "Can'ın 'Exactly, fewer motor vehicles on the road will significantly reduce air pollution...' tepkisiyle uyumlu olan, bisiklet sürmeyi daha güvenli ve hızlı hale getireceğini söyleyen A seçeneğidir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6853,7 +6853,7 @@
     "correct_option": "D",
     "explanation": "Profesörün 'That would be ideal. Add a comparative case study showing how feed-in tariffs... stimulated private solar adoption' yanıtı, öğrencinin 'Son önerilerimi somutlaştırmak için belirli ekonomik teşvik çerçeveleri eklemeli miyim?' (D seçeneği) sorusuna doğrudan bir cevaptır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6872,7 +6872,7 @@
     "correct_option": "D",
     "explanation": "Zeynep'in 'That's somewhat reassuring, but users should still make sure...' (Bu bir nebze rahatlatıcı ama yine de...) demesi, Burak'ın güvenlik önlemlerinden (uçtan uca şifreleme ve otomatik yamalar) bahsedip onu rahatlattığını gösterir (D seçeneği).",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6891,7 +6891,7 @@
     "correct_option": "A",
     "explanation": "Arkeolog A'nın 'Not necessarily... indicating cultural diffusion rather than direct importation' (Şart değil... doğrudan ithalattan ziyade kültürel yayılmayı gösteriyor) cevabı, B'nin 'Yani onların deniz ticaretiyle bitmiş lüks eşyalar olarak ithal edildiğini mi varsayıyorsun?' (A seçeneği) sorusuna doğrudan yanıttır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6910,7 +6910,7 @@
     "correct_option": "A",
     "explanation": "Gazetecinin 'So establishing sovereign wealth funds alongside industrial diversification provides a vital stabilization cushion' özetine kaynaklık eden ifade Ekonomistin 'fiyatların yüksek olduğu dönemlerde döngü karşıtı varlık fonları kurmak ve yerli üretime sermaye aktarmak' önerisidir (A seçeneği).",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6929,7 +6929,7 @@
     "correct_option": "C",
     "explanation": "Küratörün 'Precisely; as long as the digital modifications remain non-invasive and reversible...' (Kesinlikle; dijital müdahaleler invaziv olmayıp tersine çevrilebilir olduğu sürece...) onayı, Restoratörün 'Temassız dijital projeksiyonlar hassas yüzeyi fiziksel olarak değiştirmeden kayıp pigmentleri görmeyi sağlar' görüşüne (C seçeneği) onay vermektedir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6948,7 +6948,7 @@
     "correct_option": "B",
     "explanation": "Yazılım liderinin 'dağıtık izleme (distributed tracing) ve otomatik orkestrasyon olmadan gecikmeleri teşhis etmenin kabus olacağı' vurgusu, Baş Mimarın 'Hizmetleri parçalamadan önce uçtan uca telemetri ve gözlemlenebilirlik (observability) altyapısının kurulması gerektiği' uyarısını tamamlar (B seçeneği).",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6967,7 +6967,7 @@
     "correct_option": "B",
     "explanation": "Cümle 'Dünya'daki hiçbir çöl kuzey Şili'deki Atacama Çölü'nden daha az yıllık yağış almaz' demektir. Bu da Atacama'nın yıllık yağış açısından dünyanın en kurak çölü olduğu anlamına gelir (B seçeneği).",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -6986,7 +6986,7 @@
     "correct_option": "B",
     "explanation": "Arkadaşın panik içindeyken bulut kelime işlemcisinin otomatik sürüm geçmişi (version history) kaydettiğini bilerek sakinleştirici ve pratik öneri B seçeneğinde verilmiştir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7005,7 +7005,7 @@
     "correct_option": "B",
     "explanation": "İlk cümlenin anlamı: Elektrikli araçlar başlangıçta daha yüksek satın alma fiyatına sahip olsa da, kullanım ömrü boyunca bakım ve yakıt giderleri geleneksel araçlara kıyasla çok daha düşüktür. B seçeneği bu anlamı tam olarak karşılar.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7024,7 +7024,7 @@
     "correct_option": "A",
     "explanation": "'Had the startup carried out... they would not have incurred...' (Type 3 conditional) cümlesi, girişimin cihazı piyasaya sürmeden önce pazar analizini yapmadığını ve bu yüzden felaket boyutunda mali kayıplar yaşadığını ifade eder (A seçeneği).",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7043,7 +7043,7 @@
     "correct_option": "B",
     "explanation": "Oturum başkanı olarak diğer konuşmacıların vaktini korumak için nezaketle ama kararlılıkla araya girmek B seçeneğindeki profesyonel üslupla mümkündür.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7062,7 +7062,7 @@
     "correct_option": "A",
     "explanation": "Hastane patojenleri arasında antimikrobiyal direncin hızla yayılması yeni tedavi müdahaleleri geliştirmenin zorunluluğunu vurgulamaktadır cümlesinin en yakın anlamı A seçeneğidir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7081,7 +7081,7 @@
     "correct_option": "B",
     "explanation": "Cümle: Temel bir bilimsel paradigma değişimi nadiren tek bir izole buluşla gerçekleşir; bunun yerine onlarca yıl boyunca biriken kademeli ampirik gözlemlerin sentezini yansıtır. B seçeneği bu cümlenin birebir anlamca en yakın yeniden ifadesidir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7100,7 +7100,7 @@
     "correct_option": "B",
     "explanation": "Lider olarak veri açığı riskinin kabul edilemez olduğunu, lansmanın ertelenmesi rahatsızlık yaratsa dahi yasal ve güvenlik sorumlulukları nedeniyle ertelemenin zorunlu olduğunu kararlı ve profesyonel bir şekilde ifade eden seçenek B'dir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7119,7 +7119,7 @@
     "correct_option": "C",
     "explanation": "Geçmişte (20. yüzyıl sonlarında) karbonsuzlaşma ve ağaçlandırma taahhütleri hayata geçirilmiş olsaydı kutup buzullarının geri dönüşsüz istikrarsızlaşması bu kadar ürkütücü bir yakınlıkla yaklaşmazdı. Yani bu adımlar geciktiği için kutup buzullarının çöküşü endişe verici bir hızla yaklaşmaktadır (C seçeneği).",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7138,7 +7138,7 @@
     "correct_option": "C",
     "explanation": "Paragraf suyun vücut fonksiyonları ve sağlık için önemini (hidrasyon, besin taşınması, yorgunluğu önleme) anlatırken, III numaralı cümle çok uluslu içecek şirketlerinin spor yayınlarındaki ünlü reklam harcamalarından bahsederek akışı ve konuyu tamamen bozmaktadır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7157,7 +7157,7 @@
     "correct_option": "B",
     "explanation": "Paragrafta bal arılarının tozlaşmadaki hayati rolü anlatılmakta ve 'Consequently, the widespread colony collapse...' denmektedir. Boşluğa arıların tozlaşma hizmeti olmadan tarımsal ürün veriminin felaket boyutunda düşeceğini belirten B seçeneği tam oturmaktadır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7176,7 +7176,7 @@
     "correct_option": "B",
     "explanation": "Paragraf yabancı dil öğrenmenin zihinsel ve kariyer faydalarını anlatırken, III numaralı cümle tatil dönemindeki uçak bileti fiyatlarının artışından bahsederek anlam bütünlüğünü bozmaktadır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7195,7 +7195,7 @@
     "correct_option": "D",
     "explanation": "Metin jeotermal enerjinin temiz, sürekli ve baz yük elektrik üretme özelliklerini ile sınırlılıklarını tartışırken, IV numaralı cümle derin deniz petrol sondaj platformlarından ve petrol sızıntısı riskinden bahsederek konu bütünlüğünü bozmaktadır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7214,7 +7214,7 @@
     "correct_option": "B",
     "explanation": "El yazması kitapların pahalı ve ulaşılamaz olmasından, birkaç on yıl içinde milyonlarca kitabın dolaşıma girip bilginin demokratikleşmesine geçişi sağlayan anahtar cümle 'Gutenberg'in mekanizasyonunun üretim maliyetlerini düşürmesi ve bilginin benzeri görülmemiş biçimde yayılmasını sağlamasıdır' (B seçeneği).",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7233,7 +7233,7 @@
     "correct_option": "C",
     "explanation": "Paragraf mercan resiflerini ve deniz suyu sıcaklıklarının artmasıyla oluşan mercan beyazlamasını (coral bleaching) anlatırken, III numaralı cümle derin okyanus çukurlarının levha tektoniğiyle oluşumundan bahsederek akışı bozmaktadır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7252,7 +7252,7 @@
     "correct_option": "D",
     "explanation": "Paragraf yetişkin beyninin yapısal olarak değişebildiği nöroplastisite (neuroplasticity) gerçeğini ve klinik önemini anlatmaktadır. IV numaralı cümle ise 19. yüzyılın sahte bilimi olan frenolojiden (kafatası çıkıntılarından karakter okuma) bahsederek metnin akışını tamamen bozmaktadır.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7271,7 +7271,7 @@
     "correct_option": "A",
     "explanation": "Boşluktan sonraki 'If supreme tribunals come to be regarded as partisan political actors... the moral legitimacy... erodes' cümlesi, yargı denetiminin kamusal tarafsızlık algısına ve güvene dayandığını belirten A seçeneğindeki 'However, the institutional authority of judicial review depends fundamentally upon public trust in judicial impartiality...' ifadesini doğrudan tamamlar.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7290,7 +7290,7 @@
     "correct_option": "C",
     "explanation": "Paragraf ortak kaynakların trajedisi (tragedy of the commons) ve Elinor Ostrom'un topluluk temelli sürdürülebilir yönetim bulgularını anlatırken, III numaralı cümle kripto para ve blokzincir madenciliğinden bahsederek metnin konusunu ve bütünlüğünü bozmaktadır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7309,7 +7309,7 @@
     "correct_option": "E",
     "explanation": "\"Vital\" (hayati, çok önemli) sıfatı bağlama tam olarak uygundur. Yenilenebilir enerji kaynaklarının küresel karbon salınımlarını azaltmada hayati bir rol oynayacağı belirtilmektedir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7328,7 +7328,7 @@
     "correct_option": "C",
     "explanation": "\"Reduce\" (azaltmak, kısmak) fiili bütçe kısıntıları nedeniyle çalışma saatlerini azaltmayı mantıksal olarak ifade eder.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7347,7 +7347,7 @@
     "correct_option": "D",
     "explanation": "\"Call off\" (iptal etmek) phrasal verb'ü beklenmeyen durum nedeniyle konferansın iptal edilmesini ifade eder.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7366,7 +7366,7 @@
     "correct_option": "A",
     "explanation": "\"Flawless\" (kusursuz, lekesiz) sıfatı 'maintain a flawless reputation' tamlamasıyla müşteriler nezdinde lekesiz bir itibar korumayı ifade eder.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7385,7 +7385,7 @@
     "correct_option": "E",
     "explanation": "\"Carry out\" (yürütmek, gerçekleştirmek, uygulamak) fiili 'carry out an investigation' (soruşturma yürütmek) kalıbıyla tam uyumludur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7404,7 +7404,7 @@
     "correct_option": "C",
     "explanation": "'Concerned about' (bir şey hakkında endişeli) ve 'decline in' (bir şeyde düşüş/gerileme) edat kullanımları kural olarak bir araya gelir.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7423,7 +7423,7 @@
     "correct_option": "C",
     "explanation": "\"Undermined\" (baltalamak, temelini sarsmak, zayıflatmak) fiili doğrulanmamış iddiaların kamu güvenini sarsmasını tam ifade eder.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7442,7 +7442,7 @@
     "correct_option": "D",
     "explanation": "\"Stave off\" (geciktirmek, savuşturmak, ötelemek) phrasal verb'ü kaçınılmaz bir çatışmayı geçici olarak ertelemeyi ifade eden üst düzey bir fiildir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7461,7 +7461,7 @@
     "correct_option": "A",
     "explanation": "\"Spurious\" (sahte, temelsiz, yanıltıcı) sıfatı ampirik yöntemlerin bilimsel geçerlilikten yoksun olduğunu belirtmek için kullanılır.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7480,7 +7480,7 @@
     "correct_option": "B",
     "explanation": "Cümle geçmişteki koşulun (had introduced) günümüzdeki sonucunu (would not be - mixed conditional) ifade etmektedir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7499,7 +7499,7 @@
     "correct_option": "E",
     "explanation": "İlk kısım kısaltılmış pasif sıfat tamlamasıdır (which were discovered -> discovered); ikinci kısım ise şu anki restorasyonu anlatan şimdiki zaman pasifidir (are being restored).",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7518,7 +7518,7 @@
     "correct_option": "C",
     "explanation": "İlk cümle olumlu özelliklerden bahsederken, noktalı virgülden sonraki cümle bir kısıtlamayı/olumsuzluğu (zıtlık) vermektedir; bu nedenle 'however' (ancak) gereklidir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7537,7 +7537,7 @@
     "correct_option": "A",
     "explanation": "\"By the end of the 21st century\" zaman ifadesi gelecekte belirli bir ana kadar tamamlanmış olacak eylemleri bildiren 'Future Perfect Tense' (will have completed) kullanımını gerektirir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7556,7 +7556,7 @@
     "correct_option": "D",
     "explanation": "\"Hardly ... when\" (tam yapmıştı ki ... oldu) yapısı devrik cümle kalıbıdır ve geçmişteki ardışık olayları vurgular.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7575,7 +7575,7 @@
     "correct_option": "B",
     "explanation": "Geçmişe dönük güçlü olasılık bildiren modal yapısı 'might have used' ve geçmişteki bilim insanlarının düşüncesini anlatan 'thought' tam uyumludur.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7594,7 +7594,7 @@
     "correct_option": "C",
     "explanation": "Cümle başında eşzamanlı aktif durum bildiren ulaç (participle reduction) olarak 'Living under extreme hydrostatic pressure' (aşırı hidrostatik basınç altında yaşayan...) yapısı en doğrudur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7613,7 +7613,7 @@
     "correct_option": "E",
     "explanation": "\"Under no circumstances\" olumsuz zarf tamlamasıyla başlayan cümle devrik (inversion) ve verilerin aktarılması açısından pasif (be transferred) olmalıdır: 'Under no circumstances should the data be transferred...'.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7632,7 +7632,7 @@
     "correct_option": "B",
     "explanation": "\"Recommended that\" yapısı 'subjunctive mood' gerektirir (be suspended); zaman bağlacı 'until' sonrası ise 'have been thoroughly evaluated' biçiminde tamamlanır.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7651,7 +7651,7 @@
     "correct_option": "C",
     "explanation": "\"Although\" zıtlık bağlacı olumlu bir durumu (incredible processing power) olumsuz/yetersiz bir durumla (battery lifespan fails to satisfy) bağlar.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7670,7 +7670,7 @@
     "correct_option": "D",
     "explanation": "Ekran ışığının melatonin salgılanmasını geciktirmesi, uzmanların uyumadan önce mobil cihaz kullanmamayı tavsiye etmesinin mantıklı gerekçesidir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7689,7 +7689,7 @@
     "correct_option": "B",
     "explanation": "Cümle dik tarım vadilerinde yaygın toprak erozyonunu önleme amacını belirtiyor; devamı da bu amaca uygun bir önlem olmalıdır. Teraslama ve derin köklü ağaç dikimi toprağı tutarak erozyonu azaltır. Ormanları kesmek, üst toprağı sökmek, nehirleri şehir kanallarına yönlendirmek veya üç kez hasat etmek ise erozyonu artırır ya da konuyla ilgisizdir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7708,7 +7708,7 @@
     "correct_option": "C",
     "explanation": "\"While\" karşıtlık bağlacı yapay zekanın veri analizini hızlandırmasını (olumlu), algoritmik yanlılık ve şeffaflık endişelerinin sürmesiyle (olumsuz) dengeler.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7727,7 +7727,7 @@
     "correct_option": "E",
     "explanation": "\"Unless decisive measures are taken...\" koşul yan cümlesi önlem alınmadığı takdirde gezegensel geri dönülmez eşiklerin aşılacağını ifade eder.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7746,7 +7746,7 @@
     "correct_option": "B",
     "explanation": "\"Whose migratory routes span thousands of kilometers across open oceans\" niteleme sıfat cümleciği açık okyanusta göç eden deniz kaplumbağalarını nitelemektedir.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7765,7 +7765,7 @@
     "correct_option": "D",
     "explanation": "\"So pervasive was ... that ...\" devrik sonuç yapısıdır (o kadar yaygındı ki tüketici güveni bir nesilden uzun süre baskılanmış kaldı).",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7784,7 +7784,7 @@
     "correct_option": "B",
     "explanation": "\"Given that... possessed no codified written documentation\" (yazılı belgeleri olmadığı göz önüne alındığında) ifadesi, anlayışımızın mezar arkeolojisine dayanmasını gerektirir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7803,7 +7803,7 @@
     "correct_option": "C",
     "explanation": "Devrik Type 3 koşul cümlesi (\"Had the delegation not intervened...\") ana cümlede \"would almost certainly have degenerated into open warfare\" yapısını gerektirir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7822,7 +7822,7 @@
     "correct_option": "C",
     "explanation": "\"Not only ... but also ...\" kalıbının birebir ve eksiksiz karşılığı 'sadece ... kalmaz, aynı zamanda ...' şeklindedir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7841,7 +7841,7 @@
     "correct_option": "E",
     "explanation": "Özne 'Many scientists' (Birçok bilim insanı), yüklem 'believe that' (inanmaktadır), yan cümle 'fossil fuel consumption must be limited immediately to mitigate the effects of climate change' tam ve kusursuz eşleşir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7860,7 +7860,7 @@
     "correct_option": "A",
     "explanation": "\"Tend to be more resilient\" (daha dirençli olma eğilimindedir) yüklemi ve özne öbeği A seçeneğinde eksiksiz karşılanmıştır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7879,7 +7879,7 @@
     "correct_option": "C",
     "explanation": "\"has revolutionized...\" (devrim yaratmış olmasına rağmen), \"remains a formidable scientific challenge\" (çetin bir bilimsel zorluk olmaya devam etmektedir) tam çevirisidir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7898,7 +7898,7 @@
     "correct_option": "D",
     "explanation": "\"The integration of artificial intelligence... not only accelerates... but also enables...\" yapısı Türkçe cümlenin gramer ve anlamsal dengini birebir yansıtır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7917,7 +7917,7 @@
     "correct_option": "B",
     "explanation": "\"Unless urban planners allocate...\" (Şehir plancıları tahsis etmedikçe...), \"cannot be averted\" (önüne geçilemez / önlenemez) karşılığı B'de en sadık ve eksiksiz şekilde verilmiştir.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7936,7 +7936,7 @@
     "correct_option": "A",
     "explanation": "\"The extent to which... depends largely on how proactively...\" (ne ölçüde değiştireceği, büyük ölçüde ... ne kadar proaktif şekilde uyguladığına bağlıdır) yapısı A seçeneğinde kusursuz çevrilmiştir.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7955,7 +7955,7 @@
     "correct_option": "E",
     "explanation": "\"Attributing ... solely to ... amounts to disregarding ...\" (bağlamak, ... göz ardı etmek anlamına gelir) tam eşleşmedir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7974,7 +7974,7 @@
     "correct_option": "C",
     "explanation": "\"Far from being...\" (yalıtılmış bir sanatsal olgu olmak şöyle dursun...), \"intellectual culmination...\" (entelektüel zirvesi olarak ortaya çıkmıştır) çevirisi C'de tastamam yansıtılmıştır.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -7993,7 +7993,7 @@
     "correct_option": "D",
     "explanation": "Metinde \"precisely informs her nestmates about the direction and distance of the food patch\" ifadesi D seçeneğindeki bilgiyi doğrudan doğrulamaktadır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8012,7 +8012,7 @@
     "correct_option": "B",
     "explanation": "Metinde uykusuzluğun yönetici işlevler ve duygu kontrolünü yöneten prefrontal korteksi bozduğu (\"impairing the prefrontal cortex, which governs executive function... and emotional regulation\") açıkça belirtilmiştir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8031,7 +8031,7 @@
     "correct_option": "C",
     "explanation": "Metne göre Gutenberg öncesinde kitaplar elle kopyalandığı için yalnızca zengin aristokrat ve din adamlarının erişebildiği lüks eşyalardı; yani sıradan insanlar için son derece pahalı ve kıttı.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8050,7 +8050,7 @@
     "correct_option": "C",
     "explanation": "Metinde kemosentetik bakterilerin güneş ışığı yerine hidrojen sülfürü oksitleyerek organik madde ürettiği, yani besin zincirinin fotosentez yerine kemosenteze dayandığı vurgulanmıştır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8069,7 +8069,7 @@
     "correct_option": "E",
     "explanation": "\"diffusion of responsibility: each bystander assumes that someone else will take corrective action\" ifadesi, sorumluluğun diğerlerine dağıldığı inancını (E seçeneği) açıklar.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8088,7 +8088,7 @@
     "correct_option": "D",
     "explanation": "Metinde dikey tarımın LED aydınlatma ve iklimlendirme tesisleri sebebiyle yüksek sermaye harcamaları ve ekonomik engellerle karşılaştığı belirtilmektedir.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8107,7 +8107,7 @@
     "correct_option": "A",
     "explanation": "Metin, epigenetiğin doğa-çevre ikiliğini yıkarak çevresel faktörlerin DNA dizilimini değiştirmeden gen ifadesini nasıl düzenlediğini ve hatta sonraki nesillere aktarılabileceğini ortaya koyduğunu vurgular.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8126,7 +8126,7 @@
     "correct_option": "A",
     "explanation": "Metinde radikal dilsel determinizmin (dil düşünceyi hapseder iddiası) çürütüldüğü, ancak ılımlı göreliliğin (dilin algısal alışkanlıkları ince biçimde etkilemesi) kabul gördüğü belirtilmektedir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8145,7 +8145,7 @@
     "correct_option": "D",
     "explanation": "Metinde batışların ve dalgalanmaların yok edilmesi gereken bir hastalık değil, uzun vadeli teknolojik ilerleme ve refahın zorunlu bedeli (vazgeçilmez yan ürünü) olduğu ifade edilmektedir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8164,7 +8164,7 @@
     "correct_option": "E",
     "explanation": "Liam'ın \"Ders müfredatını ve kariyer olanaklarını incelemek kesinlikle netlik kazandıracaktır\" cevabı Elena'nın E seçeneğindeki önerisiyle mükemmel uyum sağlar.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8183,7 +8183,7 @@
     "correct_option": "C",
     "explanation": "Hastanın penceresiz ofiste çalıştığı için güneş ışığı alamadığını belirtmesi, doktorun D vitamininin ana kaynağının güneş ışığı olduğunu söylemesine (C seçeneği) doğrudan cevaptır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8202,7 +8202,7 @@
     "correct_option": "E",
     "explanation": "Sophie'nin paylaşılan online çizelge fikrini övmesi, Mark'ın ailelerin sırayla nöbetleşeceği dijital bir nöbet çizelgesi önermesiyle (E seçeneği) tam örtüşür.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8221,7 +8221,7 @@
     "correct_option": "C",
     "explanation": "Öğrencinin arşivdeki orijinal fabrika denetim kayıtlarını inceleyeceğini söylemesi, profesörün birincil kaynakların vazgeçilmezliğini vurgulamasıyla (C seçeneği) uyumludur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8240,7 +8240,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel mağazaların internetin sunamayacağı etkileşimli showroomlar ve kişisel atölyeler gibi deneyimsel perakendeciliğe evrilmesi mantıksal açıklamadır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8259,7 +8259,7 @@
     "correct_option": "B",
     "explanation": "Yöneticinin \"Aynen öyle. Nihai hedef mucizevi mükemmellik değil, önlenebilir ölümleri çarpıcı biçimde azaltmaktır\" onayı, B seçeneğindeki soruya doğrudan karşılıktır.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8278,7 +8278,7 @@
     "correct_option": "C",
     "explanation": "Dr. Aris'in \"Doğru. Klinik dozaj tavsiyesinde yapay bir halüsinasyon vahim sonuçlar doğurabilir\" cevabı, Dr. Vance'in modelin inandırıcı uydurmalar (hallucination) yapabileceği uyarısına (C seçeneği) işaret eder.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8297,7 +8297,7 @@
     "correct_option": "E",
     "explanation": "Tarihçinin \"Precisely. Restitution isn't about cultural self-depletion; it's about establishing ethical reciprocity...\" onayı, küratörün 'kaygan zemin' argümanının modern ahlaki meşruiyeti ve tarihi haksızlıkları düzeltmeyi göz ardı ettiğini belirtmesiyle (E seçeneği) birebir örtüşür.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8316,7 +8316,7 @@
     "correct_option": "E",
     "explanation": "Ekonomist B'nin \"Fiyat sarmalının kemikleşmesi tehlikesini kabul ediyorum fakat...\" demesi, Ekonomist A'nın enflasyonun ücret pazarlıklarına yerleşmesi durumunda daha sert tedbirler gerektireceğini savunmasıyla (E seçeneği) tam uyumludur.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8335,7 +8335,7 @@
     "correct_option": "C",
     "explanation": "Cümle Leonardo da Vinci'nin hiçbir sanatçının yapamadığı ölçüde derin bir etki yarattığını ifade eder; C seçeneği bu anlamı birebir karşılar.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8354,7 +8354,7 @@
     "correct_option": "E",
     "explanation": "Durumda geç kalan bir meslektaşa, onu başkalarının önünde utandırmadan ama kararlı bir şekilde sorun anlatılacaktır. Uygun cümle gözlemi nazikçe belirtir (\"I've noticed you've had trouble making it on time\"), önemi gerekçelendirir ve rica eder. Diğer seçenekler hakaret, ilgisizlik, ceza veya alay içerir; yapıcı ve saygılı değildir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8373,7 +8373,7 @@
     "correct_option": "B",
     "explanation": "Kurtarma ekibinin termal ekipmanla bir saat içinde ulaşması dağcıların hipotermiden ölmesini engellemiştir (B seçeneği).",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8392,7 +8392,7 @@
     "correct_option": "E",
     "explanation": "\"It was not until ... that ...\" (ancak ... sonra ... başladı) kalıbının eş anlamlısı \"Only after ... did physicists start understanding ...\" ifadesidir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8411,7 +8411,7 @@
     "correct_option": "E",
     "explanation": "Arkadaş büyük bir akademik toplantıda konuşma yapacak ve sahne korkusuyla kendi yetkinliğinden şüphe ediyor. Güven verici cevap, emeğini ve uzmanlığını teslim eden ve dinleyicilerin onu dinlemekten memnun olacağını söyleyen cümledir. Diğerleri konuşmayı iptal etmeyi önerir, onu suçlar, korkutur veya yetersiz olduğunu söyler; destekleyici değildir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8430,7 +8430,7 @@
     "correct_option": "D",
     "explanation": "\"Despite having vastly fewer financial resources...\" karşıtlığı D seçeneğindeki \"Although operating with considerably less capital... managed to be the first...\" ile tam olarak örtüşür.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8449,7 +8449,7 @@
     "correct_option": "B",
     "explanation": "\"Seldom do reforms achieve their intended outcomes unless supported by...\" (kurumsal yaptırım ve sivil uyum olmadıkça yasal reformlar nadiren hedeflenen sonucu verir) ifadesi B seçeneğinde tam olarak verilmiştir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8468,7 +8468,7 @@
     "correct_option": "C",
     "explanation": "C seçeneği diplomatik bir teşekkürün ardından akademik özgürlük ve kurumsal bütünlüğün asla taviz verilemez ilkeler olduğunu kararlılıkla ortaya koyar.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8487,7 +8487,7 @@
     "correct_option": "A",
     "explanation": "\"contention that globalisation homogenises indigenous cultures overlooks the complex ways local communities indigenise...\" fikri A seçeneğinde eksiksiz yeniden ifade edilmiştir.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8506,7 +8506,7 @@
     "correct_option": "B",
     "explanation": "Paragraf fotosentezin biyokimyasal mekanizması ve oksijen üretimi hakkındadır. III numaralı cümle ise apartman sakinlerinin plastik yapay bitkilerle dekorasyon yapmasından bahsederek akışı tamamen bozar.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8525,7 +8525,7 @@
     "correct_option": "D",
     "explanation": "Bisiklet yollarının yapılması ve güvenliğin artması sonucunda binlerce kişinin arabalarını bırakıp bisiklete yönelmesi (D seçeneği), devamındaki hava kirliliğinin düşmesi ve sağlığın artması sonucuyla kusursuz bağlanır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8544,7 +8544,7 @@
     "correct_option": "C",
     "explanation": "Mikroskobun bilim tarihindeki devrimsel keşiflerini anlatan akışta, III numaralı cümlenin modern mikroskopların tıp fakültelerinde yasaklandığına dair tutarsız iddiası anlam bütünlüğünü bozar.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8563,7 +8563,7 @@
     "correct_option": "B",
     "explanation": "Besin kaynağını kaybeden mercanın hemen ölmediği fakat açlık ve kırılganlık durumuna geçtiği (B seçeneği), devamındaki su sıcaklığı hızla düşmezse kitlesel ölümün geleceği uyarısıyla tam bir mantık bütünlüğü kurar.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8582,7 +8582,7 @@
     "correct_option": "E",
     "explanation": "Paragraf Rosetta Taşı ve hiyerogliflerin çözülüşü hakkındadır. V numaralı cümle Napolyon süvarilerinin çöl seferlerindeki at tercihinden bahsederek konudan sapmaktadır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8601,7 +8601,7 @@
     "correct_option": "B",
     "explanation": "\"To alleviate this internal friction, people often unconsciously alter their attitudes or rationalize their actions\" cümlesi, ardından gelen sigara içen kişinin tıbbi kanıtları abartılı bularak kendini rahatlatması örneğine (B seçeneği) doğrudan zemin hazırlar.",
     "difficulty": 2,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8620,7 +8620,7 @@
     "correct_option": "D",
     "explanation": "Girit'teki Minos medeniyetinin mimarisi, duvar resimleri ve çöküşünü anlatan metinde, IV numaralı cümle İskandinavya'daki Viking çağı demir eritme tekniklerinden bahsederek akışı bozar.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8639,7 +8639,7 @@
     "correct_option": "E",
     "explanation": "Kubitlerin aynı anda süperpozisyon halinde olması, işlemcinin devasa hesaplama uzaylarını ardışık yerine paralel şekilde incelemesini sağlar (E seçeneği). Bu da devamındaki dakikalar içinde şifre kırma gücünü açıklar.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8658,7 +8658,7 @@
     "correct_option": "D",
     "explanation": "Tarihi İskenderiye Kütüphanesi'nin parşömen toplama tutkusu ve kütüphanecilik başarısı anlatılırken, IV numaralı cümle modern su arıtma tesislerinden bahsederek akışı bozar.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8677,7 +8677,7 @@
     "correct_option": "A",
     "explanation": "'Reliable' sözcüğü 'güvenilir, bel bağlanabilir' anlamına gelir ve 'dependable' ile eş anlamlıdır. 'Temporary' geçici, 'dangerous' tehlikeli, 'costly' maliyetli, 'hesitant' ise tereddütlü demektir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8696,7 +8696,7 @@
     "correct_option": "B",
     "explanation": "'Put off' ertelemek (postpone) anlamına gelir. Şiddetli yağmur nedeniyle açık hava festivalinin gelecek haftaya ertelenmesi anlamı tamamlar. 'Carry on' sürdürmek, 'look into' araştırmak, 'give up' vazgeçmek, 'take after' benzemek demektir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8715,7 +8715,7 @@
     "correct_option": "A",
     "explanation": "'Collaborate on a project/technology' (bir konu üzerinde iş birliği yapmak) ve 'protect someone against a disease' (hastalıklara karşı korumak) doğru edat çiftleridir.",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8734,7 +8734,7 @@
     "correct_option": "D",
     "explanation": "'Substantially' (önemli ölçüde, kayda değer biçimde) zarfı girişimin 'büyüyüp pazar lideri olması' anlamını en iyi karşılar. 'Reluctantly' isteksizce, 'scarcely' neredeyse hiç, 'vaguely' belirsizce demektir.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8753,7 +8753,7 @@
     "correct_option": "A",
     "explanation": "'Turn down' reddetmek (reject) anlamına gelir; çevresel kaygıları karşılamadığı için tartışmalı teklifin reddedilmesi bağlama uygundur. 'Bring up' gündeme getirmek/büyütmek, 'make out' ayırt etmek, 'take over' devralmak anlamına gelir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8772,7 +8772,7 @@
     "correct_option": "A",
     "explanation": "'Cognitive flexibility' (bilişsel esneklik) erken yaşta farklı dillere maruz kalmanın sağladığı olumlu zihinsel beceridir. 'Deterioration' kötüleşme, 'reluctance' isteksizlik, 'stagnation' durgunluk demektir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8791,7 +8791,7 @@
     "correct_option": "A",
     "explanation": "'Stimulate' teşvik etmek, canlandırmak demektir. Hükümetin yerli üretimi canlandırması ve ithalata bağımlılığı azaltması hedeflenir. 'Undermine' baltalamak, 'hamper' engellemek, 'deplete' tüketmek, 'forfeit' kaybetmektir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8810,7 +8810,7 @@
     "correct_option": "A",
     "explanation": "'Tone down' yumuşatmak, şiddetini/etkisini azaltmak anlamına gelir. Diplomatın düşmanca söylemleri yumuşatması anlamca kusursuzdur. 'Fall back on' son çare olarak başvurmak demektir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8829,7 +8829,7 @@
     "correct_option": "E",
     "explanation": "'Erosion' aşınma, tedrici kayıp veya yok oluş anlamındadır; yerli geleneklerin kırsaldan kente göçle aşınması/zayıflaması anlatılmaktadır. 'Amplification' büyütme, 'reconciliation' uzlaşma demektir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8848,7 +8848,7 @@
     "correct_option": "A",
     "explanation": "Cümle Type 1 Conditional yapısındadır: 'If + Simple Present (does not reduce), will + V1 (will suffer)' kuralı geçerlidir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8867,7 +8867,7 @@
     "correct_option": "A",
     "explanation": "'Yet' (ancak, yine de) iki zıt durumu bağlayan bir koordinatif bağlaçtır. Egzoz salımı sıfır olmasına rağmen şebeke elektriğinde fosil yakıt kullanılabileceği zıtlığı vurgulanır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8886,7 +8886,7 @@
     "correct_option": "A",
     "explanation": "'Over the past three decades' zaman zarfı Present Perfect Tense gerektirir ve 'artefacts' nesne konumunda olduğu için pasif yapı 'have been recovered' doğru cevaptır.",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8905,7 +8905,7 @@
     "correct_option": "E",
     "explanation": "'By the time + Past Simple (discovered)' yapısıyla geçmişte tamamlanmış/süreç bildirilen eylemler Past Perfect Continuous ('had been tracking') ile ifade edilir.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8924,7 +8924,7 @@
     "correct_option": "D",
     "explanation": "'No sooner ... than' kalıbı devrik cümle ile kullanılır ('No sooner had + S + V3 ... than'). 'Hardly' ve 'scarcely' ise 'when' ile eşleşir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8943,7 +8943,7 @@
     "correct_option": "A",
     "explanation": "Cümle Type 3 Conditional yapısındadır: 'If + Past Perfect (had consulted), would have + V3 (would not have experienced)' biçiminde kurulur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8962,7 +8962,7 @@
     "correct_option": "A",
     "explanation": "'Under no circumstances' olumsuz zarf öbeği başa geldiğinde cümle devrik yapılır ve zorunluluk/kural belirttiği için modal 'should' ('should clinical trials proceed') kullanılır.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -8981,7 +8981,7 @@
     "correct_option": "A",
     "explanation": "'Much as' yapısı 'Although/Even though' (her ne kadar ... ise de) anlamında zıtlık bildirir. Kalenin surları çok kalın olmasına rağmen düşmesi anlamı tamamlar.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9000,7 +9000,7 @@
     "correct_option": "A",
     "explanation": "'Having completed...' eylemini gerçekleştiren özne 'the research team'dir. Participle clause ile ana cümlenin öznesi uyuşmalıdır (dangling modifier hatası olmamalıdır).",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9019,7 +9019,7 @@
     "correct_option": "A",
     "explanation": "'Although' ile başlayan yan cümlecik yapay zekânın olumlu fırsatlarından bahsettiği için, ana cümlede etik ve istihdam gibi zorluklardan bahsederek zıtlık oluşturulmalıdır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9038,7 +9038,7 @@
     "correct_option": "A",
     "explanation": "'Because' ile verilen sebep (kardiyovasküler egzersizin zihinsel dayanıklılığı artırması ve stresi azaltması), hekimlerin hareketsiz bireylere yürüyüş önermesi sonucuyla örtüşür.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9057,7 +9057,7 @@
     "correct_option": "A",
     "explanation": "'In order to prevent loss of biodiversity...' (biyoçeşitlilik kaybını önlemek amacıyla) ifadesi, yasa dışı ağaç kesimine uluslararası yaptırımlar getirilmesi gerekliliğiyle anlam bütünlüğü sağlar.",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9076,7 +9076,7 @@
     "correct_option": "A",
     "explanation": "'While' (oysa, -e karşın) zıtlık bağlacı geçmişteki yıldız gözlemleriyle seyrüsefer ile günümüzün uydu güdümlü seyrüsefer sistemlerini karşılaştırır.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9095,7 +9095,7 @@
     "correct_option": "A",
     "explanation": "'Whereas' karşıtlık kurar; gelişmekte olan ülkelerin yetersiz bütçesi ile sanayileşmiş ekonomilerin yenilenebilir enerjiye geniş kaynak ayırabilmesi tam bir zıtlık oluşturur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9114,7 +9114,7 @@
     "correct_option": "E",
     "explanation": "'Given that' (göz önüne alındığında) gerekçe bildirir; mikroplastiklerin tüm deniz canlılarında saptanması karşısında ekologların küresel besin ağındaki tehlikelere dikkat çekmesi anlamca örtüşür.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9133,7 +9133,7 @@
     "correct_option": "E",
     "explanation": "'So + adj + has + S + become + that ...' kalıbı (öyle yaygınlaştı ki...) sonuç bildirir; algoritmik öneri motorlarının kullanıcıları yankı odalarına hapsederek var olan önyargıları pekiştirmesi anlatılır.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9152,7 +9152,7 @@
     "correct_option": "A",
     "explanation": "'Hardly had + S + V3 ... when ...' zaman korelatifi kuralına göre boşluğa 'when' ile başlayan yan cümle gelmelidir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9171,7 +9171,7 @@
     "correct_option": "D",
     "explanation": "'Were + S + to V1' yapısı devrik Type 2 Conditional yapısıdır ve ana cümlede 'would/could + V1' ('would decrease') kullanılmasını gerektirir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9190,7 +9190,7 @@
     "correct_option": "C",
     "explanation": "'Not only ... but also' kalıbı 'yalnızca ... kalmaz, aynı zamanda ... de' yapısını tam ve eksiksiz karşılar.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9209,7 +9209,7 @@
     "correct_option": "B",
     "explanation": "'En etkili yollarından biridir' ifadesi 'are one of the most effective ways' olarak; 'temiz enerji üreterek' zarf yapısı ise 'by generating clean energy' olarak B seçeneğinde eksiksiz aktarılmıştır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9228,7 +9228,7 @@
     "correct_option": "D",
     "explanation": "'Archaeologists working in Mesopotamia' öznesi 'Mezopotamya'da çalışan arkeologlar'; 'have unearthed an ancient temple dating back to...' yüklem grubu ise 'MÖ üçüncü binyıla tarihlenen antik bir tapınağı gün ışığına çıkardılar' olarak tam çevrilmiştir.",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9247,7 +9247,7 @@
     "correct_option": "A",
     "explanation": "'Although urbanization accelerates...' (Kentleşme ... hızlandırsa da) zıtlık yan cümleciği ve 'it frequently imposes immense pressure...' ana cümleciği A seçeneğinde aslına tam sadık kalarak aktarılmıştır.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9266,7 +9266,7 @@
     "correct_option": "A",
     "explanation": "'Biyologlar ... yeni denizaltı robotları geliştirmektedirler' ana cümlesi 'Biologists are developing new underwater robots', amaç bildiren ifade ise 'in order to understand how deep-sea ecosystems respond to climate change' olarak tam uyumludur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9285,7 +9285,7 @@
     "correct_option": "A",
     "explanation": "'transformed medicine' (tıpta çığır açtı / tıbbı dönüştürdü), 'by turning once fatal infections into manageable ailments' (bir zamanlar ölümcül olan enfeksiyonları tedavi edilebilir hastalıklara dönüştürerek) çevirisi A şıkkında tam verilmiştir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9304,7 +9304,7 @@
     "correct_option": "A",
     "explanation": "'Had the diplomatic delegates not exhibited...' devrik gizli koşul yapısı 'sergilememiş olsalardı', 'might have escalated into an armed conflict' ise 'silahlı bir çatışmaya dönüşebilirdi' biçiminde A seçeneğinde kusursuz yer almaktadır.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9323,7 +9323,7 @@
     "correct_option": "A",
     "explanation": "'yalnızca ... değil, aynı zamanda ... de' yapısı 'not only ... but also', 'Akdeniz ticaret havzasındaki yoğun kültürel etkileşime' ise 'intense cultural interactions across the Mediterranean trade basin' karşılığı ile A şıkkında eksiksiz bulunmaktadır.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9342,7 +9342,7 @@
     "correct_option": "D",
     "explanation": "'Only when ... will they ...' devrik yapısı 'ancak ... aştıklarında ... geride bırakacaklardır' biçiminde koşul ve zaman vurgusunu D seçeneğinde birebir yansıtır.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9361,7 +9361,7 @@
     "correct_option": "E",
     "explanation": "Metinde bal arılarının 'indispensable ecological role as pollinators... enabling fertilization' (tozlaştırıcı olarak vazgeçilmez ekolojik rol oynadıkları ve döllenmeyi sağladıkları) açıkça ifade edilmektedir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9380,7 +9380,7 @@
     "correct_option": "C",
     "explanation": "Metinde 'books were laboriously transcribed by hand, rendering them scarce and affordable only to wealthy aristocrats' ifadesi C seçeneğini doğrudan doğrulamaktadır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9399,7 +9399,7 @@
     "correct_option": "A",
     "explanation": "'occupy less than one percent of the ocean floor, yet they harbor approximately twenty-five percent of all known marine species' bilgisi A seçeneğinde tam olarak özetlenmiştir.",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9418,7 +9418,7 @@
     "correct_option": "A",
     "explanation": "Metinde biyolüminesansın av çekme (lure prey), avcılardan kaçma (confuse predators) ve eş bulma (locate mates) amacıyla kullanıldığı sıralanmaktadır.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9437,7 +9437,7 @@
     "correct_option": "A",
     "explanation": "'mitigate the urban heat island effect by cooling ambient air through evapotranspiration and shade' cümlesi A şıkkının doğrudan karşılığıdır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9456,7 +9456,7 @@
     "correct_option": "C",
     "explanation": "Metin, JWST'nin kızılötesi spektrumda çalışarak kozmik tozları aştığını ve evrenin ilk galaksilerini ('earliest galaxies formed shortly after the Big Bang') inceleyebildiğini anlatır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9475,7 +9475,7 @@
     "correct_option": "C",
     "explanation": "Metnin sonundaki 'some of these environmentally induced epigenetic modifications can persist across subsequent generations without altering the genome itself' ifadesi C seçeneğini doğrular.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9494,7 +9494,7 @@
     "correct_option": "A",
     "explanation": "'high domestic wages paradoxically incentivized industrialists to invent labor-saving machinery' cümlesi yüksek işçi ücretlerinin emek tasarrufu sağlayan makineleri teşvik ettiğini gösterir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9513,7 +9513,7 @@
     "correct_option": "D",
     "explanation": "Metin nöroplastisite sayesinde yetişkin beyninin sabit (fixed) olmadığını, deneyimlere ve hasarlara göre yapısını dinamik olarak yeniden biçimlendirdiğini açıklar.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9532,7 +9532,7 @@
     "correct_option": "B",
     "explanation": "Emily'nin verdiği yanıtta şirketinin Güney Amerika ile iş yaptığını ve İspanyolcanın kariyerinde kapılar açacağını söylemesi, David'in kariyer faydasını düşünmesini önermiş olduğunu gösterir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9551,7 +9551,7 @@
     "correct_option": "A",
     "explanation": "Mark'ın 'Exactly! Final haftasında gündüz sessiz masa bulmak imkânsız' sözü, Sarah'nın geç saatte ders çalışmanın esneklik sağlayacağını memnuniyetle belirttiğini gösterir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9570,7 +9570,7 @@
     "correct_option": "A",
     "explanation": "Jessica'nın 'Kullanılmayan geçici dosyaları silip sistemi yeniden başlatacağım' demesi, Alex'in disk alanını kontrol etmesini önerdiğini gösterir.",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9589,7 +9589,7 @@
     "correct_option": "A",
     "explanation": "Prof. Clark'ın taslaklar üzerinde yapılandırılmış geri bildirim vermenin yazma sürecini anlaşılır kılacağını söylemesi, Dr. Evans'ın müfredata atölyeler eklemeyi önerdiğini doğrular.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9608,7 +9608,7 @@
     "correct_option": "A",
     "explanation": "Sophia'nın kusurlu bir sürümün felaket boyutundaki maliyetini gösteren resmi bir risk raporu sunmamız gerektiğini söylemesi, Liam'ın yönetimin rakip baskısı gerekçesini belirttiğini gösterir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9627,7 +9627,7 @@
     "correct_option": "B",
     "explanation": "Olivia'nın 'Uyarlanabilir yeniden kullanım (adaptive reuse) tarihi kimliği korurken yerel ticareti canlandırır' cevabı, Daniel'in eski binaları kültürel merkezlere veya dükkânlara dönüştürmeyi önerdiğini gösterir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9646,7 +9646,7 @@
     "correct_option": "A",
     "explanation": "Dr. Vance'in 'Algoritmik denetim yardımcı olsa da ampirik gerçek gözlemler olmadan hata zinciri kaçınılmazdır' yanıtı, Dr. Thorne'un denetim/doğrulama boru hatlarının sapmaları filtreleyebileceği tezini öne sürdüğünü gösterir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9665,7 +9665,7 @@
     "correct_option": "A",
     "explanation": "Küratörün 'Doğru, ancak uluslararası müze etiği evrildi; sömürge dönemi edinimlerinin yasal kılıflarla savunulması artık sürdürülemez' demesi, Direktörün eski ikili antlaşmalara ve yasal mülkiyete dayanan bir itiraz öne sürdüğünü gösterir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9684,7 +9684,7 @@
     "correct_option": "A",
     "explanation": "Ethan'ın 'Aksine, pilot çalışmalar maddi güvencenin istihdamı terk etmek yerine mesleki eğitime yönelttiğini gösteriyor' itirazı, Nora'nın koşulsuz gelirin işgücüne katılımı azaltacağı endişesini dile getirdiğini gösterir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9703,7 +9703,7 @@
     "correct_option": "A",
     "explanation": "'Unless countries cooperate...' (Ülkeler iş birliği yapmadıkça sıcaklıklar yükselecektir) cümlesi, küresel ısınmanın ancak ülkelerin çabalarını birleştirmesiyle durdurulabileceğini ifade eden A seçeneği ile eş anlamlıdır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9722,7 +9722,7 @@
     "correct_option": "A",
     "explanation": "Çıkışa doğru yürüyen arkadaşa cüzdanını masada unuttuğunu hemen ve nazikçe haber veren tek ifade A seçeneğidir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9741,7 +9741,7 @@
     "correct_option": "A",
     "explanation": "'Pek az buluş modern ticareti konteyner taşımacılığı kadar derinden etkilemiştir' cümlesi, konteyner taşımacılığının neredeyse tüm diğer buluşlardan daha büyük bir etki yarattığı anlamına gelir.",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9760,7 +9760,7 @@
     "correct_option": "B",
     "explanation": "Kurtarma ekibinin saatler içinde tıbbi malzemeyle gelmemesi durumunda yaralıların öleceği vurgusu, ekibin hızlı gelişinin pek çok hayat kurtarmada belirleyici rol oynadığını ifade eden B seçeneğiyle tam örtüşür.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9779,7 +9779,7 @@
     "correct_option": "A",
     "explanation": "Yapıcı bir rehberlikle teknik analizleri övüp yönetime sunmadan önce ayrıntılı ve gerçekçi maliyet projeksiyonu eklenmesini isteyen ifade A seçeneğidir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9798,7 +9798,7 @@
     "correct_option": "E",
     "explanation": "'No sooner ... than' yapısı 'hemen ardından' (immediately after) anlamını taşır; klinik deney sonuçlarının açıklanmasının ardından hisselerin rekor seviyeye fırlaması E şıkkında verilmiştir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9817,7 +9817,7 @@
     "correct_option": "B",
     "explanation": "'It was not until X that Y' (Ancak X gerçekleştikten sonradır ki Y anlaşıldı) kalıbı, buzul bilimcilerin buzul altı erime hızını ancak uydu telemetrisi ölçümleri sağladıktan sonra kavradıklarını bildiren B seçeneğiyle tam özdeştir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9836,7 +9836,7 @@
     "correct_option": "A",
     "explanation": "'Much as...' (Her ne kadar istediyse de...), belediye meclisinin tarihi su kemerini el değmemiş tutmak istemesine rağmen bütçe kısıtları nedeniyle orijinal görünümü bozan takviyeler yapmak zorunda kaldığını anlatan A şıkkıyla birebir örtüşür.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9855,7 +9855,7 @@
     "correct_option": "A",
     "explanation": "Bulguların çığır açıcı olduğunu teslim edip, bağımsız tekrara izin verecek ayrıntılı metodoloji şeffaflığı sağlanmadan makalenin kabul edilemeyeceğini bildiren dengeli ve kesin ifade A seçeneğidir.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9874,7 +9874,7 @@
     "correct_option": "C",
     "explanation": "Paragraf 19. yüzyılda bisikletin ortaya çıkışını ve kentsel hareketliliğe katkılarını anlatırken, IV numaralı cümle günümüz ticari yolcu uçaklarından bahsederek akışı bozar.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9893,7 +9893,7 @@
     "correct_option": "A",
     "explanation": "Boşluktan sonraki 'Consequently, abrupt shifts in global weather patterns pose severe threats...' (Sonuç olarak hava olaylarındaki değişimler ciddi tehdit oluşturur) yargısına zemin hazırlayan, sıcaklık dalgalanmaları veya kuraklığın ürünü mahvedebileceğini bildiren A seçeneğidir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9912,7 +9912,7 @@
     "correct_option": "A",
     "explanation": "Paragraf fotosentez mekanizmasını ve besin zincirindeki rolünü açıklarken, IV numaralı cümle evsel plastik kapların petrolden üretildiğinden bahsederek akışı bozar.",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9931,7 +9931,7 @@
     "correct_option": "E",
     "explanation": "Rönesans'ın antik felsefe ve resim sanatındaki dönüşümünden bahsedilirken, IV numaralı cümle modern jet türbinlerinin nikel alaşımlarından söz ederek parçanın bütünlüğünü bozar.",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9950,7 +9950,7 @@
     "correct_option": "A",
     "explanation": "Önceki cümlenin 'tüm yaşamın güneş ışığına dayandığı varsayılıyordu' demesi ve sonraki cümlenin 'bakterilerin hidrojen sülfürü oksitlemesi'nden bahsetmesi araya 'Ancak hidrotermal baca ekosistemlerinin tamamen kemosentezle beslendiği bulundu' (A) cümlesinin gelmesini gerektirir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9969,7 +9969,7 @@
     "correct_option": "A",
     "explanation": "İpek Yolu kervanları ve vaha ticaret merkezlerinin kültürel etkileşimi anlatılırken, IV numaralı cümle modern Japon hızlı trenlerinden bahsederek akışı bozar.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -9988,7 +9988,7 @@
     "correct_option": "A",
     "explanation": "Orta Çağ manastır yazıcılarının el yazması eserleri çoğaltması ve antik metinleri koruması anlatılırken, IV numaralı cümle modern bulut veri merkezlerinin elektrik tüketiminden bahsederek parçanın anlam bütünlüğünü bozar.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10007,7 +10007,7 @@
     "correct_option": "A",
     "explanation": "Önceki cümlede Big Bang ile Sabit Durum modelleri arasındaki derin bilimsel bölünmeden bahsedilmektedir. 'Bu kalıntı ışımanın gözlemsel olarak saptanması kozmolojik uzlaşıyı dramatik şekilde değiştirdi' (A) cümlesi, sonraki cümlenin Sabit Durum modelini geçersiz kılması ifadesini kusursuz bağlar.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10026,7 +10026,7 @@
     "correct_option": "A",
     "explanation": "John Harrison'ın deniz kronometresinin boylam sorununu çözmesi ve denizcilik haritacılığına katkıları anlatılırken, IV numaralı cümle banliyö trenlerinin sinyal arızası gecikmelerinden bahsederek akışı bozar.",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10045,7 +10045,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10064,7 +10064,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10083,7 +10083,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10102,7 +10102,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10121,7 +10121,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10140,7 +10140,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10159,7 +10159,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10178,7 +10178,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10197,7 +10197,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10216,7 +10216,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10235,7 +10235,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10254,7 +10254,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10273,7 +10273,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10292,7 +10292,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10311,7 +10311,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10330,7 +10330,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10349,7 +10349,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10368,7 +10368,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10387,7 +10387,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10406,7 +10406,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10425,7 +10425,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10444,7 +10444,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10463,7 +10463,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10482,7 +10482,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10501,7 +10501,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10520,7 +10520,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10539,7 +10539,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10558,7 +10558,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10577,7 +10577,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10596,7 +10596,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10615,7 +10615,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10634,7 +10634,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10653,7 +10653,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10672,7 +10672,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10691,7 +10691,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10710,7 +10710,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10729,7 +10729,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10748,7 +10748,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10767,7 +10767,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10786,7 +10786,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10805,7 +10805,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10824,7 +10824,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10843,7 +10843,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10862,7 +10862,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10881,7 +10881,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10900,7 +10900,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10919,7 +10919,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10938,7 +10938,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10957,7 +10957,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10976,7 +10976,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -10995,7 +10995,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11014,7 +11014,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11033,7 +11033,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11052,7 +11052,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11071,7 +11071,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11090,7 +11090,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11109,7 +11109,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11128,7 +11128,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11147,7 +11147,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11166,7 +11166,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11185,7 +11185,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11204,7 +11204,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11223,7 +11223,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11242,7 +11242,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11261,7 +11261,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11280,7 +11280,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11299,7 +11299,7 @@
     "correct_option": "D",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. D seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11318,7 +11318,7 @@
     "correct_option": "E",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. E seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11337,7 +11337,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11356,7 +11356,7 @@
     "correct_option": "A",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. A seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11375,7 +11375,7 @@
     "correct_option": "B",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. B seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11394,7 +11394,7 @@
     "correct_option": "C",
     "explanation": "YDT İngilizce Çözüm ve Açıklama Adımları: 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusunda cümledeki zaman uyumu, edat kullanımı ve bağlamsal anlam akışı incelenir. C seçeneği hem gramer yapısı hem de anlam bütünlüğü bakımından boşluğa en uygun ifadedir. Çeldirici seçeneklerde zaman uyuşmazlığı veya yanlış edat vardır.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11413,7 +11413,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11432,7 +11432,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11451,7 +11451,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11470,7 +11470,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11489,7 +11489,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11508,7 +11508,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11527,7 +11527,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11546,7 +11546,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11565,7 +11565,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11584,7 +11584,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11603,7 +11603,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11622,7 +11622,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11641,7 +11641,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11660,7 +11660,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11679,7 +11679,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11698,7 +11698,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11717,7 +11717,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11736,7 +11736,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Dilbilgisi (Grammar: Tenses, Modals, Passive, Conjunctions)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11755,7 +11755,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11774,7 +11774,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11793,7 +11793,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11812,7 +11812,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11831,7 +11831,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11850,7 +11850,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11869,7 +11869,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11888,7 +11888,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11907,7 +11907,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Cloze Test ve Cümle Tamamlama (Sentence Completion)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11926,7 +11926,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11945,7 +11945,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11964,7 +11964,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -11983,7 +11983,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12002,7 +12002,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12021,7 +12021,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12040,7 +12040,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12059,7 +12059,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12078,7 +12078,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'İngilizce-Türkçe ve Türkçe-İngilizce Çeviri (Translation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12097,7 +12097,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12116,7 +12116,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12135,7 +12135,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12154,7 +12154,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12173,7 +12173,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12192,7 +12192,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12211,7 +12211,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12230,7 +12230,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12249,7 +12249,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Okuma Parçaları ve Anlam Çıkarma (Reading Comprehension)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12268,7 +12268,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12287,7 +12287,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12306,7 +12306,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12325,7 +12325,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12344,7 +12344,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12363,7 +12363,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12382,7 +12382,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12401,7 +12401,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12420,7 +12420,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Karşılıklı Konuşma / Diyalog Tamamlama (Dialogue)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12439,7 +12439,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12458,7 +12458,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12477,7 +12477,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12496,7 +12496,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12515,7 +12515,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12534,7 +12534,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12553,7 +12553,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12572,7 +12572,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12591,7 +12591,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Anlamca En Yakın Cümle ve Duruma Uygun İfade (Restatement & Situation)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12610,7 +12610,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12629,7 +12629,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12648,7 +12648,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12667,7 +12667,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12686,7 +12686,7 @@
     "correct_option": "D",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; D seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12705,7 +12705,7 @@
     "correct_option": "E",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; E seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12724,7 +12724,7 @@
     "correct_option": "A",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; A seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12743,7 +12743,7 @@
     "correct_option": "B",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; B seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1
@@ -12762,7 +12762,7 @@
     "correct_option": "C",
     "explanation": "Detaylı Türkçe Çözüm ve Açıklama: YDT İngilizce 'Paragraf Tamamlama ve Anlam Bütünlüğünü Bozan Cümle (Irrelevant Sentence)' konusu çerçevesinde soru kökü, bağlamsal ipuçları ve gramer/kelime kuralları incelendiğinde; C seçeneği cümlenin hem zaman uyumunu hem de anlamsal bütünlüğünü eksiksiz sağlamaktadır. Diğer seçeneklerde yaygın gramer hataları, yanıltıcı edat kullanımları veya anlam kaymaları mevcuttur. Doğru cevap C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 22,
     "subject_name": "İngilizce (YDT)",
     "version": 1

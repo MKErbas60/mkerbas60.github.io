@@ -9247,7 +9247,7 @@
     "correct_option": "A",
     "explanation": "KISAMUZ kodlamasındaki temel büyüklükler: Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman. Sıcaklık temel, diğerleri türetilmiştir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9266,7 +9266,7 @@
     "correct_option": "A",
     "explanation": "Optik, ışığın yayılmasını, yansımasını, kırılmasını ve optik araçları inceler. Gökkuşağı (kırılma ve renklere ayrılma), serap (kırılma), düzlem aynada görüntü (yansıma) ve fiber optik kablo (tam yansıma) optiğin konularıdır. Atom çekirdeğindeki kararsızlık ise nükleer fiziğin konusudur. Bu yüzden optiğin incelemediği olay çekirdek kararsızlığıdır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9285,7 +9285,7 @@
     "correct_option": "E",
     "explanation": "SI birim sisteminde zamanın birimi saniyedir (s). Dakika, saat ve gün SI dışı ama kullanılması kabul edilen birimlerdir; salise ise saniyenin yüzde biridir ve SI temel birimi değildir. SI temel birimleri metre, kilogram, saniye, amper, kelvin, mol ve candela'dır. Bu nedenle zaman için saniye seçilir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9304,7 +9304,7 @@
     "correct_option": "A",
     "explanation": "İvme yönlü olduğu için vektörel, temel büyüklükler arasında yer almadığı için türetilmiştir. Sürat skalerdir.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9323,7 +9323,7 @@
     "correct_option": "A",
     "explanation": "Maglev trenleri manyetik kaldırma ve itme kuvveti ilkesiyle çalışır; süperiletken mıknatıslar elektromanyetizmanın ilgi alanıdır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9342,7 +9342,7 @@
     "correct_option": "E",
     "explanation": "Ağırlık yerçekimi kuvveti olup vektöreldir. Yer değiştirme yönlü olduğu için vektöreldir. Sıcaklık yönsüz olup skalerdir.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9361,7 +9361,7 @@
     "correct_option": "D",
     "explanation": "Katıhal fiziği kristal örgüye sahip katı maddelerin mikroskobik ve nanoteknolojik elektriksel, optik ve manyetik davranışlarını inceler.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9380,7 +9380,7 @@
     "correct_option": "B",
     "explanation": "Fizikte görsel çizimler (ışınlar, alan çizgileri) ve matematiksel formüller olayların kavranmasını kolaylaştıran modellemelerdir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9399,7 +9399,7 @@
     "correct_option": "A",
     "explanation": "Amper temel büyüklük olan akım şiddetinin birimidir. Joule (N·m) ve Pascal (N/m²) türetilmiş büyüklüklerin SI birimleridir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9418,7 +9418,7 @@
     "correct_option": "E",
     "explanation": "Özkütle birim hacmin kütlesidir: $d = \\frac{m}{V} = \\frac{160}{20} = 8$ g/cm³. Kütle gram, hacim cm³ olduğundan birim dönüşümü gerekmez. Kütleyi hacimle çarpmak (3200) ya da farkını almak yaygın hatadır. Kontrol: $8 \\cdot 20 = 160$ g, yani değerler birbirini doğrular.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9437,7 +9437,7 @@
     "correct_option": "C",
     "explanation": "Kohezyon kuvveti etkisiyle sıvının en küçük yüzey alanına sahip olma eğilimi yüzey gerilimini oluşturur ve damla küre şekli alır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9456,7 +9456,7 @@
     "correct_option": "C",
     "explanation": "Kütle, hacim, eylemsizlik ve tanecikli yapı tüm maddelerin ortak özellikleridir. Diğerleri ayırt edici özelliktir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9475,7 +9475,7 @@
     "correct_option": "B",
     "explanation": "Farklı tür moleküller arasındaki çekim kuvvetine adezyon (yapışma) denir. Adezyon kohezyondan büyük olduğunda sıvı yüzeyi ıslatır ve yayılır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9494,7 +9494,7 @@
     "correct_option": "C",
     "explanation": "Kendi ağırlığına karşı dayanıklılık kesit alanı/hacim oranı olup 1/h ile orantılıdır. Yükseklik 2 katına çıkarsa dayanıklılık yarıya iner.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9513,7 +9513,7 @@
     "correct_option": "C",
     "explanation": "Sıcaklık ve deterjan yüzey gerilimini azaltır, tuz ise su molekülleri arası çekimi artırarak yüzey gerilimini artırır.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9532,7 +9532,7 @@
     "correct_option": "D",
     "explanation": "Verilen üç durum da kılcallık olayı olup dar borularda adezyon ve kohezyon kuvvetlerinin dengesiyle gerçekleşir.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9551,7 +9551,7 @@
     "correct_option": "D",
     "explanation": "Toplam kütle m = 100 g olsun. $m_{\\text{su}} = 40$ g => $V_{\\text{su}} = \\frac{40}{1} = 40$ cm³. $m_{\\text{alkol}} = 60$ g => $V_{\\text{alkol}} = \\frac{60}{0}{,}8 = 75$ cm³. Toplam hacim = 40 + 75 = 115 cm³. d_karışım = 100 / 115 ≈ 0,87 g/cm³.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9570,7 +9570,7 @@
     "correct_option": "B",
     "explanation": "m1 = 3V·d = 3Vd, m2 = 2V·2d = 4Vd, m3 = V·3d = 3Vd. Toplam kütle = 3 + 4 + 3 = 10Vd. En büyük özkütleli sıvının (3d) kütlesi m3 = 3Vd dir. Yüzde = (3Vd / 10Vd) · 100 = %30.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9589,7 +9589,7 @@
     "correct_option": "B",
     "explanation": "Sabit hızlı harekette yol $x = v \\cdot t = 20 \\cdot 15 = 300$ m olur. Hız m/s, süre saniye olduğundan sonuç doğrudan metredir. Hız ile süreyi toplamak (35) yaygın hatadır. Bu yol hız-zaman grafiğinde 20 yüksekliğinde, 15 genişliğinde dikdörtgenin alanıdır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9608,7 +9608,7 @@
     "correct_option": "E",
     "explanation": "Sürtünmesiz yatay düzlemde net kuvvet uygulanan kuvvete eşittir. Newton'ın ikinci yasasından $a = \\frac{F}{m} = \\frac{25}{5} = 5$ m/s² bulunur. Kuvvet ile kütleyi çarpmak (125) yaygın hatadır. Kontrol: $5 \\cdot 5 = 25$ N. Kütle arttıkça aynı kuvvetle kazanılan ivme azalır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9627,7 +9627,7 @@
     "correct_option": "E",
     "explanation": "Yer değiştirme, ilk konumdan son konuma çizilen yönlü doğru parçasıdır. Koşucu tam tur attığında başladığı noktaya döner, dolayısıyla ilk ve son konum aynıdır ve yer değiştirme sıfırdır. Alınan yol ise çevre uzunluğuna eşittir: $2\\pi r \\approx 314$ m. Yer değiştirme yoldan bağımsızdır, yol ise yörünge uzunluğudur.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9646,7 +9646,7 @@
     "correct_option": "D",
     "explanation": "Hız-zaman grafiğinin altındaki alan yer değiştirmeyi verir. 0-4 s: Üçgen alanı = (4 · 20)/2 = 40 m. 4-10 s: Dikdörtgen alanı = (10 - 4) · 20 = 6 · 20 = 120 m. Toplam yer değiştirme = 40 + 120 = 160 m.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9665,7 +9665,7 @@
     "correct_option": "E",
     "explanation": "Maksimum statik sürtünme $F_{s}$(statik) = $k_{s} \\cdot m \\cdot g = 0{,}5 \\cdot 4 \\cdot 10 = 20$ N. Uygulanan kuvvet (18 N) maksimum statik sürtünmeden küçük olduğundan cisim hareket etmez ve sürtünme kuvveti uygulanan kuvvete eşit olur: 18 N.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9684,7 +9684,7 @@
     "correct_option": "B",
     "explanation": "Newton'ın 3. hareket yasasına göre etki-tepki kuvvetleri eşit büyüklükte, zıt yönlü ve daima farklı cisimler üzerindedir.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9703,7 +9703,7 @@
     "correct_option": "C",
     "explanation": "Birbirine doğru hareket eden araçların bağıl hızı toplanır: $v_{\\text{toplam}} = 70 + 50 = 120$ km/h. t = x / v = 360 / 120 = 3 saat.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9722,7 +9722,7 @@
     "correct_option": "D",
     "explanation": "Durgun halden sabit ivmeli harekette yol zamanın karesiyle orantılıdır: x = (1/2)·a·t². 3t anında toplam yol x' = (1/2)·a·(3t)² = 9·[(1/2)·a·t²] = 9x.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9741,7 +9741,7 @@
     "correct_option": "E",
     "explanation": "Kayan cismin ivmesi a = g·(sin α - k·cos α) olup kütleden bağımsızdır. Eğim açısı arttıkça sin α artar, ivme artar. Sürtünme kuvveti $F_{s} = k \\cdot m \\cdot g \\cdot \\cos$ α katsayı arttıkça artar.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9760,7 +9760,7 @@
     "correct_option": "D",
     "explanation": "Kuvvet hareket doğrultusunda olduğundan iş $W = F \\cdot x = 15 \\cdot 4 = 60$ J olur. Sürtünme yok, dolayısıyla uygulanan kuvvet net kuvvettir ve yapılan iş cismin kinetik enerji artışına eşittir. Kuvvetle yolu toplamak yaygın hatadır. Newton × metre = joule'dür.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9779,7 +9779,7 @@
     "correct_option": "D",
     "explanation": "Güç, işin zamana oranıdır: $P = \\frac{W}{t} = \\frac{5000}{10} = 500$ W. İş joule, zaman saniye olduğundan sonuç watt olur. İşi zamanla çarpmak (50 000) yaygın hatadır. Aynı işi daha kısa sürede yapan motorun gücü daha büyüktür.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9798,7 +9798,7 @@
     "correct_option": "A",
     "explanation": "Kinetik enerji $E_k = \\frac{1}{2} m v^{2}$ ile bulunur: $E_k = \\frac{1}{2} \\cdot 2 \\cdot 10^{2} = 100$ J. Hızın karesi alınmalıdır. Karesiz hesapla 10 J gibi bir sonuç çıkar, bu yanlıştır. Hız iki katına çıkarsa enerji dört katına çıkar. Kütle kg, hız m/s olduğundan sonuç joule'dür.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9817,7 +9817,7 @@
     "correct_option": "D",
     "explanation": "Enerji korunumundan mgh = (1/2)mv² => v = √(2gh) = $\\sqrt{2 \\cdot 10 \\cdot 20} = \\sqrt{400} = 20$ m/s.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9855,7 +9855,7 @@
     "correct_option": "C",
     "explanation": "Sabit hızla kaldırmada yapılan iş yükün potansiyel enerji kazancına eşittir: $W = m g h = 500 \\cdot 10 \\cdot 4 = 20\\,000$ J. Güç $P = \\frac{W}{t} = \\frac{20\\,000}{10} = 2000$ W = 2 kW olur. Soru kilowatt istediği için sonuç 1000'e bölünür. Birim dönüştürmeyi unutmak (2000) sık yapılan hatadır.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9874,7 +9874,7 @@
     "correct_option": "B",
     "explanation": "İş-enerji teoremine göre yapılan sürtünme işi kinetik enerji değişimine eşittir: $F_{s} \\cdot x = E_{k} \\Rightarrow F_{s} \\cdot 40 = (\\frac{1}{2}) \\cdot 1$ · 20² => $F_{s} \\cdot 40 = 200 \\Rightarrow F_{s} = 5$ N.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9893,7 +9893,7 @@
     "correct_option": "B",
     "explanation": "Verim, yararlı işin verilen toplam enerjiye oranıdır: $\\frac{750}{1000} \\cdot 100 = 75$, yani %75. Kaybolan 250 J ısı ve sürtünme olarak ortama gider. Verim %100'ü aşamaz. Yararlı iş her zaman paya yazılır; ters bölme %133 gibi imkânsız bir sonuç verir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9912,7 +9912,7 @@
     "correct_option": "A",
     "explanation": "Kinetik enerji potansiyel enerjiye eşittir: E = mgh. Yükseklik 4h olunca E' = 4mgh = 4E olur. v = √(2gh) olduğundan yükseklik 4 katına çıkınca hız 2 katına çıkar (2v).",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9931,7 +9931,7 @@
     "correct_option": "D",
     "explanation": "Isı alışverişinin tek ve vazgeçilmez şartı cisimler arasında sıcaklık farkının bulunmasıdır. Sıcaklıklar eşitse sistem ısıl dengededir ve net ısı geçişi olmaz.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9950,7 +9950,7 @@
     "correct_option": "B",
     "explanation": "Celsius sıcaklığı kelvin'e $T(K) = t(°C) + 273$ ile çevrilir: $T = 20 + 273 = 293$ K. Kelvin ölçeğinde sıfır mutlak sıfırdır ve negatif değer almaz. Celsius'ta 273 eklemek yerine çıkarmak (−253) yaygın hatadır. Sıcaklık farkları ise iki ölçekte aynı sayısal değeri taşır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9969,7 +9969,7 @@
     "correct_option": "A",
     "explanation": "Uzay boşluğunda madde bulunmadığı için Güneş ışınları elektromanyetik dalgalar halinde ışıma (radyasyon) yoluyla yayılır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -9988,7 +9988,7 @@
     "correct_option": "A",
     "explanation": "Isınmada alınan ısı $Q = m c \\Delta T$ ile bulunur. $\\Delta T = 50 - 20 = 30$ °C olduğundan $Q = 100 \\cdot 0{,}11 \\cdot 30 = 330$ cal olur. Son sıcaklığı doğrudan kullanmak yaygın hatadır. Aynı sıcaklık artışı için kütle iki katına çıkarsa gereken ısı da iki katına çıkar. Demirin özısısı suyunkinden çok küçüktür, bu yüzden hızlı ısınır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10007,7 +10007,7 @@
     "correct_option": "D",
     "explanation": "Boyca genleşme ΔL = $L_{0}$ · λ · ΔT dir. Maddeler ve ilk boylar aynı olduğundan uzamalar sıcaklık artışıyla orantılıdır: 10 / 30 = 1/3.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10026,7 +10026,7 @@
     "correct_option": "B",
     "explanation": "Su +4 °C'de en küçük hacme ve en büyük özkütleye (1 g/cm³) sahiptir. Bu özellik göllerin dipten değil yüzeyden donmasını sağlayarak yaşamı korur.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10045,7 +10045,7 @@
     "correct_option": "C",
     "explanation": "Q_alınan = $Q_{\\text{verilen}} \\Rightarrow m1 \\cdot c \\cdot (T - 20) = m2 \\cdot c \\cdot (80 - T) \\Rightarrow 200 \\cdot (T - 20) = 300 \\cdot (80 - T) \\Rightarrow 2T - 40 = 240 - 3T \\Rightarrow 5T = 280 \\Rightarrow T = 56 ^{\\circ}C$.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10064,7 +10064,7 @@
     "correct_option": "A",
     "explanation": "Isıtıldığında daha çok uzayan (dışta kalan) K'nin genleşme katsayısı daha büyüktür (λ_K > λ_L). Soğutulduğunda genleşme katsayısı büyük olan daha çok büzülür ve içte kalır, bu yüzden L dışta kalır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10083,7 +10083,7 @@
     "correct_option": "B",
     "explanation": "Isı sığası C = m·c dir. Q = C·ΔT olduğundan C ve Q eşitse ΔT kesin eşittir. Verilen ısı iç enerjiye dönüştüğünden iç enerji artışları da eşittir. Ancak kütleler bilinmediğinden öz ısılar bilinemez.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10121,7 +10121,7 @@
     "correct_option": "E",
     "explanation": "Sıvı basıncı $P = h \\cdot d \\cdot g$ ile bulunur ve derinlik ile özkütleyle doğru orantılıdır. Derinlik 3 katına, özkütle 2 katına çıkınca $P' = 3h \\cdot 2d \\cdot g = 6\\,(h d g) = 6P$ olur. Çarpanlar toplanmaz, çarpılır: $3 + 2 = 5$ demek yaygın hatadır. Kabın şekli ve sıvı miktarı basıncı etkilemez.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10140,7 +10140,7 @@
     "correct_option": "D",
     "explanation": "Yüzen ve askıda kalan cisimlerde yukarı yönlü kaldırma kuvveti cismin toplam ağırlığına eşittir $(F_{k} = G)$.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10159,7 +10159,7 @@
     "correct_option": "D",
     "explanation": "Sıvıların üzerlerine uygulanan basıncı her doğrultuda aynen iletmesi Pascal prensibidir ve bileşik kaplarda sıvı seviyelerinin eşitlenmesini sağlar.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10178,7 +10178,7 @@
     "correct_option": "B",
     "explanation": "Yüzen cisimde $F_{k} = G \\Rightarrow V_{\\text{batan}}$ · d_sıvı · $g = m_{\\text{cisim}} \\cdot g \\Rightarrow V_{\\text{batan}} \\cdot 1 = 300 \\Rightarrow V_{\\text{batan}} = 300$ cm³.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10197,7 +10197,7 @@
     "correct_option": "A",
     "explanation": "Bernoulli prensibine göre hızlanan akışkanın statik basıncı düşer. Uçakların havalanması, çatıların uçması ve parfüm püskürtücüler bu ilkeye dayanır.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10216,7 +10216,7 @@
     "correct_option": "C",
     "explanation": "Taşın hacmi V = m/d = 120 / 3 = 40 cm³. Taşan suyun hacmi 40 cm³, kütlesi = 40 · 1 = 40 g dır. Kaba giren kütle 120 g, çıkan kütle 40 g dır. Kütle artışı = 120 - 40 = 80 gram.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10235,7 +10235,7 @@
     "correct_option": "C",
     "explanation": "P0 = h · d · g eşitliğinden h borunun kesit alanına veya eğimine bağlı değildir. Sıvı özkütlesine (d) ve açık hava basıncını etkileyen deniz seviyesinden yüksekliğe bağlıdır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10254,7 +10254,7 @@
     "correct_option": "C",
     "explanation": "Yüzen buz kendi kütlesi kadar su taşırır/yükseltir. Buz eridiğinde hacmi küçülerek tam olarak batan kısmının hacmi kadar suya dönüşür, dolayısıyla su seviyesi değişmez.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10273,7 +10273,7 @@
     "correct_option": "C",
     "explanation": "Sürtünmeyle elektriklenmede yük yoktan var olmaz, yalnızca elektron aktarılır. İpek kumaş elektron kazanıp negatif yüklendiyse, cam çubuk bu elektronları kaybetmiştir ve pozitif yüklenir. İki cismin toplam yükü korunur: kumaşın kazandığı yük kadar cam çubuk kaybeder. Elektron alan negatif, veren pozitif olur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10292,7 +10292,7 @@
     "correct_option": "B",
     "explanation": "Ohm Yasası'ndan $V = I \\cdot R = 2 \\cdot 6 = 12$ V bulunur. Akım amper, direnç ohm olduğundan sonuç volttur. Akımı dirence bölmek (0,33) yaygın hatadır. Kontrol: $R = \\frac{V}{I} = \\frac{12}{2} = 6\\ \\Omega$. Direnç sabitken akım arttıkça gerilim de doğru orantılı artar.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10311,7 +10311,7 @@
     "correct_option": "D",
     "explanation": "Doğada tek kutuplu (monopol) mıknatıs bulunmaz. Bir mıknatıs bölündüğünde her parça kendi N ve S kutuplarını oluşturarak bağımsız yeni birer mıknatıs haline gelir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10330,7 +10330,7 @@
     "correct_option": "A",
     "explanation": "Paralel dirençler: R_eş = $\\frac{R1 \\cdot R2}{R1 + R2} = \\frac{6 \\cdot 3}{6 + 3} = \\frac{18}{9} = 2$ Ω.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10349,7 +10349,7 @@
     "correct_option": "D",
     "explanation": "Toplam yük $Q_{\\text{top}} = +4q + (-q) = +3q$. Yarıçaplarla orantılı paylaşılır: $q_{K} = (r/3r) \\cdot 3q = +q, q_{L} = (2r/3r) \\cdot 3q = +2q$.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10368,7 +10368,7 @@
     "correct_option": "E",
     "explanation": "Elektriksel güç $P = V \\cdot I$ olduğundan akım $I = \\frac{P}{V} = \\frac{1100}{220} = 5$ A bulunur. Güç watt, gerilim volt olduğundan sonuç amperdir. Gücü gerilimle çarpmak (242 000) yaygın hatadır. Kontrol: $220 \\cdot 5 = 1100$ W. Aynı güçte gerilim artarsa akım azalır.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10387,7 +10387,7 @@
     "correct_option": "A",
     "explanation": "Paralel kollarda her kolun uçları arasındaki potansiyel fark üretecin gerilimine (V) eşittir. Diğer lambanın sökülmesi sağlam lambanın üzerindeki gerilimi ve dolayısıyla gücünü (parlaklığını) değiştirmez.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10406,7 +10406,7 @@
     "correct_option": "B",
     "explanation": "Etki ile elektriklenmede zıt yükler topuza çekilir (-), aynı yükler yapraklara itilir (+) ve yapraklar açılır. Cisim uzaklaştırıldığında yükler tekrar homojen nötr dağılır ve yapraklar kapanır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10425,7 +10425,7 @@
     "correct_option": "C",
     "explanation": "Düz telin manyetik alanı B = 2k·i / d dir. Akım 3i ve uzaklık 2d olunca B' = $2k \\cdot \\frac{3i}{2d} = (\\frac{3}{2}) \\cdot B$.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10444,7 +10444,7 @@
     "correct_option": "D",
     "explanation": "Frekans, birim zamanda (1 saniyede) üretilen dalga sayısıdır: $f = \\frac{10}{2} = 5$ Hz. Birimi 1/s yani hertzdir. Dalga sayısını süreyle çarpmak (20) yaygın hatadır. Süre bölü dalga sayısı ise periyodu verir: $T = \\frac{2}{10} = 0{,}2$ s. Frekans ve periyot birbirinin çarpmaya göre tersidir: $f = \\frac{1}{T}$.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10463,7 +10463,7 @@
     "correct_option": "E",
     "explanation": "Elektromanyetik dalgalar (ışık, radyo dalgaları vb.) boşlukta yayılabilir. Diğerleri mekanik dalga olup maddesel ortam gerektirir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10482,7 +10482,7 @@
     "correct_option": "C",
     "explanation": "Sesin yüksekliği frekansına bağlıdır; frekansı yüksek sesler ince (tiz), düşük sesler kalın (pes) algılanır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10501,7 +10501,7 @@
     "correct_option": "D",
     "explanation": "Su dalgalarında derinlik azaldıkça hız azalır. v = λ·f bağıntısında frekans kaynağa bağlı olup değişmez, bu nedenle hızla birlikte dalga boyu da azalır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10520,7 +10520,7 @@
     "correct_option": "E",
     "explanation": "Sabit uç sert engel gibi davranarak ters tepki kuvveti oluşturur; bu nedenle baş yukarı gelen atma baş aşağı döner (ters döner). Hızı ve genliği değişmez.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10539,7 +10539,7 @@
     "correct_option": "D",
     "explanation": "Dalga hızı $v = \\lambda \\cdot f$ olduğundan dalga boyu $\\lambda = \\frac{v}{f} = \\frac{340}{50} = 6{,}8$ m bulunur. Hız m/s, frekans Hz olduğundan sonuç metredir. Ses havada yaklaşık 340 m/s ile yayılır. Frekans arttıkça aynı ortamda dalga boyu kısalır, frekans azaldıkça uzar.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10558,7 +10558,7 @@
     "correct_option": "C",
     "explanation": "P (birincil) dalgaları en hızlı boyuna dalgalardır. S (ikincil) dalgaları enine olup sıvılarda yayılmaz. Yüzey dalgaları en yıkıcı dalgalardır.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10577,7 +10577,7 @@
     "correct_option": "A",
     "explanation": "Genlik sesin şiddetini/gürlüğünü belirler (K daha gür). Frekans sesin yüksekliğini belirler (L daha tiz). Dalgaların hızı yalnızca ortama bağlı olduğundan aynı ortamda hızları eşittir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10596,7 +10596,7 @@
     "correct_option": "D",
     "explanation": "Hafiften ağıra geçişte bağlantı noktası sabit uç gibi davranır: Yansıyan atma baş aşağı döner. İletilen atma daima gelenle aynı yönlüdür (baş yukarı). Ağır yayda dalga hızı daha düşüktür.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10615,7 +10615,7 @@
     "correct_option": "A",
     "explanation": "Düzlem aynada görüntü sanal (zahiri) olduğu için perde üzerine düşürülemez; sadece gerçek görüntüler perdeye düşürülür.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10634,7 +10634,7 @@
     "correct_option": "D",
     "explanation": "Işıkta kırmızı ve yeşil ışıklar üst üste düşürüldüğünde sarı ışık elde edilir. Diğer ara renkler: kırmızı + mavi magenta, yeşil + mavi cyan. Üç ana rengin birleşimi beyazdır. Boyalarda karışım soğurmaya dayandığı için sonuç farklıdır; ışıkta ise renkler toplanır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10653,7 +10653,7 @@
     "correct_option": "B",
     "explanation": "Aydınlanma şiddeti $E = \\frac{I}{d^{2}}$ ile ışık şiddetiyle doğru, uzaklığın karesiyle ters orantılıdır. Uzaklık 2 katına çıkınca $E' = \\frac{I}{(2d)^{2}} = \\frac{I}{4d^{2}} = \\frac{E}{4}$ olur. Uzaklıkla ters orantıyı yarıya inmek sanmak (1/2) yaygın hatadır; kare alınması gerekir. Kaynaktan uzaklaştıkça aydınlanma hızla azalır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10672,7 +10672,7 @@
     "correct_option": "E",
     "explanation": "n1 < n2 durumunda ışık normale yaklaşır, v = c/n gereğince hızı azalır, frekans kaynağa bağlı olduğundan değişmez.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10691,7 +10691,7 @@
     "correct_option": "A",
     "explanation": "Tümsek aynada cisim nerede olursa olsun görüntü ayna arkasında odak ile ayna arasında, sanal, düz ve cisimden küçük oluşur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10710,7 +10710,7 @@
     "correct_option": "B",
     "explanation": "Çukur aynada merkezdeki (2f) cismin görüntüsü yine merkezde, gerçek, ters ve cisimle eşit boyda oluşur.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10729,7 +10729,7 @@
     "correct_option": "E",
     "explanation": "Fiber optik kablo çekirdeği çok yoğun, kılıfı az yoğun ortamdır. Işık sınır açısından büyük açıyla gönderilerek sürekli tam yansıma yapar ve kablo içinde ilerler.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10748,7 +10748,7 @@
     "correct_option": "A",
     "explanation": "Miyop uzağı net göremez, görüntü öne düşer, kalın kenarlı mercekle düzeltilir. Hipermetrop yakını göremez, görüntü arkaya düşer, ince kenarlı mercekle düzeltilir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10767,7 +10767,7 @@
     "correct_option": "E",
     "explanation": "Kırmızı cisim sadece kırmızı ışığı yansıtır. Yeşil ve mavi ışığı soğurur (yansıtmaz), bu nedenle gözlemciye ışık ulaşmaz ve kitap her iki durumda da siyah görünür.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10786,7 +10786,7 @@
     "correct_option": "A",
     "explanation": "SI birim sisteminde temel büyüklüklerden sıcaklığın birimi Kelvin ($K$), zamanın birimi saniye ($s$), uzunluğun birimi metre ($m$), kütlenin birimi kilogram ($kg$) ve elektrik akımının birimi Amper ($A$)'dir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10805,7 +10805,7 @@
     "correct_option": "B",
     "explanation": "Yönü, doğrultusu ve büyüklüğü olan niceliklere vektörel büyüklük denir. Yer değiştirme yönlü bir büyüklüktür. Sürat, kütle, sıcaklık ve zaman ise sadece sayı ve birimle ifade edilen skaler büyüklüklerdir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10824,7 +10824,7 @@
     "correct_option": "C",
     "explanation": "Işığın doğasını, yayılmasını, yansıma, kırılma ve aydınlanma gibi optik olayları inceleyen fiziğin alt dalı optiktir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10843,7 +10843,7 @@
     "correct_option": "A",
     "explanation": "Maglev trenleri manyetik itme ve çekme kuvvetleriyle (elektromanyetizma) çalışır; nükleer santraller atom çekirdeğindeki kararsız reaksiyonları (nükleer fizik) inceler; yarı iletken ve nanoteknolojik kristal yapılar ise katıhal fiziğinin araştırma alanıdır. Her üç eşleştirme de doğrudur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10862,7 +10862,7 @@
     "correct_option": "E",
     "explanation": "Yatay eksendeki kuvvetlerin bileşkesi $R_x = 8 - 5 = 3\\text{ N}$ (+x yönünde) olur. Düşey eksendeki kuvvet $R_y = 4\\text{ N}$ (+y yönünde) olduğundan aralarındaki dik açıdan bileşke kuvvet $R = \\sqrt{R_x^2 + R_y^2} = \\sqrt{3^2 + 4^2} = 5\\text{ N}$ olarak bulunur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10881,7 +10881,7 @@
     "correct_option": "A",
     "explanation": "İsviçre-Fransa sınırında yer alan CERN (Avrupa Nükleer Araştırma Merkezi), atom altı parçacıklar ve Büyük Hadron Çarpıştırıcısı deneyleriyle maddeyi ve temel etkileşimleri inceleyen uluslararası merkezdir.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10900,7 +10900,7 @@
     "correct_option": "B",
     "explanation": "Newton'un temel hareket yasasına göre $F = m \\cdot a$ bağıntısı geçerlidir. Kütlenin SI birimi $\\text{kg}$, ivmenin SI birimi $\\text{m/s}^2$ olduğundan kuvvetin temel birimler cinsinden açılımı $\\text{kg} \\cdot \\text{m} / \\text{s}^2$ olur.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10919,7 +10919,7 @@
     "correct_option": "C",
     "explanation": "Yatay doğrultudaki kuvvetlerin farkı $R_x = 10 - 4 = 6\\text{ N}$ sağa doğrudur. Düşey doğrultudaki kuvvetlerin farkı $R_y = 12 - 4 = 8\\text{ N}$ yukarı doğrudur. Dik doğrultulardaki bu iki bileşkenin bileşkesi $R = \\sqrt{6^2 + 8^2} = 10\\text{ N}$ olarak bulunur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10938,7 +10938,7 @@
     "correct_option": "D",
     "explanation": "Nükleer fizik çekirdek tepkimelerini ve radyoaktiviteyi; Atom fiziği elektron katmanlarını ve atomik spektroskopiyi; Yüksek Enerji ve Plazma fiziği ise yüksek enerjili parçacıkları ve plazma durumunu inceler. Her üç öncül de doğru tanımlanmıştır.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10957,7 +10957,7 @@
     "correct_option": "E",
     "explanation": "Sabit sıcaklık ve basınçta saf maddelerin özkütlesi $d = m/V$ madde miktarına bağlı olmayan ayırt edici bir özelliktir. Kütle iki katına çıkarsa hacim de iki katına çıkar, özkütle sabit kalır. Kütle eylemsizliğin ölçüsü olduğundan kütle arttıkça eylemsizlik de artar.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10976,7 +10976,7 @@
     "correct_option": "A",
     "explanation": "Aynı tür moleküller arasındaki çekim kuvveti kohezyon (birbirini tutma), farklı tür moleküller arasındaki çekim kuvveti ise adezyon (yapışma) olarak adlandırılır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -10995,7 +10995,7 @@
     "correct_option": "E",
     "explanation": "Ebru sanatında sıvının yüzey gerilimi sayesinde boyalar dibe batmadan su yüzeyinde tutunur ve desen oluşturulur. Kağıt havlunun suyu çekmesi, bitkilerde su iletimi ve fitilin yakıtı emmesi kılcallık olayı ile ilgilidir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11014,7 +11014,7 @@
     "correct_option": "C",
     "explanation": "Kütle-hacim grafiğinde doğrunun eğimi ($m/V$) özkütleyi verir. $K$ doğrusunun eğimi daha dik olduğundan $d_K > d_L$'dir (I doğru). $m = d \\cdot V$ bağıntısına göre eşit hacimde özkütlesi büyük olan $K$'nin kütlesi daha büyüktür (II doğru). $V = m/d$ bağıntısına göre eşit kütlede özkütlesi küçük olan $L$'nin hacmi daha büyüktür (III yanlış).",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11033,7 +11033,7 @@
     "correct_option": "D",
     "explanation": "Camı ıslatan sıvılarda adezyon > kohezyon olduğundan sıvı boruda yükselir. Islatmayan sıvılarda (cıva) kohezyon > adezyon olduğundan sıvı boruda alçalır. Kılcal borunun yarıçapı küçüldükçe kılcallık etkisi artar; su daha çok yükselir, cıva daha çok alçalır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11052,7 +11052,7 @@
     "correct_option": "E",
     "explanation": "Sıcaklığın artırılması moleküller arası çekimi zayıflatarak yüzey gerilimini azaltır. Deterjan ve sabun gibi yüzey aktif maddeler yüzey gerilimini belirgin şekilde düşürür. Yemek tuzu ise su molekülleri arasındaki etkileşimi artırarak yüzey gerilimini artırır.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11071,7 +11071,7 @@
     "correct_option": "A",
     "explanation": "Düzgün geometrik katı cisimlerde dayanıklılık $D \\propto \\frac{S}{V} = \\frac{\\pi r^2}{\\pi r^2 \\cdot h} = \\frac{1}{h}$ ifadesine eşittir. Yükseklik 3 katına çıktığında dayanıklılık $1/3$ oranına düşer.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11090,7 +11090,7 @@
     "correct_option": "E",
     "explanation": "Tamamen batan cisim kendi hacmi kadar sıvı taşırır, dolayısıyla taşın hacmi $V = 30\\text{ cm}^3$'tür. Özkütlesi $d = m/V = 120/30 = 4\\text{ g/cm}^3$ olur. Kaba giren kütle $120\\text{ g}$, taşan suyun kütlesi $m_{taşan} = 30 \\cdot 1 = 30\\text{ g}$ olduğundan kaptaki kütle artışı $120 - 30 = 90\\text{ g}$ olur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11109,7 +11109,7 @@
     "correct_option": "C",
     "explanation": "Eşit kütleli karışımlarda karışım özkütlesi harmonik ortalama formülüyle hesaplanır: $d_{kar} = \\frac{2 \\cdot d_1 \\cdot d_2}{d_1 + d_2} = \\frac{2 \\cdot 2 \\cdot 6}{2 + 6} = \\frac{24}{8} = 3\\text{ g/cm}^3$.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11128,7 +11128,7 @@
     "correct_option": "A",
     "explanation": "Pistin çevresi $2\\pi r = 2 \\cdot 3 \\cdot 10 = 60\\text{ m}$'dir. Yarım turda alınan yol çevrenin yarısı olup $30\\text{ m}$'dir. Yer değiştirme ise başlangıç ile bitiş arasındaki en kısa doğrusal mesafe (çap) kadar olup $2r = 20\\text{ m}$'dir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11147,7 +11147,7 @@
     "correct_option": "B",
     "explanation": "I. yasa eylemsizlik ilkesi, II. yasa dinamiğin temel prensibi ($F=ma$) ve III. yasa etki-tepki ilkesidir. Etki ve tepki kuvvetleri daima farklı cisimler üzerinde oluşur, eşit büyüklükte ve zıt yönlüdür. Her üç öncül de doğrudur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11166,7 +11166,7 @@
     "correct_option": "A",
     "explanation": "Durgun cisimlere etki eden sürtünme kuvveti statik sürtünmedir. Cisim hareket etmeye başladığında etki eden sürtünme kuvveti ise kinetik sürtünmedir. Dolayısıyla hareket halindeyken etki eden kuvvet kinetik sürtünmedir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11185,7 +11185,7 @@
     "correct_option": "B",
     "explanation": "Hız-zaman grafiğinin altında kalan alan yer değiştirmeyi verir. Şekildeki yamuğun alanı: $\\Delta x = \\frac{(t_{üst} + t_{alt}) \\cdot v}{2} = \\frac{(4 + 12) \\cdot 20}{2} = \\frac{16 \\cdot 20}{2} = 160\\text{ m}$ olarak hesaplanır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11204,7 +11204,7 @@
     "correct_option": "A",
     "explanation": "Konum-zaman grafiğinin eğimi hızı verir. $0-t_1$ aralığında eğim pozitif ve sabit olduğundan pozitif yönde sabit hızla hareket etmiştir. $t_1$ anında konum artışı durup azalmaya başladığı için yön değiştirmiştir. $t_1-t_3$ aralığında eğim negatif ve sabit olduğundan negatif yönde sabit hızla ilerlemiştir.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11223,7 +11223,7 @@
     "correct_option": "D",
     "explanation": "Zeminin düşey tepki kuvveti $N = m \\cdot g = 4 \\cdot 10 = 40\\text{ N}$'dir. Kinetik sürtünme kuvveti $f_s = k \\cdot N = 0{,}25 \\cdot 40 = 10\\text{ N}$ olur. Net kuvvet $F_{net} = F - f_s = 26 - 10 = 16\\text{ N}$ bulunur. İvme $a = F_{net} / m = 16 / 4 = 4\\text{ m/s}^2$'dir.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11242,7 +11242,7 @@
     "correct_option": "E",
     "explanation": "Maksimum statik sürtünme kuvveti $f_{s,\\max} = k_s \\cdot m \\cdot g = 0{,}5 \\cdot 50 = 25\\text{ N}$'dir. Kinetik sürtünme kuvveti $f_k = k_k \\cdot m \\cdot g = 0{,}4 \\cdot 50 = 20\\text{ N}$'dir. $20\\text{ N}$ ve $24\\text{ N}$'luk kuvvetler statik eşiği ($25\\text{ N}$) aşamadığı için cisim durur ve sürtünme kuvveti uygulanan kuvvete eşit olur ($20\\text{ N}$ ve $24\\text{ N}$). $30\\text{ N}$'luk kuvvet statik eşiği aştığı için cisim kayar ve kinetik sürtünme ($20\\text{ N}$) devreye girer.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11261,7 +11261,7 @@
     "correct_option": "A",
     "explanation": "Sistemin toplam kütlesi $m_{top} = 2 + 3 = 5\\text{ kg}$'dır. İvme $a = F / m_{top} = 20 / 5 = 4\\text{ m/s}^2$ olur. $2\\text{ kg}$ kütleli $K$ cismini sadece aradaki ip gerilmesi ivmelendirdiğinden $T = m_K \\cdot a = 2 \\cdot 4 = 8\\text{ N}$ olarak hesaplanır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11280,7 +11280,7 @@
     "correct_option": "B",
     "explanation": "İki trenin birbirini tamamen geçebilmesi için trenlerin arka uçlarının birbirini geçmesi gerekir. Alınması gereken toplam bağıl yol trenlerin boyları toplamıdır: $x = 150 + 250 = 400\\text{ m}$. Zıt yönlü hareket ettiklerinden bağıl hız $v_{bağıl} = 20 + 30 = 50\\text{ m/s}$'dir. Geçiş süresi $t = x / v_{bağıl} = 400 / 50 = 8\\text{ s}$ bulunur.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11299,7 +11299,7 @@
     "correct_option": "E",
     "explanation": "Çanta taşınırken uygulanan kaldırma kuvveti düşey yukarı doğrudur ancak hareket yatay doğrultudadır. Kuvvet vektörü ile yer değiştirme vektörü birbirine dik ($90^\\circ$) olduğunda uygulanan kuvvet fiziksel anlamda iş yapmaz ($W = F \\cdot \\Delta x \\cdot \\cos 90^\\circ = 0$).",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11318,7 +11318,7 @@
     "correct_option": "D",
     "explanation": "Kinetik enerji $E_k = \\frac{1}{2}mv^2 = \\frac{1}{2} \\cdot 2 \\cdot 10^2 = 100\\text{ J}$. Potansiyel enerji $E_p = mgh = 2 \\cdot 10 \\cdot 5 = 100\\text{ J}$. Mekanik enerji $E_{mek} = E_k + E_p = 100 + 100 = 200\\text{ J}$'dir.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11337,7 +11337,7 @@
     "correct_option": "E",
     "explanation": "Güç, birim zamanda harcanan enerji veya yapılan iştir. Skaler bir niceliktir ve SI birimi Watt'tır ($1\\text{ W} = 1\\text{ J/s}$). Her üç öncül de doğrudur.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11356,7 +11356,7 @@
     "correct_option": "A",
     "explanation": "Yayda depolanan esneklik potansiyel enerjisi $E_p = \\frac{1}{2} k x^2$ bağıntısıyla bulunur: $E_p = \\frac{1}{2} \\cdot 400 \\cdot (0{,}2)^2 = 200 \\cdot 0{,}04 = 8\\text{ J}$.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11375,7 +11375,7 @@
     "correct_option": "B",
     "explanation": "Sürtünmesiz ortamda mekanik enerji korunur: $mgh_A = mgh_C + \\frac{1}{2}mv_C^2 \\Rightarrow g(h_A - h_C) = \\frac{1}{2}v_C^2$. Buradan $10 \\cdot (20 - 15) = \\frac{1}{2}v_C^2 \\Rightarrow 50 = \\frac{1}{2}v_C^2 \\Rightarrow v_C^2 = 100 \\Rightarrow v_C = 10\\text{ m/s}$ bulunur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11394,7 +11394,7 @@
     "correct_option": "C",
     "explanation": "Başlangıçtaki kinetik enerji $E_k = \\frac{1}{2}mv^2 = \\frac{1}{2} \\cdot 3 \\cdot 10^2 = 150\\text{ J}$'dir. Cisim durduğunda kinetik enerji sıfırlandığı için tamamı sürtünme kuvveti tarafından ısı enerjisine dönüştürülmüştür ($W_{sürtünme} = -150\\text{ J}$, açığa çıkan ısı $150\\text{ J}$).",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11413,7 +11413,7 @@
     "correct_option": "D",
     "explanation": "Net kuvvet-konum grafiğinin altında kalan alan yapılan net işi ve kinetik enerjideki değişimi verir (İş-Enerji Teoremi: $W_{net} = \\Delta E_k$). Grafikteki yamuğun alanı: $W = \\frac{(4 + 12) \\cdot 30}{2} = \\frac{16 \\cdot 30}{2} = 240\\text{ J}$'dir. Cisim başlangıçta durgun olduğundan $x = 12\\text{ m}$'deki kinetik enerjisi $240\\text{ J}$ olur.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11432,7 +11432,7 @@
     "correct_option": "E",
     "explanation": "Motorun harcadığı elektrik enerjisi $E_{harcanan} = P \\cdot t = 2000 \\cdot 10 = 20000\\text{ J}$'dir. Yüke kazandırılan yararlı potansiyel enerji $E_{yararlı} = mgh = 120 \\cdot 10 \\cdot 10 = 12000\\text{ J}$'dir. Motorun verimi $\\text{Verim} = \\frac{E_{yararlı}}{E_{harcanan}} \\times 100 = \\frac{12000}{20000} \\times 100 = \\%60$ bulunur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11451,7 +11451,7 @@
     "correct_option": "A",
     "explanation": "Mekanik enerjinin korunumuna göre cismin kaybettiği potansiyel enerji yayda esneklik potansiyel enerjisine dönüşür: $mgh = \\frac{1}{2}kx^2 \\Rightarrow 2 \\cdot 10 \\cdot 1 = \\frac{1}{2} \\cdot 1000 \\cdot x^2 \\Rightarrow 20 = 500x^2 \\Rightarrow x^2 = 0{,}04 \\Rightarrow x = 0{,}2\\text{ m}$.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11470,7 +11470,7 @@
     "correct_option": "B",
     "explanation": "Sıcaklık bir enerji değil, moleküllerin ortalama kinetik enerjisinin bir ölçüsüdür. Isı transfer edilen enerjidir; tek bir maddenin 'ısısı' ölçülemez. Sıcaklığın kat ilişkisi ancak Kelvin mutlak sıcaklık ölçeğinde ifade edilebilir.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11489,7 +11489,7 @@
     "correct_option": "C",
     "explanation": "Termometrenin duyarlılığı sıvı sütunundaki yükselme miktarına ($\\Delta h$) bağlıdır: $\\Delta h = \\frac{V_0 \\cdot \\Delta T \\cdot (\\lambda_{sıvı} - \\lambda_{katı})}{S}$. Hazne hacmi ($V_0$) büyük, kılcal boru kesiti ($S$) küçük, sıvının genleşme katsayısı büyük olmalıdır.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11508,7 +11508,7 @@
     "correct_option": "E",
     "explanation": "Güneş enerjisi boşlukta ışıma (radyasyon) ile yayılır. Metal kaşık katı yapıda olduğundan atomların titreşimiyle iletim yoluyla ısınır. Kalorifer peteği ise ısınan havanın genleşip yükselmesiyle konveksiyon (taşınma) yoluyla odayı ısıtır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11527,7 +11527,7 @@
     "correct_option": "E",
     "explanation": "Isı formülü $Q = m \\cdot c \\cdot \\Delta T = C \\cdot \\Delta T$'dir. Isı sığaları $C_K = m \\cdot 2c = 2mc$ ve $C_L = 2m \\cdot c = 2mc$'dir. Her iki cismin ısı sığası eşit ($C_K = C_L$) olduğundan eşit ısı verildiğinde sıcaklık değişimleri de eşit olur (oran 1'dir).",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11546,7 +11546,7 @@
     "correct_option": "A",
     "explanation": "$\\lambda_X > \\lambda_Y$ olduğundan ısıtıldığında $X$ daha fazla uzar ve $Y$'nin üzerine doğru (aşağı) bükülür. Soğutulduğunda ise $X$ daha çok büzülür ve $X$'e doğru (yukarı) bükülür. Termostat ve yangın alarmlarında sıcaklık anahtarlaması sağlamak için bu özellik kullanılır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11565,7 +11565,7 @@
     "correct_option": "B",
     "explanation": "Su $+4\\ ^\\circ\\text{C}$'de en küçük hacme ve en büyük özkütleye sahiptir. Sıcaklık $+4\\ ^\\circ\\text{C}$'nin altına indikçe veya üstüne çıktıkça hacim büyür ve özkütle azalır. Bu nedenle göllerde soğuyan su ve buz yüzeyde kalır; dipteki su $+4\\ ^\\circ\\text{C}$'de kalarak canlı yaşamını korur.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11584,7 +11584,7 @@
     "correct_option": "A",
     "explanation": "Saf maddeler hal değiştirirken sıcaklıkları sabit kalır; bu süreçte alınan ısı moleküller arası bağları gevşettiğinden potansiyel enerji artar, kinetik enerji sabit kalır. Erime sıcaklığı maddenin cinsine ve basınca bağlı ayırt edici bir özelliktir; ısıtıcının gücünden etkilenmez.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11603,7 +11603,7 @@
     "correct_option": "D",
     "explanation": "Buz hemen erimeye başlamayıp bir süre beklemiştir; bu sürede sıcaklığı $0\\ ^\\circ\\text{C}$'ye ulaşmıştır (başlangıçta sıcaklığı $<0\\ ^\\circ\\text{C}$). Buzu eritebilmesi için suyun sıcaklığı $>0\\ ^\\circ\\text{C}$ olmalıdır. Buz kütlesi sıfırlandığı için buzun tamamı erimiştir.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11622,7 +11622,7 @@
     "correct_option": "E",
     "explanation": "Katı cisimler ısıtıldığında fotoğrafın fotokopiyle büyütülmesi gibi tüm boyutları orantılı olarak genişler. Bu nedenle hem dış yarıçap hem de içteki boşluğun yarıçapı ($r$) artar. Cisim soğutulduğunda ise tüm boyutlar büzüşeceğinden boşluğun alanı küçülürdü.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11641,7 +11641,7 @@
     "correct_option": "A",
     "explanation": "Katılarda yatay zemine uygulanan basınç kuvveti cismin toplam ağırlığına eşittir ($F = G$). Ağırlık değişmediği için basınç kuvveti değişmez. Basınç $P = G / S$ formülüne göre taban alanı $2S$ yapıldığında yarıya ($P/2$) iner.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11660,7 +11660,7 @@
     "correct_option": "B",
     "explanation": "Başlangıçtaki basınç $P = 2h \\cdot d \\cdot g$'dir. $h$ yüksekliğinde $d$ sıvısı kalır ve üzerine $h$ yüksekliğinde $2d$ sıvısı konulduğunda yoğun olan $2d$ sıvısı tabana çöker. Tabandaki toplam basınç $P_{son} = h \\cdot 2d \\cdot g + h \\cdot d \\cdot g = 3h \\cdot d \\cdot g = 1{,}5 P$ olur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11679,7 +11679,7 @@
     "correct_option": "C",
     "explanation": "Kaldırma kuvveti $F_k = V_{batan} \\cdot d_{sıvı} \\cdot g$ bağıntısıyla bulunur. $L$ askıda ve $M$ batmış olduğundan batan hacimleri toplam hacimlerine eşittir ($V_{batan} = V$). $K$ yüzdüğü için batan hacmi toplam hacminden küçüktür ($V_{batan} < V$). Bu nedenle $F_L = F_M > F_K$ ilişkisi geçerlidir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11698,7 +11698,7 @@
     "correct_option": "D",
     "explanation": "Yukarı doğru genişleyen kaplarda yan yüzeyler sıvıyı yukarı doğru taşıdığından tabana etki eden sıvı basınç kuvveti sıvının toplam ağırlığından küçüktür ($F_1 < G_1$). Yukarı doğru daralan kaplarda ise yan çeperler sıvıyı tabana doğru ittiğinden tabandaki sıvı basınç kuvveti sıvı ağırlığından büyüktür ($F_2 > G_2$).",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11717,7 +11717,7 @@
     "correct_option": "E",
     "explanation": "U borusunda sıvıların temas ettiği ayırma yüzeyi hizasındaki basınçlar eşitlenir: $h_X \\cdot d_X \\cdot g = h_Y \\cdot d_Y \\cdot g \\Rightarrow 20 \\cdot d_X = 15 \\cdot 4 \\Rightarrow 20 \\cdot d_X = 60 \\Rightarrow d_X = 3\\text{ g/cm}^3$ bulunur.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11736,7 +11736,7 @@
     "correct_option": "A",
     "explanation": "Açık hava basıncı dengesi $P_0 = h \\cdot d \\cdot g$'dir. Deniz seviyesinden yukarılara çıkıldıkça açık hava basıncı azalacağından $h$ düşer (I bağlıdır). Borunun kesit alanı, eğikliği veya şekli düşey cıva sütunu yüksekliğini etkilemez (II bağlı değildir). Sıvının özkütlesi değiştikçe aynı açık hava basıncını dengeleyecek $h$ yüksekliği ters orantılı olarak değişir (III bağlıdır).",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11755,7 +11755,7 @@
     "correct_option": "B",
     "explanation": "Pascal prensibine göre sıvılar basıncı aynen iletir: $\\frac{F_1}{S_1} = \\frac{F_2}{S_2} \\Rightarrow \\frac{m_1 \\cdot g}{S_1} = \\frac{m_2 \\cdot g}{S_2} \\Rightarrow \\frac{20}{10} = \\frac{m_2}{50} \\Rightarrow m_2 = 2 \\cdot 50 = 100\\text{ kg}$.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11774,7 +11774,7 @@
     "correct_option": "C",
     "explanation": "Hava sıkıştırılınca açık hava basıncı artar ve sıvılar basıncı ilettiği için balonun üzerindeki sıvı basıncı artar. İç basınç dış basınca eşit olana kadar esnek balon küçülür ($V_{balon}$ azalır). Kaldırma kuvveti $F_k = V_{balon} \\cdot d_{su} \\cdot g$ azaldığı için balonu tutan ipteki gerilme kuvveti $T = F_k - G_{balon}$ da azalır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11793,7 +11793,7 @@
     "correct_option": "B",
     "explanation": "Süreklilik denklemine göre kesit alanı daraldıkça akış hızı artar ($A_1 v_1 = A_2 v_2$). Bernoulli prensibine göre akışkanın hızının arttığı bölgelerde basınç düşer. Uçak kanatlarının üst yüzeyinde hız büyük basınç küçük olduğundan alttaki yüksek basınç kaldırma kuvveti üretir.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11812,7 +11812,7 @@
     "correct_option": "E",
     "explanation": "Sürtünmeyle elektriklenmede atom çekirdeğindeki protonlar hareket etmez, sadece elektron alışverişi gerçekleşir. Yün kumaş elektron vererek pozitif, ebonit çubuk elektron alarak negatif yüklenir. İki cismin yük miktarları büyüklükçe eşit, zıt işaretlidir ve toplam yük korunur.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11831,7 +11831,7 @@
     "correct_option": "A",
     "explanation": "Kürenin potansiyeli elektroskobunkinden büyükse elektroskoba yük aktarılır ve yapraklar biraz daha açılır. Kürenin potansiyeli küçükse elektroskoptan küreye yük geçer ve yapraklar biraz kapanır. Potansiyeller eşitse yük alışverişi olmaz ve yapraklar değişmez.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11850,7 +11850,7 @@
     "correct_option": "B",
     "explanation": "Manyetik alan çizgileri mıknatıs dışında N kutbundan S kutbuna doğrudur ve kapalı ilmekler oluşturur. Bir mıknatıs ne kadar bölünürse bölünsün daima iki kutuplu yeni mıknatıslar oluşur; doğada tek kutuplu manyetik yük bulunmaz (II yanlış). Aynı kutuplar iter, zıt kutuplar çeker (I ve III doğru).",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11869,7 +11869,7 @@
     "correct_option": "C",
     "explanation": "Paralel bağlı $6\\ \\Omega$ ve $3\\ \\Omega$'luk dirençlerin eşdeğeri $R_p = \\frac{6 \\cdot 3}{6 + 3} = \\frac{18}{9} = 2\\ \\Omega$'dur. Bu paralel kola seri olan $4\\ \\Omega$'luk direnç ile toplandığında devrenin toplam eşdeğer direnci $R_{eş} = 4 + 2 = 6\\ \\Omega$ olarak bulunur.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11888,7 +11888,7 @@
     "correct_option": "D",
     "explanation": "$L$ lambasına paralel $M$ lambası eklendiğinde o kısmın eşdeğer direnci $R$'den $R/2$'ye düşer. Toplam devre direnci $2R$'den $1{,}5R$'ye indiği için ana kol akımı artar. Ana kol üzerindeki $K$ lambasından geçen akım arttığından $K$'nin parlaklığı artar. $K$ üzerine düşen gerilim arttığından paralel kısma düşen gerilim azalır ve $L$'nin parlaklığı azalır.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11907,7 +11907,7 @@
     "correct_option": "E",
     "explanation": "Coulomb yasasına göre $F = k \\frac{q_1 \\cdot q_2}{d^2}$'dir. Yükler sabit tutulup uzaklık 2 katına çıkarıldığında elektriksel kuvvet uzaklığın karesiyle ters orantılı olarak $\\frac{1}{2^2} = \\frac{1}{4}$ katına ($F/4$) iner.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11926,7 +11926,7 @@
     "correct_option": "A",
     "explanation": "Devrenin toplam eşdeğer direnci $R_{eş} = 6 + 4 = 10\\ \\Omega$'dur. Ana kol akımı $I = V / R_{eş} = 30 / 10 = 3\\text{ A}$ olup ampermetre $3\\text{ A}$ gösterir. $6\\ \\Omega$'luk direnç üzerindeki potansiyel fark $V_1 = I \\cdot R_1 = 3 \\cdot 6 = 18\\text{ V}$ olup voltmetre $18\\text{ V}$ gösterir.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11945,7 +11945,7 @@
     "correct_option": "B",
     "explanation": "Pozitif çubuk yaklaştırıldığında topraktan küreye elektronlar çekilir. Çubuk yerinde tutulurken toprak bağlantısı kesildiğinde fazla elektronlar kürede hapsolur. Çubuk uzaklaştırıldığında küre net negatif ($-$) yükle yüklenir ve iletkenlerde fazla yükler birbirini iterek dış yüzeye homojen şekilde dağılır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11964,7 +11964,7 @@
     "correct_option": "C",
     "explanation": "Düz telin manyetik alanı $B = \\frac{2kI}{d}$ bağıntısıyla verilir. Sağ el kuralına göre başparmak akım yönünde (yukarı) tutulduğunda telin sağ tarafındaki dört parmak sayfa düzlemine dik içeriye ($\\otimes$) yönelir. Manyetik alan akımla doğru orantılı, uzaklıkla ters orantılıdır. Tüm öncüller doğrudur.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -11983,7 +11983,7 @@
     "correct_option": "D",
     "explanation": "Dalgaların yayılma hızı dalga boyu ile frekansın çarpımına eşittir: $v = \\lambda \\cdot f = 6 \\cdot 5 = 30\\text{ cm/s}$.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12002,7 +12002,7 @@
     "correct_option": "E",
     "explanation": "Ses dalgaları mekanik ve boyuna dalgadır. Tüm elektromanyetik dalgalar enine dalgadır ve boşlukta yayılır. Yay, su ve sismik (deprem) dalgalar ise titreşim doğrultusuna göre hem enine hem boyuna üretilebilir. Her üç öncül de doğrudur.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12021,7 +12021,7 @@
     "correct_option": "A",
     "explanation": "Sesin frekansına bağlı olarak ince veya kalın algılanmasına sesin yüksekliği denir. Frekansı yüksek sesler tiz (ince), frekansı düşük sesler pes (kalın) algılanır. Genliğe bağlı özellik şiddet, enstrüman farkını belirleyen özellik ise tınıdır.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12040,7 +12040,7 @@
     "correct_option": "B",
     "explanation": "Sabit uca çarpan atma ters döner (baş yukarı gelen atma baş aşağı döner). Ortam (yayın gerginliği ve birim boyunun kütlesi) değişmediği için hız büyüklüğü değişmez. İdeal ortamda enerji kaybı olmadığından genlik ve genişlik de sabit kalır.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12059,7 +12059,7 @@
     "correct_option": "C",
     "explanation": "Su dalgalarında derinlik azaldıkça dalganın yayılma hızı azalır ($v_{derin} > v_{sığ}$). Frekans yalnızca kaynağa bağlı olduğundan ortam değişiminde frekans değişmez. $v = \\lambda \\cdot f$ bağıntısına göre hız azaldığı için dalga boyu da küçülür.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12078,7 +12078,7 @@
     "correct_option": "D",
     "explanation": "P (birincil) dalgaları boyuna dalgalardır ve en hızlı dalga olarak istasyona ilk ulaşır. Depremin büyüklüğü (magnitüd) açığa çıkan enerjinin aletsel ölçümüdür; çevreye verilen hasarın ve hissedilme derecesinin ölçüsü ise depremin şiddetidir (III yanlış).",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12097,7 +12097,7 @@
     "correct_option": "E",
     "explanation": "İnce yaydan kalın yaya geçişte bağlantı noktası sabit uç gibi davranır; yansıyan atma ters dönerek baş aşağı olur. İletilen atma ise gelen atma ile daima aynı yönlüdür (baş yukarı). Kalın yayda birim boyun kütlesi ($m/L$) büyük olduğundan iletilen atmanın yayılma hızı daha küçüktür.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12116,7 +12116,7 @@
     "correct_option": "A",
     "explanation": "Dalgaların stroboskop arkasından ilk kez duruyor görünmesi için dalga frekansı $f_d = n \\cdot f_s$ eşitliğini sağlamalıdır. Yarık sayısı $n = 4$ ve stroboskop devir frekansı $f_s = 3\\text{ s}^{-1}$ olduğundan $f_d = 4 \\cdot 3 = 12\\text{ s}^{-1}$ bulunur.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12135,7 +12135,7 @@
     "correct_option": "B",
     "explanation": "Kaynak gözlemciye yaklaştığında birim zamanda algılanan dalga tepesi sayısı artar ve ses daha tiz (yüksek frekanslı) duyulur (Doppler olayı). Doğal titreşim frekansıyla dış kuvvet frekansı eşleştiğinde genliğin fırlaması rezonanstır. Sesin yayılma hızı ise sadece ortamın fiziksel özelliklerine (yoğunluk, sıcaklık) bağlıdır, rezonans hızı değiştirmez (III yanlış).",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12154,7 +12154,7 @@
     "correct_option": "C",
     "explanation": "Düzlem aynada görüntü sanal, düz, cisimle eşit boyda ve aynaya göre simetriktir. Kişi aynaya ne kadar yaklaşırsa görüntüsü de aynaya o kadar yaklaşır.",
     "difficulty": 1,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12173,7 +12173,7 @@
     "correct_option": "D",
     "explanation": "Noktasal kaynağın kapalı küre yüzeyinde oluşturduğu toplam ışık akısı $\\Phi = 4\\pi I$ olup kürenin yarıçapına bağlı değildir, değişmez. Noktasal kaynaktan kaynaklanan aydınlanma şiddeti ise $E = I / d^2$ olup uzaklık 2 katına çıktığında $1/4$ oranına düşer.",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12192,7 +12192,7 @@
     "correct_option": "E",
     "explanation": "Tam yansıma olayı yalnızca ışık kırıcılık indisi büyük (çok yoğun) ortamdan kırıcılık indisi küçük (az yoğun) ortama geçerken ve gelme açısı sınır açısından büyük olduğunda gerçekleşir.",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12211,7 +12211,7 @@
     "correct_option": "A",
     "explanation": "İki kaynaktan ikisinden de ışık almayan bölge tam gölgeyi, sadece birinden ışık alan bölge yarı gölgeyi oluşturur. Kaynak engele yaklaştıkça oluşturduğu koni genişler ve yarı gölge büyür. Perde engelden uzaklaştıkça ışın konileri perdede daha geniş alanı taradığından hem tam gölge hem yarı gölge alanları büyür.",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12230,7 +12230,7 @@
     "correct_option": "B",
     "explanation": "Çukur aynanın asal eksenine paralel gelen ışınlar aynadan yansıdıktan sonra asal ekseni aynanın odak noktasında ($F$) keser.",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12249,7 +12249,7 @@
     "correct_option": "E",
     "explanation": "Görünür ışıkta dalga boyu en büyük olan kırmızı ışık camda en az kırılmaya uğrar; dalga boyu en küçük (enerjisi en yüksek) olan mor ışık ise cam ortamında en çok kırılmaya uğrar.",
     "difficulty": 2,
-    "year": 2020,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12268,7 +12268,7 @@
     "correct_option": "D",
     "explanation": "Paralel yüzlü levhada kayma miktarı $\\Delta x = d \\cdot \\frac{\\sin(i - r)}{\\cos r}$ formülüne göre belirlenir. Levha kalınlığı ($d$) arttıkça, gelme açısı ($i$) arttıkça ve camın kırıcılık indisi ($n$) arttıkça (kırılma açısı küçülüp sapma açısı $i-r$ büyüyeceğinden) paralel kayma miktarı artar.",
     "difficulty": 3,
-    "year": 2021,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12287,7 +12287,7 @@
     "correct_option": "E",
     "explanation": "Sudan havaya çıkan ışınlar normalden uzaklaşır; uzantıları daha yukarıda kesiştiğinden zemin daha yakın görünür ($h' = h \\cdot \\frac{n_{hava}}{n_{su}}$). Kırıcılık indisi arttıkça görünür derinlik küçülür (daha yakın görünür). Çok yoğun ortamdan az yoğun ortama bakıldığında ise nesneler olduklarından daha uzakta algılanır.",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12306,7 +12306,7 @@
     "correct_option": "A",
     "explanation": "İnce kenarlı mercekte cisim odak ile mercek arasına konulduğunda kırılan ışınların uzantıları cisim tarafında kesişir; görüntü sanal, düz, cisimden büyük ve cismin arkasında oluşur. Büyüteçler tam olarak bu prensiple çalışarak düz ve büyütülmüş görüntü sağlar.",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -12319,7 +12319,7 @@
     "subject_name": "Fizik",
     "topic_name": "Fizik Bilimine Giriş",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Aşağıdakilerden hangisi Uluslararası Birim Sistemi'nde (SI) temel büyüklüklerden biri değildir?",
     "option_a": "Uzunluk (metre)",
     "option_b": "Kütle (kilogram)",
@@ -12338,7 +12338,7 @@
     "subject_name": "Fizik",
     "topic_name": "Fizik Bilimine Giriş",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Fiziğin ışık olaylarını, görme mekanizmasını, renkleri ve aynaları inceleyen alt dalı aşağıdakilerden hangisidir?",
     "option_a": "Mekanik",
     "option_b": "Optik",
@@ -12357,7 +12357,7 @@
     "subject_name": "Fizik",
     "topic_name": "Fizik Bilimine Giriş",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Aşağıdaki fiziksel büyüklüklerden hangisi vektörel bir büyüklüktür?",
     "option_a": "Sürat",
     "option_b": "Kütle",
@@ -12376,7 +12376,7 @@
     "subject_name": "Fizik",
     "topic_name": "Fizik Bilimine Giriş",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir otomobilin hız göstergesi $90\\text{ km/h}$ değerini göstermektedir.\nBu gösterge ile ilgili olarak;\nI. Ölçülen değer skaler bir büyüklüktür.\nII. Ölçülen değer aracın anlık süratidir.\nIII. Ölçülen değer SI birim sisteminde verilmiştir.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "Yalnız II",
@@ -12395,7 +12395,7 @@
     "subject_name": "Fizik",
     "topic_name": "Fizik Bilimine Giriş",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Katı maddelerin kristal yapılarını, mikroskobik özelliklerini, yarı iletken teknolojisini ve süper iletkenleri inceleyen fiziğin alt dalı aşağıdakilerden hangisidir?",
     "option_a": "Nükleer Fizik",
     "option_b": "Katıhal Fiziği",
@@ -12414,7 +12414,7 @@
     "subject_name": "Fizik",
     "topic_name": "Fizik Bilimine Giriş",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Türetilmiş bir büyüklük olan 'İş' veya 'Enerji'nin SI birim sistemindeki karşılığı aşağıdakilerden hangisine eşdeğerdir?",
     "option_a": "$\\text{kg} \\cdot \\text{m} / \\text{s}$",
     "option_b": "$\\text{kg} \\cdot \\text{m}^2 / \\text{s}^2$",
@@ -12433,7 +12433,7 @@
     "subject_name": "Fizik",
     "topic_name": "Fizik Bilimine Giriş",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir laboratuvarda yapılan deneyde;\n- Cıvanın sıcaklığı $25^\\circ\\text{C}$ olarak ölçülüyor.\n- Bir elektrik motorunun gücü $1200\\text{ Watt}$ olarak ölçülüyor.\n- İvmesi $3\\text{ m/s}^2$ olan bir cisme $15\\text{ N}$ kuvvet uygulanıyor.\nBu deneyde adı geçen büyüklüklerden kaç tanesi skaler büyüklüktür?",
     "option_a": "1",
     "option_b": "2",
@@ -12452,7 +12452,7 @@
     "subject_name": "Fizik",
     "topic_name": "Fizik Bilimine Giriş",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Fiziksel araştırmalarda yerel ve uluslararası bilim merkezleri önemli rol oynar.\nBuna göre, İsviçre-Fransa sınırında yer alan ve parçacık fiziği deneylerinin yürütüldüğü dünyanın en büyük parçacık fiziği laboratuvarı aşağıdakilerden hangisidir?",
     "option_a": "NASA",
     "option_b": "ESA",
@@ -12471,7 +12471,7 @@
     "subject_name": "Fizik",
     "topic_name": "Fizik Bilimine Giriş",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Vektörlerin toplanmasıyla ilgili olarak, aynı düzlemde bulunan ve büyüklükleri $6\\text{ N}$ ve $8\\text{ N}$ olan iki kuvvet vektörünün bileşkesinin büyüklüğü aşağıdakilerden hangisi olamaz?",
     "option_a": "$2\\text{ N}$",
     "option_b": "$5\\text{ N}$",
@@ -12490,7 +12490,7 @@
     "subject_name": "Fizik",
     "topic_name": "Madde ve Özellikleri",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Kütlesi $120\\text{ gram}$ ve hacmi $40\\text{ cm}^3$ olan homojen bir katı cismin özkütlesi kaç $\\text{g/cm}^3$'tür?",
     "option_a": "$2$",
     "option_b": "$2{,}5$",
@@ -12509,7 +12509,7 @@
     "subject_name": "Fizik",
     "topic_name": "Madde ve Özellikleri",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Aynı cins sıvı moleküllerinin birbirini çekmesiyle oluşan kuvvete ne ad verilir?",
     "option_a": "Adezyon",
     "option_b": "Yüzey gerilimi",
@@ -12528,7 +12528,7 @@
     "subject_name": "Fizik",
     "topic_name": "Madde ve Özellikleri",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Aşağıdakilerden hangisi maddeler için ortak bir özelliktir (ayırt edici özellik değildir)?",
     "option_a": "Hacim",
     "option_b": "Erime noktası",
@@ -12547,7 +12547,7 @@
     "subject_name": "Fizik",
     "topic_name": "Madde ve Özellikleri",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir su damlasının musluğun ucunda asılı kalması ve cam yüzeye yapışması hangi kuvvetin etkisiyle gerçekleşir?",
     "option_a": "Kohezyon kuvveti",
     "option_b": "Adezyon kuvveti",
@@ -12585,7 +12585,7 @@
     "subject_name": "Fizik",
     "topic_name": "Madde ve Özellikleri",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Kendi ağırlığına karşı dayanıklılık (kesit alanı / hacim oranı);\nI. Boyutları orantılı olarak büyütülen bir canlının dayanıklılığı azalır.\nII. Karıncaların kendi ağırlığının katlarca fazlasını taşıyabilmesi boyutlarının küçük olmasıyla ilişkilidir.\nIII. Aynı maddeden yapılmış bir küpün tüm boyutları 2 katına çıkarılırsa dayanıklılığı 2 katına çıkar.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -12604,7 +12604,7 @@
     "subject_name": "Fizik",
     "topic_name": "Madde ve Özellikleri",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Kılcallık olayı ile ilgili olarak;\nI. Çok ince bir cam boruda suyun yükselmesi adezyon kuvvetinin kohezyon kuvvetinden büyük olması sayesindedir.\nII. Cıva dolu kaba daldırılan kılcal boruda cıva seviyesinin alçalması kohezyon kuvvetinin adezyondan büyük olması sonucudur.\nIII. Kılcal borunun yarıçapı azaltıldığında sıvının yükselme veya alçalma miktarı artar.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -12623,7 +12623,7 @@
     "subject_name": "Fizik",
     "topic_name": "Madde ve Özellikleri",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Özkütleleri $d_1 = 1\\text{ g/cm}^3$ ve $d_2 = 3\\text{ g/cm}^3$ olan iki sıvı eşit hacimlerde karıştırılarak homojen bir karışım elde ediliyor.\nElde edilen bu karışımın özkütlesi kaç $\\text{g/cm}^3$ olur?",
     "option_a": "$1{,}5$",
     "option_b": "$1{,}75$",
@@ -12642,7 +12642,7 @@
     "subject_name": "Fizik",
     "topic_name": "Madde ve Özellikleri",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Özkütleleri $d_1 = 2\\text{ g/cm}^3$ ve $d_2 = 6\\text{ g/cm}^3$ olan sıvılardan eşit kütleler alınarak homojen bir karışım yapılıyor.\nBu karışımın özkütlesi kaç $\\text{g/cm}^3$'tür?",
     "option_a": "$2{,}5$",
     "option_b": "$3$",
@@ -12661,7 +12661,7 @@
     "subject_name": "Fizik",
     "topic_name": "Hareket ve Kuvvet",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Doğrusal bir yolda sabit $20\\text{ m/s}$ hızla ilerleyen bir araç $15\\text{ saniye}$ boyunca hareket ettiğinde kaç metre yer değiştirir?",
     "option_a": "$150$",
     "option_b": "$200$",
@@ -12680,7 +12680,7 @@
     "subject_name": "Fizik",
     "topic_name": "Hareket ve Kuvvet",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Kütlesi $4\\text{ kg}$ olan sürtünmesiz yatay düzlemdeki bir cisme $12\\text{ N}$'luk yatay net kuvvet uygulanıyor.\nCismin kazanacağı ivme kaç $\\text{m/s}^2$'dir?",
     "option_a": "$2$",
     "option_b": "$3$",
@@ -12699,7 +12699,7 @@
     "subject_name": "Fizik",
     "topic_name": "Hareket ve Kuvvet",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Durgun hâlden harekete geçen bir araç düzgün hızlanarak $5\\text{ saniyede}$ hızını $30\\text{ m/s}$'ye çıkarıyor.\nAracın ivmesi kaç $\\text{m/s}^2$'dir?",
     "option_a": "$4$",
     "option_b": "$5$",
@@ -12718,7 +12718,7 @@
     "subject_name": "Fizik",
     "topic_name": "Hareket ve Kuvvet",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Dairesel bir pistte koşan bir sporcu, yarıçapı $50\\text{ metre}$ olan pistin çevresinde tam 1 tur attığında;\nI. Aldığı yol yaklaşık $300\\text{ metredir}$ ($\\pi = 3$).\nII. Yer değiştirmesi sıfırdır.\nIII. Ortalama sürati ortalama hızından büyüktür.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -12737,7 +12737,7 @@
     "subject_name": "Fizik",
     "topic_name": "Hareket ve Kuvvet",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Etki-tepki kuvvet çiftiyle ilgili olarak aşağıdakilerden hangisi yanlıştır?",
     "option_a": "Büyüklükleri birbirine eşittir.",
     "option_b": "Zıt yönlüdürler.",
@@ -12756,7 +12756,7 @@
     "subject_name": "Fizik",
     "topic_name": "Hareket ve Kuvvet",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Yatay bir yolda durmakta olan $5\\text{ kg}$ kütleli bir cisme yatay $15\\text{ N}$ kuvvet uygulandığında cisim harekete geçmemektedir.\nZemin ile cisim arasındaki statik sürtünme katsayısı $k_s = 0{,}4$ olduğuna göre, bu durumda cisme etki eden sürtünme kuvveti kaç Newton'dur? ($g = 10\\text{ m/s}^2$)",
     "option_a": "$10$",
     "option_b": "$12$",
@@ -12775,7 +12775,7 @@
     "subject_name": "Fizik",
     "topic_name": "Hareket ve Kuvvet",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Doğrusal bir yolda hareket eden bir aracın hız-zaman grafiğinin altındaki alan neyi verir?",
     "option_a": "Aracın anlık ivmesini",
     "option_b": "Araca etki eden net kuvveti",
@@ -12794,7 +12794,7 @@
     "subject_name": "Fizik",
     "topic_name": "Hareket ve Kuvvet",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Aynı doğrusal yolda hareket eden $K$ ve $L$ araçlarının konum-zaman grafikleri incelendiğinde, grafik doğrularının eğimlerinin eşit olduğu görülüyor.\nBuna göre, bu iki araç için kesinlikle eşit olan büyüklük aşağıdakilerden hangisidir?",
     "option_a": "Konumları",
     "option_b": "Hızları",
@@ -12813,7 +12813,7 @@
     "subject_name": "Fizik",
     "topic_name": "Hareket ve Kuvvet",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Sürtünmeli yatay bir yolda $v$ hızıyla atılan bir cisim $x$ kadar yol alarak durmaktadır.\nCismin kütlesi iki katına çıkarılıp aynı $v$ ilk hızıyla aynı yolda fırlatılsaydı durma mesafesi kaç $x$ olurdu?",
     "option_a": "$\\frac{x}{4}$",
     "option_b": "$\\frac{x}{2}$",
@@ -12832,7 +12832,7 @@
     "subject_name": "Fizik",
     "topic_name": "İş, Güç ve Enerji",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Yatay sürtünmesiz bir yolda bir cisme $20\\text{ N}$'luk yatay kuvvet uygulanarak cisim $5\\text{ metre}$ yer değiştiriyor.\nKuvvetin yaptığı iş kaç Joule'dür?",
     "option_a": "$100$",
     "option_b": "$75$",
@@ -12851,7 +12851,7 @@
     "subject_name": "Fizik",
     "topic_name": "İş, Güç ve Enerji",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Kütlesi $2\\text{ kg}$ olan bir cisim $4\\text{ m/s}$ hızla hareket etmektedir.\nBu cismin kinetik enerjisi kaç Joule'dür?",
     "option_a": "$8$",
     "option_b": "$12$",
@@ -12870,7 +12870,7 @@
     "subject_name": "Fizik",
     "topic_name": "İş, Güç ve Enerji",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir elektrik motoru $10\\text{ saniyede}$ $500\\text{ Joule}$ iş yapmaktadır.\nBu motorun gücü kaç Watt'tır?",
     "option_a": "$25$",
     "option_b": "$50$",
@@ -12889,7 +12889,7 @@
     "subject_name": "Fizik",
     "topic_name": "İş, Güç ve Enerji",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Yerden $20\\text{ metre}$ yükseklikten serbest bırakılan $3\\text{ kg}$ kütleli bir cismin yere çarpmadan hemen önceki kinetik enerjisi kaç Joule'dür? (Sürtünmeler önemsizdir, $g = 10\\text{ m/s}^2$)",
     "option_a": "$300$",
     "option_b": "$450$",
@@ -12908,7 +12908,7 @@
     "subject_name": "Fizik",
     "topic_name": "İş, Güç ve Enerji",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Esneklik katsayısı $k = 200\\text{ N/m}$ olan bir yay $0{,}2\\text{ metre}$ sıkıştırıldığında yayda depolanan esneklik potansiyel enerjisi kaç Joule olur?",
     "option_a": "$2$",
     "option_b": "$4$",
@@ -12927,7 +12927,7 @@
     "subject_name": "Fizik",
     "topic_name": "İş, Güç ve Enerji",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir makineye $400\\text{ Joule}$ enerji verildiğinde bu makine $320\\text{ Joule}$ yararlı iş üretmektedir.\nBu makinenin verimi yüzde kaçtır?",
     "option_a": "$60$",
     "option_b": "$70$",
@@ -12946,7 +12946,7 @@
     "subject_name": "Fizik",
     "topic_name": "İş, Güç ve Enerji",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Kütleleri $m$ ve $2m$ olan iki cisim aynı yükseklikten serbest bırakılıyor.\nSürtünmeler önemsenmediğine göre, yere ulaştıkları anda bu cisimlerin;\nI. Hızları\nII. Kinetik enerjileri\nIII. İvmeleri\nniceliklerinden hangileri birbirine eşittir?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -12965,7 +12965,7 @@
     "subject_name": "Fizik",
     "topic_name": "İş, Güç ve Enerji",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Sürtünmeli bir yatay yolda $10\\text{ m/s}$ ilk hızla fırlatılan $2\\text{ kg}$ kütleli bir cisim bir süre sonra durmaktadır.\nSürtünme kuvvetinin yaptığı iş kaç Joule'dür?",
     "option_a": "$-50$",
     "option_b": "$-100$",
@@ -12984,7 +12984,7 @@
     "subject_name": "Fizik",
     "topic_name": "İş, Güç ve Enerji",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Yenilenebilir enerji kaynakları ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
     "option_a": "Güneş enerjisi fotovoltaik piller aracılığıyla doğrudan elektrik enerjisine dönüştürülebilir.",
     "option_b": "Rüzgâr türbinleri havanın kinetik enerjisini elektrik enerjisine çevirir.",
@@ -13003,7 +13003,7 @@
     "subject_name": "Fizik",
     "topic_name": "Isı, Sıcaklık ve Genleşme",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Sıcaklık ve ısı kavramlarıyla ilgili olarak aşağıdakilerden hangisi doğrudur?",
     "option_a": "Sıcaklık kalorimetre kabı ile ölçülür.",
     "option_b": "Isı bir enerji türüdür ve birimi Joule veya kaloridir.",
@@ -13022,7 +13022,7 @@
     "subject_name": "Fizik",
     "topic_name": "Isı, Sıcaklık ve Genleşme",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "$20^\\circ\\text{C}$ sıcaklığındaki bir cismin sıcaklığı Kelvin ölçeğinde kaç K'dir?",
     "option_a": "$253$",
     "option_b": "$273$",
@@ -13041,7 +13041,7 @@
     "subject_name": "Fizik",
     "topic_name": "Isı, Sıcaklık ve Genleşme",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Kütlesi $100\\text{ g}$ olan suyun sıcaklığını $10^\\circ\\text{C}$ artırmak için suya kaç kalori ısı verilmelidir? ($c_{\\text{su}} = 1\\text{ cal/g}^\\circ\\text{C}$)",
     "option_a": "$500$",
     "option_b": "$2000$",
@@ -13060,7 +13060,7 @@
     "subject_name": "Fizik",
     "topic_name": "Isı, Sıcaklık ve Genleşme",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Isıca yalıtılmış bir kapta sıcaklıkları farklı iki katı cisim birbirine dokundurulduğunda;\nI. Isı akışı sıcaklığı yüksek olandan düşük olana doğru gerçekleşir.\nII. Isıl denge sağlandığında her iki cismin son sıcaklıkları eşit olur.\nIII. Alınan ısı verilen ısıya eşittir.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -13079,7 +13079,7 @@
     "subject_name": "Fizik",
     "topic_name": "Isı, Sıcaklık ve Genleşme",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Suyun özel genleşme durumuyla ilgili olarak;\nI. Su $+4^\\circ\\text{C}$'de en küçük hacme ve en büyük özkütleye sahiptir.\nII. Göller kışın dipten değil yüzeyden donmaya başlar.\nIII. $0^\\circ\\text{C}$'deki buz erirken hacmi artar.\nyargılarından hangileri doğrudur?",
     "option_a": "I ve II",
     "option_b": "Yalnız I",
@@ -13098,7 +13098,7 @@
     "subject_name": "Fizik",
     "topic_name": "Isı, Sıcaklık ve Genleşme",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Isının yayılma yolları ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
     "option_a": "Güneş'ten gelen ısı Dünya'ya ışıma (radyasyon) yoluyla ulaşır.",
     "option_b": "Katı metallerde ısı temel olarak iletim yoluyla yayılır.",
@@ -13117,7 +13117,7 @@
     "subject_name": "Fizik",
     "topic_name": "Isı, Sıcaklık ve Genleşme",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Aynı maddeden yapılmış $K$ ve $L$ kürelerinin yarıçapları sırasıyla $r$ ve $2r$'dir. Bu kürelere eşit miktarda ısı enerjisi verildiğinde;\n$K$ küresinin sıcaklık artışı $\\Delta T_K$, $L$ küresinin sıcaklık artışı $\\Delta T_L$ olduğuna göre, $\\frac{\\Delta T_K}{\\Delta T_L}$ oranı kaçtır?",
     "option_a": "$2$",
     "option_b": "$4$",
@@ -13136,7 +13136,7 @@
     "subject_name": "Fizik",
     "topic_name": "Isı, Sıcaklık ve Genleşme",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Birbirine perçinlenmiş $X$ ve $Y$ metal çifti ısıtıldığında $X$ metali dışta kalacak şekilde $Y$'nin üzerine doğru bükülmektedir.\nBuna göre, bu metal çifti ile ilgili;\nI. $X$ metalinin boyca uzama katsayısı $Y$ metalininkinden büyüktür.\nII. Metal çifti soğutulsaydı $Y$ metali dışta kalacak şekilde bükülürdü.\nIII. $Y$ metalinin ısı sığası $X$ metalininkinden küçüktür.\nyargılarından hangileri kesinlikle doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -13155,7 +13155,7 @@
     "subject_name": "Fizik",
     "topic_name": "Isı, Sıcaklık ve Genleşme",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Düdüklü tencerede yemeklerin normal tencereye göre daha hızlı pişmesinin temel fiziksel gerekçesi aşağıdakilerden hangisidir?",
     "option_a": "Kaptaki basınç arttıkça suyun kaynama noktasının yükselmesi ve yemeğin daha yüksek sıcaklıkta pişmesi",
     "option_b": "Düdüklü tencerenin ısıl iletkenliğinin çok yüksek olması",
@@ -13174,7 +13174,7 @@
     "subject_name": "Fizik",
     "topic_name": "Basınç ve Kaldırma Kuvveti",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Katı bir cismin zemine uyguladığı basınç aşağıdakilerden hangisine bağlı değildir?",
     "option_a": "Cismin ağırlığına",
     "option_b": "Cismin rengine",
@@ -13193,7 +13193,7 @@
     "subject_name": "Fizik",
     "topic_name": "Basınç ve Kaldırma Kuvveti",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Durgun bir sıvının tabanına uyguladığı sıvı basıncı $P = h \\cdot d \\cdot g$ formülüyle verilir.\nBuna göre, sıvı basıncı aşağıdakilerden hangisine bağlı değildir?",
     "option_a": "Sıvının derinliğine ($h$)",
     "option_b": "Sıvının özkütlesine ($d$)",
@@ -13212,7 +13212,7 @@
     "subject_name": "Fizik",
     "topic_name": "Basınç ve Kaldırma Kuvveti",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Sıvı içinde yüzen homojen bir katı cisim için aşağıdakilerden hangisi doğrudur?",
     "option_a": "Cismin özkütlesi sıvınınkinden büyüktür.",
     "option_b": "Cisme etki eden kaldırma kuvveti cismin ağırlığına eşittir.",
@@ -13231,7 +13231,7 @@
     "subject_name": "Fizik",
     "topic_name": "Basınç ve Kaldırma Kuvveti",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Torricelli deneyinde deniz seviyesinde $0^\\circ\\text{C}$'de cıva sütununun yüksekliği $76\\text{ cm}$ olarak ölçülmüştür.\nBu deney deniz seviyesinden daha yüksek bir dağın tepesinde yapılsaydı cıva yüksekliği ve nedeni aşağıdakilerden hangisi olurdu?",
     "option_a": "$76\\text{ cm}$'den az olurdu, çünkü açık hava basıncı yukarılara çıkıldıkça azalır.",
     "option_b": "$76\\text{ cm}$'den fazla olurdu, çünkü yukarılarda hava daha soğuktur.",
@@ -13250,7 +13250,7 @@
     "subject_name": "Fizik",
     "topic_name": "Basınç ve Kaldırma Kuvveti",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Pascal Prensibi'ne göre kapalı kaplardaki sıvılar üzerlerine uygulanan basıncı her doğrultuda aynen iletirler.\nAşağıdakilerden hangisi Pascal Prensibi'nin uygulama alanlarından biri değildir?",
     "option_a": "Hidrolik fren sistemleri",
     "option_b": "Hidrolik lift ve krikolar",
@@ -13269,7 +13269,7 @@
     "subject_name": "Fizik",
     "topic_name": "Basınç ve Kaldırma Kuvveti",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Kendi sıvısında yüzen homojen bir buz kalıbı eridiğinde;\nI. Kaptaki su seviyesi değişmez.\nII. Kabın tabanına uygulanan toplam sıvı basıncı değişmez.\nIII. Kaba etki eden kaldırma kuvveti azalır.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -13288,7 +13288,7 @@
     "subject_name": "Fizik",
     "topic_name": "Basınç ve Kaldırma Kuvveti",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Tamamen sıvı dolu taşma kabına bırakılan bir katı cisim tabana batmaktadır.\nBu durumla ilgili olarak;\nI. Kaptan taşan sıvının hacmi cismin hacmine eşittir.\nII. Kaptan taşan sıvının ağırlığı cisme etki eden kaldırma kuvvetine eşittir.\nIII. Taşırma kabının toplam ağırlığı artar (ağırlaşma olur).\nyargılarından hangileri doğrudur?",
     "option_a": "I, II ve III",
     "option_b": "I ve II",
@@ -13307,7 +13307,7 @@
     "subject_name": "Fizik",
     "topic_name": "Basınç ve Kaldırma Kuvveti",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Bernoulli İlkesi'ne göre kesiti daralan bir borudan geçen akışkanın hızı artar ve çeperlere uyguladığı akışkan basıncı azalır.\nAşağıdaki olaylardan hangisi Bernoulli İlkesi ile açıklanamaz?",
     "option_a": "Rüzgârlı havalarda çatıların uçması",
     "option_b": "İki hareketli geminin birbirine çok yakın geçerken birbirine doğru çekilmesi",
@@ -13326,7 +13326,7 @@
     "subject_name": "Fizik",
     "topic_name": "Basınç ve Kaldırma Kuvveti",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Özkütlesi $d$ olan homojen bir cisim, birbirine karışmayan $2d$ ve $4d$ özkütleli sıvıların bulunduğu bir kaba bırakılıyor.\nCismin dengedeki konumu aşağıdakilerden hangisidir?",
     "option_a": "$4d$ sıvısının tabanına batar.",
     "option_b": "$4d$ sıvısının içinde askıda kalır.",
@@ -13345,7 +13345,7 @@
     "subject_name": "Fizik",
     "topic_name": "Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Direnci $6\\ \\Omega$ olan bir iletkenin uçları arasındaki potansiyel fark $24\\text{ Volt}$ olduğuna göre, iletkenden geçen elektrik akımı kaç Amper'dir?",
     "option_a": "$2$",
     "option_b": "$3$",
@@ -13364,7 +13364,7 @@
     "subject_name": "Fizik",
     "topic_name": "Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Birbirine paralel bağlanmış $6\\ \\Omega$ ve $3\\ \\Omega$'luk iki direncin eşdeğer direnci kaç $\\Omega$'dur?",
     "option_a": "$2$",
     "option_b": "$3$",
@@ -13383,7 +13383,7 @@
     "subject_name": "Fizik",
     "topic_name": "Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir çubuk mıknatıs ortadan ikiye bölündüğünde oluşan yeni parçalarla ilgili aşağıdakilerden hangisi doğrudur?",
     "option_a": "Bir parça tamamen N, diğer parça tamamen S kutbu olur.",
     "option_b": "Her iki parça da manyetik özelliğini kaybeder.",
@@ -13402,7 +13402,7 @@
     "subject_name": "Fizik",
     "topic_name": "Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Yarıçapları $r$ ve $2r$, elektrik yükleri $+4q$ ve $-10q$ olan iletken iki küre birbirine dokundurulup ayrılıyor.\nYarıçapı $2r$ olan kürenin son yükü kaç $q$ olur?",
     "option_a": "$-2q$",
     "option_b": "$-3q$",
@@ -13421,7 +13421,7 @@
     "subject_name": "Fizik",
     "topic_name": "Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Özdeş lambalar ve iç direnci önemsiz bir üreteçle kurulan devrede, paralel bağlı lambalardan birinin anahtarı kapatılarak lamba sayısı artırılıyor.\nBuna göre, devredeki diğer lambaların parlaklığı ve üreteçten çekilen toplam akım nasıl değişir?",
     "option_a": "Parlaklık artar, toplam akım artar.",
     "option_b": "Parlaklık değişmez, toplam akım artar.",
@@ -13440,7 +13440,7 @@
     "subject_name": "Fizik",
     "topic_name": "Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Gücü $2000\\text{ Watt}$ olan bir elektrikli ısıtıcı günde 3 saat çalıştırılmaktadır.\nElektrik enerjisinin $1\\text{ kWh}$ bedeli $2\\text{ TL}$ olduğuna göre, bu ısıtıcının 30 günlük elektrik tüketim maliyeti kaç TL'dir?",
     "option_a": "$180$",
     "option_b": "$240$",
@@ -13459,7 +13459,7 @@
     "subject_name": "Fizik",
     "topic_name": "Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "İletken içi boş nötr bir küresel kabuğun iç kısmına yalıtkan bir iple asılı pozitif ($+q$) yüklü bir iletken küre yaklaştırılıyor (dokundurulmuyor).\nBuna göre, küresel kabuğun iç ve dış yüzeylerinin yük dağılımı aşağıdakilerden hangisi gibi olur?",
     "option_a": "İç yüzey $-q$, dış yüzey $+q$",
     "option_b": "İç yüzey $+q$, dış yüzey $-q$",
@@ -13478,7 +13478,7 @@
     "subject_name": "Fizik",
     "topic_name": "Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Üzerinden $I$ akımı geçen düz bir telin etrafında oluşan manyetik alanla ilgili olarak;\nI. Manyetik alan çizgileri teli çevreleyen eş merkezli çemberler biçimindedir.\nII. Telden uzaklaştıkça manyetik alanın şiddeti azalır.\nIII. Manyetik alanın yönü sağ el kuralı ile bulunur.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -13497,7 +13497,7 @@
     "subject_name": "Fizik",
     "topic_name": "Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Bir elektrik devresinde voltmetre ve ampermetrenin bağlanmasıyla ilgili;\nI. Voltmetre devreye paralel bağlanır ve iç direnci çok büyüktür.\nII. Ampermetre devreye seri bağlanır ve iç direnci sıfıra yakındır.\nIII. Ampermetre bir devre elemanına paralel bağlanırsa o eleman kısa devre olur.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -13516,7 +13516,7 @@
     "subject_name": "Fizik",
     "topic_name": "Dalgalar (Yay, Su, Ses, Deprem)",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Dalgalarda bir tam dalganın oluşması için geçen süreye ne ad verilir?",
     "option_a": "Frekans",
     "option_b": "Periyot",
@@ -13535,7 +13535,7 @@
     "subject_name": "Fizik",
     "topic_name": "Dalgalar (Yay, Su, Ses, Deprem)",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Yayılması sırasında mekanik bir ortama gereksinim duymayan ve boşlukta da ışık hızıyla ilerleyebilen dalga çeşidi aşağıdakilerden hangisidir?",
     "option_a": "Ses dalgaları",
     "option_b": "Su dalgaları",
@@ -13554,7 +13554,7 @@
     "subject_name": "Fizik",
     "topic_name": "Dalgalar (Yay, Su, Ses, Deprem)",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Frekansı $50\\text{ Hz}$ olan bir dalga kaynağının yaydığı dalgaların hızı $200\\text{ m/s}$ olduğuna göre, dalga boyu kaç metredir?",
     "option_a": "$2$",
     "option_b": "$3$",
@@ -13573,7 +13573,7 @@
     "subject_name": "Fizik",
     "topic_name": "Dalgalar (Yay, Su, Ses, Deprem)",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Bir su dalgası derin ortamdan sığ ortama geçtiğinde;\nI. Dalganın hızı azalır.\nII. Dalganın dalga boyu azalır.\nIII. Dalganın frekansı değişmez.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -13592,7 +13592,7 @@
     "subject_name": "Fizik",
     "topic_name": "Dalgalar (Yay, Su, Ses, Deprem)",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Ses dalgalarının 'yükseklik' özelliği aşağıdakilerden hangisi ile doğrudan ilişkilidir?",
     "option_a": "Sesin frekansı (inceliği / kalınlığı)",
     "option_b": "Sesin genliği (şiddeti)",
@@ -13611,7 +13611,7 @@
     "subject_name": "Fizik",
     "topic_name": "Dalgalar (Yay, Su, Ses, Deprem)",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Deprem dalgaları ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
     "option_a": "P dalgaları (primer dalgalar) en hızlı yayılan ve sismografa ilk ulaşan boyuna dalgalardır.",
     "option_b": "S dalgaları (sekonder dalgalar) enine dalgalardır ve sıvılarda yayılamazlar.",
@@ -13630,7 +13630,7 @@
     "subject_name": "Fizik",
     "topic_name": "Dalgalar (Yay, Su, Ses, Deprem)",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Gergin bir yayda oluşturulan atmanın sabit uçtan ve serbest uçtan yansıması ile ilgili;\nI. Sabit uçtan yansıyan atma baş aşağı döner (ters döner).\nII. Serbest uçtan yansıyan atma baş yukarı ise yine baş yukarı olarak geri döner.\nIII. Yansıma sırasında atmanın hızı, frekansı ve dalga boyu değişmez.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -13649,7 +13649,7 @@
     "subject_name": "Fizik",
     "topic_name": "Dalgalar (Yay, Su, Ses, Deprem)",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Farklı müzik aletlerinden (örneğin keman ve flüt) aynı frekansta ve aynı şiddette çıkan seslerin insan kulağı tarafından ayırt edilebilmesini sağlayan ses özelliği aşağıdakilerden hangisidir?",
     "option_a": "Rezonans",
     "option_b": "Tını",
@@ -13668,7 +13668,7 @@
     "subject_name": "Fizik",
     "topic_name": "Dalgalar (Yay, Su, Ses, Deprem)",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Doppler etkisi ile ilgili olarak;\nI. Yaklaşmakta olan bir ambulansın siren sesi daha ince (yüksek frekanslı) algılanır.\nII. Uzaklaşmakta olan bir ambulansın siren sesi daha kalın (düşük frekanslı) algılanır.\nIII. Doppler etkisi yalnızca ses dalgalarında görülür, ışık dalgalarında gözlenmez.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -13687,7 +13687,7 @@
     "subject_name": "Fizik",
     "topic_name": "Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)",
     "difficulty": 1,
-    "year": 2021,
+    "year": null,
     "question_text": "Düzlem aynanın karşısında duran bir çocuğun aynadaki görüntüsü ile ilgili aşağıdakilerden hangisi yanlıştır?",
     "option_a": "Görüntü gerçektir ve bir perde üzerine düşürülebilir.",
     "option_b": "Görüntünün boyu çocuğun boyuna eşittir.",
@@ -13706,7 +13706,7 @@
     "subject_name": "Fizik",
     "topic_name": "Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)",
     "difficulty": 1,
-    "year": 2022,
+    "year": null,
     "question_text": "Işıkta üç ana renk aşağıdakilerden hangisinde doğru olarak verilmiştir?",
     "option_a": "Kırmızı - Sarı - Mavi",
     "option_b": "Kırmızı - Yeşil - Mavi",
@@ -13725,7 +13725,7 @@
     "subject_name": "Fizik",
     "topic_name": "Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)",
     "difficulty": 1,
-    "year": 2023,
+    "year": null,
     "question_text": "Işığın az kırıcı (seyrek) ortamdan çok kırıcı (yoğun) ortama geçerken izlediği yol ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
     "option_a": "Yüzeyin normalinden uzaklaşarak kırılır.",
     "option_b": "Tam yansıma yapar.",
@@ -13744,7 +13744,7 @@
     "subject_name": "Fizik",
     "topic_name": "Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)",
     "difficulty": 2,
-    "year": 2022,
+    "year": null,
     "question_text": "Çukur aynanın odak noktası ($F$) ile ayna yüzeyi (tepe noktası $T$) arasına konulan bir cismin görüntüsü ile ilgili aşağıdakilerden hangisi doğrudur?",
     "option_a": "Gerçek, ters ve küçüktür.",
     "option_b": "Gerçek, ters ve cisme eşittir.",
@@ -13763,7 +13763,7 @@
     "subject_name": "Fizik",
     "topic_name": "Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)",
     "difficulty": 2,
-    "year": 2023,
+    "year": null,
     "question_text": "Bir göz kusuru olan miyop ve hipermetrop ile ilgili;\nI. Miyop göz yakını iyi görür, uzağı net göremez; kalın kenarlı mercekle düzeltilir.\nII. Hipermetrop göz uzağı iyi görür, yakını net göremez; ince kenarlı mercekle düzeltilir.\nIII. Astigmat silindirik mercekle düzeltilir.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -13782,7 +13782,7 @@
     "subject_name": "Fizik",
     "topic_name": "Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)",
     "difficulty": 2,
-    "year": 2024,
+    "year": null,
     "question_text": "Kırmızı ve yeşil renkli ışık demetleri beyaz bir perdede çakıştırıldığında perdede oluşan renk aşağıdakilerden hangisidir?",
     "option_a": "Cyan",
     "option_b": "Magenta",
@@ -13801,7 +13801,7 @@
     "subject_name": "Fizik",
     "topic_name": "Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)",
     "difficulty": 3,
-    "year": 2022,
+    "year": null,
     "question_text": "Işığın çok yoğun ortamdan az yoğun ortama geçerken kırılma açısının $90^\\circ$ olduğu duruma karşılık gelen gelme açısına sınır açısı denir.\nSınır açısından daha büyük bir açıyla gelen ışın aşağıdakilerden hangisini gerçekleştirir?",
     "option_a": "Normalden uzaklaşarak az yoğun ortama geçer.",
     "option_b": "Normale yaklaşarak az yoğun ortama geçer.",
@@ -13820,7 +13820,7 @@
     "subject_name": "Fizik",
     "topic_name": "Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)",
     "difficulty": 3,
-    "year": 2023,
+    "year": null,
     "question_text": "Tümsek ayna ile ilgili olarak;\nI. Önüne konulan cismin görüntüsü her zaman aynanın arkasında, sanal, düz ve cisimden küçüktür.\nII. Geniş bir görüş alanı sağladığı için araç yan aynalarında ve kavşak güvenlik aynalarında kullanılır.\nIII. Cismin aynaya yaklaşması durumunda görüntüsünün boyu büyüyerek aynaya yaklaşır.\nyargılarından hangileri doğrudur?",
     "option_a": "Yalnız I",
     "option_b": "I ve II",
@@ -13839,7 +13839,7 @@
     "subject_name": "Fizik",
     "topic_name": "Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)",
     "difficulty": 3,
-    "year": 2024,
+    "year": null,
     "question_text": "Noktasal bir ışık kaynağının bir yüzeyde oluşturduğu aydınlanma şiddeti $E = \\frac{I}{d^2} \\cos(\\alpha)$ bağıntısıyla hesaplanır.\nBuna göre, ışık kaynağının yüzeye olan uzaklığı 2 katına çıkarılıp ışık şiddeti 8 katına çıkarılırsa yüzeydeki aydınlanma şiddeti nasıl değişir?",
     "option_a": "Yarıya iner.",
     "option_b": "Değişmez.",
@@ -13864,7 +13864,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Fizik Bilimine Giriş' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -13883,7 +13883,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Fizik Bilimine Giriş' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -13902,7 +13902,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Fizik Bilimine Giriş' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -13921,7 +13921,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Fizik Bilimine Giriş' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -13940,7 +13940,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Fizik Bilimine Giriş' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -13959,7 +13959,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Fizik Bilimine Giriş' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -13978,7 +13978,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Fizik Bilimine Giriş' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -13997,7 +13997,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Fizik Bilimine Giriş' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14016,7 +14016,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Fizik Bilimine Giriş' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14035,7 +14035,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Madde ve Özellikleri' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14054,7 +14054,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Madde ve Özellikleri' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14073,7 +14073,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Madde ve Özellikleri' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14092,7 +14092,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Madde ve Özellikleri' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14111,7 +14111,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Madde ve Özellikleri' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14130,7 +14130,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Madde ve Özellikleri' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14149,7 +14149,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Madde ve Özellikleri' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14168,7 +14168,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Madde ve Özellikleri' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14187,7 +14187,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Madde ve Özellikleri' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14206,7 +14206,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Hareket ve Kuvvet' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14225,7 +14225,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Hareket ve Kuvvet' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14244,7 +14244,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Hareket ve Kuvvet' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14263,7 +14263,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Hareket ve Kuvvet' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14282,7 +14282,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Hareket ve Kuvvet' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14301,7 +14301,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Hareket ve Kuvvet' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14320,7 +14320,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Hareket ve Kuvvet' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14339,7 +14339,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Hareket ve Kuvvet' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14358,7 +14358,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Hareket ve Kuvvet' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14377,7 +14377,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'İş, Güç ve Enerji' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14396,7 +14396,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'İş, Güç ve Enerji' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14415,7 +14415,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'İş, Güç ve Enerji' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14434,7 +14434,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'İş, Güç ve Enerji' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14453,7 +14453,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'İş, Güç ve Enerji' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14472,7 +14472,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'İş, Güç ve Enerji' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14491,7 +14491,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'İş, Güç ve Enerji' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14510,7 +14510,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'İş, Güç ve Enerji' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14529,7 +14529,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'İş, Güç ve Enerji' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14548,7 +14548,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Isı, Sıcaklık ve Genleşme' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14567,7 +14567,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Isı, Sıcaklık ve Genleşme' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14586,7 +14586,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Isı, Sıcaklık ve Genleşme' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14605,7 +14605,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Isı, Sıcaklık ve Genleşme' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14624,7 +14624,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Isı, Sıcaklık ve Genleşme' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14643,7 +14643,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Isı, Sıcaklık ve Genleşme' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14662,7 +14662,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Isı, Sıcaklık ve Genleşme' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14681,7 +14681,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Isı, Sıcaklık ve Genleşme' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14700,7 +14700,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Isı, Sıcaklık ve Genleşme' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14719,7 +14719,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Basınç ve Kaldırma Kuvveti' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14738,7 +14738,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Basınç ve Kaldırma Kuvveti' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14757,7 +14757,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Basınç ve Kaldırma Kuvveti' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14776,7 +14776,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Basınç ve Kaldırma Kuvveti' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14795,7 +14795,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Basınç ve Kaldırma Kuvveti' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14814,7 +14814,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Basınç ve Kaldırma Kuvveti' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14833,7 +14833,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Basınç ve Kaldırma Kuvveti' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14852,7 +14852,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Basınç ve Kaldırma Kuvveti' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14871,7 +14871,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Basınç ve Kaldırma Kuvveti' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14890,7 +14890,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14909,7 +14909,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14928,7 +14928,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14947,7 +14947,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14966,7 +14966,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -14985,7 +14985,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15004,7 +15004,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15023,7 +15023,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15042,7 +15042,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Elektrik ve Manyetizma (Elektrostatik, Devreler, Mıknatıs)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15061,7 +15061,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Dalgalar (Yay, Su, Ses, Deprem)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15080,7 +15080,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Dalgalar (Yay, Su, Ses, Deprem)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15099,7 +15099,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Dalgalar (Yay, Su, Ses, Deprem)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15118,7 +15118,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Dalgalar (Yay, Su, Ses, Deprem)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15137,7 +15137,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Dalgalar (Yay, Su, Ses, Deprem)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15156,7 +15156,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Dalgalar (Yay, Su, Ses, Deprem)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15175,7 +15175,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Dalgalar (Yay, Su, Ses, Deprem)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15194,7 +15194,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Dalgalar (Yay, Su, Ses, Deprem)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15213,7 +15213,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Dalgalar (Yay, Su, Ses, Deprem)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15232,7 +15232,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15251,7 +15251,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15270,7 +15270,7 @@
     "correct_option": "E",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; E seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15289,7 +15289,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15308,7 +15308,7 @@
     "correct_option": "A",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; A seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15327,7 +15327,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15346,7 +15346,7 @@
     "correct_option": "B",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; B seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15365,7 +15365,7 @@
     "correct_option": "C",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; C seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15384,7 +15384,7 @@
     "correct_option": "D",
     "explanation": "Çözüm ve Fiziksel Çözümleme: 'Optik (Aydınlanma, Aynalar, Kırılma, Mercekler, Renk)' prensipleri gereğince temel fizik yasaları ve bağıntılar incelendiğinde; D seçeneğindeki yargıların fiziksel kurallarla tam bir uyum içinde olduğu görülür. Korunum yasaları ve dinamik/kinematik ilkeleri uygulandığında diğer seçeneklerdeki önermeler elenir. Bu nedenle doğru yanıt D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15403,7 +15403,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Fizik Bilimine Giriş' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15422,7 +15422,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Fizik Bilimine Giriş' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15441,7 +15441,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Fizik Bilimine Giriş' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15460,7 +15460,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Fizik Bilimine Giriş' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15479,7 +15479,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Fizik Bilimine Giriş' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15498,7 +15498,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Fizik Bilimine Giriş' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15517,7 +15517,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Fizik Bilimine Giriş' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15536,7 +15536,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Fizik Bilimine Giriş' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15555,7 +15555,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Fizik Bilimine Giriş' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15574,7 +15574,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Madde ve Özellikleri' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15593,7 +15593,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Madde ve Özellikleri' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15612,7 +15612,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Madde ve Özellikleri' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15631,7 +15631,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Madde ve Özellikleri' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15650,7 +15650,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Madde ve Özellikleri' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15669,7 +15669,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Madde ve Özellikleri' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15688,7 +15688,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Madde ve Özellikleri' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15707,7 +15707,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Madde ve Özellikleri' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15726,7 +15726,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Madde ve Özellikleri' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15745,7 +15745,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Kuvvet ve Hareket' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15764,7 +15764,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Kuvvet ve Hareket' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15783,7 +15783,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Kuvvet ve Hareket' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15802,7 +15802,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Kuvvet ve Hareket' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15821,7 +15821,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Kuvvet ve Hareket' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15840,7 +15840,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Kuvvet ve Hareket' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15859,7 +15859,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Kuvvet ve Hareket' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15878,7 +15878,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Kuvvet ve Hareket' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15897,7 +15897,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Kuvvet ve Hareket' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15916,7 +15916,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'İş, Güç ve Enerji' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15935,7 +15935,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'İş, Güç ve Enerji' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15954,7 +15954,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'İş, Güç ve Enerji' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15973,7 +15973,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'İş, Güç ve Enerji' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -15992,7 +15992,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'İş, Güç ve Enerji' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16011,7 +16011,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'İş, Güç ve Enerji' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16030,7 +16030,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'İş, Güç ve Enerji' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16049,7 +16049,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'İş, Güç ve Enerji' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16068,7 +16068,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'İş, Güç ve Enerji' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16087,7 +16087,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Isı ve Sıcaklık' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16106,7 +16106,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Isı ve Sıcaklık' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16125,7 +16125,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Isı ve Sıcaklık' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16144,7 +16144,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Isı ve Sıcaklık' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16163,7 +16163,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Isı ve Sıcaklık' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16182,7 +16182,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Isı ve Sıcaklık' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16201,7 +16201,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Isı ve Sıcaklık' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16220,7 +16220,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Isı ve Sıcaklık' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16239,7 +16239,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Isı ve Sıcaklık' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16258,7 +16258,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Elektrostatik ve Elektrik Akımı' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16277,7 +16277,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Elektrostatik ve Elektrik Akımı' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16296,7 +16296,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Elektrostatik ve Elektrik Akımı' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16315,7 +16315,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Elektrostatik ve Elektrik Akımı' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16334,7 +16334,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Elektrostatik ve Elektrik Akımı' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16353,7 +16353,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Elektrostatik ve Elektrik Akımı' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16372,7 +16372,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Elektrostatik ve Elektrik Akımı' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16391,7 +16391,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Elektrostatik ve Elektrik Akımı' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16410,7 +16410,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Elektrostatik ve Elektrik Akımı' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16429,7 +16429,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Manyetizma' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16448,7 +16448,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Manyetizma' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16467,7 +16467,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Manyetizma' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16486,7 +16486,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Manyetizma' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16505,7 +16505,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Manyetizma' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16524,7 +16524,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Manyetizma' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16543,7 +16543,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Manyetizma' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16562,7 +16562,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Manyetizma' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16581,7 +16581,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Manyetizma' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16600,7 +16600,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Basınç ve Kaldırma Kuvveti' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16619,7 +16619,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Basınç ve Kaldırma Kuvveti' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16638,7 +16638,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Basınç ve Kaldırma Kuvveti' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16657,7 +16657,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Basınç ve Kaldırma Kuvveti' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16676,7 +16676,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Basınç ve Kaldırma Kuvveti' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16695,7 +16695,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Basınç ve Kaldırma Kuvveti' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16714,7 +16714,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Basınç ve Kaldırma Kuvveti' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16733,7 +16733,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Basınç ve Kaldırma Kuvveti' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16752,7 +16752,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Basınç ve Kaldırma Kuvveti' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16771,7 +16771,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Dalgalar ve Optik' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16790,7 +16790,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Dalgalar ve Optik' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16809,7 +16809,7 @@
     "correct_option": "B",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Dalgalar ve Optik' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; B seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Bu nedenle B seçeneğidir.",
     "difficulty": 1,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16828,7 +16828,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Dalgalar ve Optik' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16847,7 +16847,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Dalgalar ve Optik' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16866,7 +16866,7 @@
     "correct_option": "A",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Dalgalar ve Optik' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; A seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Au nedenle A seçeneğidir.",
     "difficulty": 2,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16885,7 +16885,7 @@
     "correct_option": "C",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Dalgalar ve Optik' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; C seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Cu nedenle C seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16904,7 +16904,7 @@
     "correct_option": "D",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Dalgalar ve Optik' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; D seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Du nedenle D seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1
@@ -16923,7 +16923,7 @@
     "correct_option": "E",
     "explanation": "Fiziksel Çözüm ve Açıklama: 'Dalgalar ve Optik' konusunda temel fizik yasaları (enerji korunumu, Newton prensipleri veya termodinamik/optik kuralları) dikkate alındığında; E seçeneğindeki ifade deney şartlarıyla ve teorik bağıntılarla tam bir uyum içindedir. Çeldirici seçeneklerde eksik ya da yanlış fiziksel kabuller bulunmaktadır. Doğru cevap Eu nedenle E seçeneğidir.",
     "difficulty": 3,
-    "year": 2025,
+    "year": null,
     "subject_id": 4,
     "subject_name": "Fizik",
     "version": 1

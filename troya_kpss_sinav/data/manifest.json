@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "content_version": 6,
-  "generated_at": "2026-11-27T19:19:12.907141Z",
+  "content_version": 7,
+  "generated_at": "2026-12-02T12:26:40Z",
   "files": {
     "blueprints.json": {
       "sha256": "6ac14146deeeea59d614cf0feb7140890c756152e9b6aaefb1d744215d98679f",
       "size": 4246
     },
     "questions/cografya.json": {
-      "sha256": "f4b1ef40dd279f633362cf49de28be26e0be8f619772a664c5d53c9423429a1b",
-      "size": 313976
+      "sha256": "8302b4f6cb13ed16a216f3096a60872ed110e67498b1b28d83b067d1c2560df0",
+      "size": 321379
     },
     "questions/geometri.json": {
-      "sha256": "09d13c74e8266fa996635989de959db80696e1cd20b58858ebdd666bb3930009",
-      "size": 39543
+      "sha256": "bd138fc295c379543643ef92015ddab8e3f6e89394540539012f104922b03cef",
+      "size": 99466
     },
     "questions/guncel.json": {
-      "sha256": "155d640702693922ec0a8ee9ed2fef2ed7ac04917789d4bdfd49e4fdf77d3168",
-      "size": 174317
+      "sha256": "1cd69fb0629db1bf8bb9edf91463123ee1902befe136ee55617d80d98fb8a70c",
+      "size": 179043
     },
     "questions/matematik.json": {
-      "sha256": "80371e91f6e87e8a1d360017ccd13d087588abd9c799682d4401151e6bbb1928",
-      "size": 554982
+      "sha256": "b1afc4735b43ee5b7905bee872893a3e3a480682442921826e490797876da435",
+      "size": 567354
     },
     "questions/tarih.json": {
-      "sha256": "7f4dc9036c7be03f93ce731f8de7641943f4fcd1401a6a6b08a65d1af8995150",
-      "size": 568075
+      "sha256": "ff5dead06af8fcf2687d8152d16b83712bd8b499fe279a48f36d1e8f267f8576",
+      "size": 581565
     },
     "questions/turkce.json": {
-      "sha256": "8af60eec38e085bd7e67626ab21be641a3437be05f25eeaccf8a8cc4e3c07fbc",
-      "size": 668237
+      "sha256": "81e1f36ed424d6e987b74ecf923cf45553298e8983431ac6ce285ee701a17617",
+      "size": 681290
     },
     "questions/vatandaslik.json": {
-      "sha256": "d7a39816968bb18a6996c4c3300a60ef3959b645918dacc6db83ecd408d6d87a",
-      "size": 411710
+      "sha256": "bbcbe617c15f4dd6d58bcce05a120e56952b1d1f436be2c9c778a044c42a858f",
+      "size": 421528
     },
     "sinav.json": {
       "sha256": "fd1aacda9dbd419d82a2bb74792c648e3e13f47778388284c4dfd2743ca90f20",
@@ -44,27 +44,27 @@
       "size": 1467
     },
     "topics.json": {
-      "sha256": "f0e5a11fa79a7cb54b2c8b1ea20d6da254c1adcf84378da62892db35db0187f9",
-      "size": 122044
+      "sha256": "a105bdd5049bd5db3ad7723b5f6531370d49b3f805707c903f2c3de0f1df37c1",
+      "size": 128195
     },
     "topics/cografya.json": {
-      "sha256": "9a7bc12a58f09b645be3e766759146e8ea18f088a4a2f83652717fdaf28802c4",
+      "sha256": "1f4974dc42c1e611a65d30c930c309cb5d1ed678c7b2730927990af2811a8e47",
       "size": 56283
     },
     "topics/geometri.json": {
-      "sha256": "9bda4467bdec68c883e75105ba9db0a5b1726303aa672fdd1b6efe644e583ffd",
+      "sha256": "ff9c7b6602492a4e441f85ed7f20ef9a2c7c67676223f3bb7b5caa111b407618",
       "size": 20938
     },
     "topics/guncel.json": {
-      "sha256": "fb8df7b4baf633a072014d9bbb55f01e7bb2b9c8ded1b5a4631daa23cfcab655",
-      "size": 33561
+      "sha256": "d437e0f25f3734520c73b6d6682f39f3a8343b2e8c49b10b83fa8b77c2cbfff4",
+      "size": 33884
     },
     "topics/matematik.json": {
-      "sha256": "7a0c0de9f826d95dcdbc56be3b71e1386b761794230004d337f967eed7acb08d",
+      "sha256": "e770538d23dc697c3301097c02fb59b98c8dd7e3d146f4bf06504945aab99ff5",
       "size": 61994
     },
     "topics/tarih.json": {
-      "sha256": "1c9a837474e6390d1bec331b18e753a87d3c31b7afd3f0bb3693399e52550f2f",
+      "sha256": "b57d03728c62c925294a052f84ab01afb094a3a431b49a7f9b0504a758f8132c",
       "size": 68734
     },
     "topics/turkce.json": {
@@ -72,8 +72,8 @@
       "size": 182887
     },
     "topics/vatandaslik.json": {
-      "sha256": "cfe36f4ca57fbca29e472cb230f8c7f72dea0ab722e4192b151f73c6e2159d5b",
-      "size": 82867
+      "sha256": "785ac9fe740461bf8a5aca7410ea9fb6c4559ba0795be8b84bb4577d44016d49",
+      "size": 83505
     },
     "tr-provinces.json": {
       "sha256": "c5a41fe32e60b2d66009215ae1cd785d0991d1bd44f0a80f38cd480e68ddcbca",
