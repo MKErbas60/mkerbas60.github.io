@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "content_version": 3,
-  "generated_at": "2026-11-11T01:11:31.508710Z",
+  "content_version": 5,
+  "generated_at": "2026-12-01T22:08:07.092281Z",
   "files": {
     "blueprints.json": {
       "sha256": "0f293cfd533e8e2c787f627c7e6a67a4c87f68b011768184e877ec0bb44b2dd9",
@@ -12,8 +12,8 @@
       "size": 21855
     },
     "osym-istatistikleri.json": {
-      "sha256": "341417c407cb452adefdb0fdb028519b833f3dbc46af90fcc33397a83c813b4d",
-      "size": 575
+      "sha256": "e5a17a84c7d5821895256bb75e08275adb07faa0f4eb1f5047d510572919187b",
+      "size": 5254
     },
     "questions/ayt-biyoloji.json": {
       "sha256": "0376c2d631cb4b98ca1f7fffa7d9bbdeb2dcea8626d6095346968311df2a4d6e",
@@ -48,8 +48,8 @@
       "size": 1102024
     },
     "questions/ayt-matematik.json": {
-      "sha256": "262dbefeb76e2c4cc3c5950931a11a8e16345ac691c35c323ae68ac5215a5d19",
-      "size": 1270812
+      "sha256": "89d87a2133dbbd60d80cf7b80e277420f8c74c3259733bff8166942e2d7ffa55",
+      "size": 1270921
     },
     "questions/ayt-tarih1.json": {
       "sha256": "f60e9e48f1f4404213e8160a8e9119726d8a07b3861fac54d47e27ce8fc9d897",
