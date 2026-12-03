@@ -37,3 +37,9 @@ Thumbs.db
 .DS_Store
 .idea/
 .vscode/
+
+# .NET Framework yapılandırması (bağlantı dizgisi içerebilir) — örnek dosya izlenir
+**/App.config
+**/Web.config
+!**/App.config.example
+!**/Web.config.example
