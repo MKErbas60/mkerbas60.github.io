@@ -52,6 +52,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <ul>
 <li>Kur'an-ı Kerim metnini, meali ve ayet ayet dinleme imkânını sunar.</li>
 <li>Hesap gerektirmez; yer imleri ve ayarlar yalnızca cihazınızda saklanır.</li>
+<li>İsteğe bağlı günlük hatim hatırlatması (varsayılan kapalı) cihazın kendi bildirim sistemiyle yerel olarak kurulur; uzaktan (push) bildirim sunucusu kullanılmaz.</li>
 <li>Uygulama Google AdMob reklamları içerir.</li>
 </ul>
 <h2>2. Cihazınızda Saklanan Veriler</h2>
@@ -59,6 +60,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <ul>
 <li>Yer imleri, son okunan sayfa/ayet ve favoriler</li>
 <li>Kâri, yazı boyutu ve diğer ayarlar; dinlediğiniz ses dosyalarının önbelleği</li>
+<li>Hatim planı ilerlemesi ile hatırlatıcı tercihi ve saati</li>
 </ul>
 <h2>3. Üçüncü Taraf Hizmetler ve Paylaşılan Veriler</h2>
 <p>Uygulama aşağıdaki hizmetlerle iletişim kurar. Her internet isteğinde olduğu gibi IP adresiniz ilgili sağlayıcıya ulaşır. Bu hizmetlerin veri işlemesi kendi gizlilik politikalarına tabidir.</p>
@@ -88,6 +90,8 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><code>AD_ID, ACCESS_ADSERVICES_* (AD_ID / TOPICS / ATTRIBUTION)</code></td><td>Google AdMob'un reklam kimliğine ve Android Privacy Sandbox reklam API'lerine erişimi (Google Mobile Ads SDK tarafından eklenir).</td></tr>
 <tr><td><code>WAKE_LOCK, FOREGROUND_SERVICE, VIBRATE</code></td><td>Kütüphanelerin (reklam SDK'sı, arka plan görev yöneticisi) otomatik eklediği teknik izinler; kişisel veriye erişim sağlamaz.</td></tr>
 <tr><td><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td><td>Ekran kapalıyken veya başka uygulamaya geçtiğinizde tilavetin çalmaya devam etmesi (medya bildirimi gösterilir).</td></tr>
+<tr><td><code>POST_NOTIFICATIONS</code></td><td>Yalnızca günlük hatim hatırlatıcısını açtığınızda bildirim göstermek (Android 13+ için sizden izin istenir).</td></tr>
+<tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Açık olan hatırlatıcının cihaz yeniden başladığında yeniden kurulması.</td></tr>
 </table>
 <p><strong>İstenmeyen izinler:</strong> Konum, kamera, mikrofon, kişiler, SMS, arama kayıtları veya dosyalara geniş erişim izni istenmez.</p>
 <h2>7. Çocukların Gizliliği</h2>
@@ -123,6 +127,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <ul>
 <li>Provides the Qur'an text, translation and verse-by-verse recitation.</li>
 <li>No account required; bookmarks and settings are stored only on your device.</li>
+<li>The optional daily khatm reminder (off by default) is scheduled locally by the device's own notification system; no remote push server is used.</li>
 <li>Contains Google AdMob ads.</li>
 </ul>
 <h2>2. Data Stored on Your Device</h2>
@@ -130,6 +135,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <ul>
 <li>Bookmarks, last read page/verse and favourites</li>
 <li>Reciter, font size and other settings; cache of audio files you listened to</li>
+<li>Khatm plan progress and reminder preference and time</li>
 </ul>
 <h2>3. Third-Party Services and Shared Data</h2>
 <p>The App communicates with the following services. As with any internet request, your IP address reaches the provider. Their processing is governed by their own privacy policies.</p>
@@ -159,6 +165,8 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><code>AD_ID, ACCESS_ADSERVICES_* (AD_ID / TOPICS / ATTRIBUTION)</code></td><td>Google AdMob access to the advertising ID and Android Privacy Sandbox ad APIs (added by the Google Mobile Ads SDK).</td></tr>
 <tr><td><code>WAKE_LOCK, FOREGROUND_SERVICE, VIBRATE</code></td><td>Technical permissions added automatically by libraries (ads SDK, background work manager); they grant no access to personal data.</td></tr>
 <tr><td><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td><td>Continuing recitation when the screen is off or you switch apps (a media notification is shown).</td></tr>
+<tr><td><code>POST_NOTIFICATIONS</code></td><td>Showing a notification only if you turn on the daily khatm reminder (asked from you on Android 13+).</td></tr>
+<tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restoring an enabled reminder after the device restarts.</td></tr>
 </table>
 <p><strong>Not requested:</strong> Location, camera, microphone, contacts, SMS, call log or broad file access permissions are not requested.</p>
 <h2>7. Children's Privacy</h2>
