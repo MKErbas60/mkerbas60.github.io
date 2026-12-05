@@ -13050,5 +13050,405 @@
     "explanation": "'Dün sabah' zaman zarfı ve 'erken' durum zarfı olarak her ikisi de zarf tümleci işlevi görür. Zarf tümleçleri; eylemin zamanını, biçimini, yerini veya nedenini belirtir.",
     "difficulty": 2,
     "year": null
+  },
+  {
+    "uid": "kpss-turkce-0632",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 174,
+    "exam_type": "lisans",
+    "topic_name": "Noktalama İşaretleri",
+    "question_text": "Aşağıdaki cümlelerin hangisinde noktalı virgül (;) TDK kurallarına uygun olarak ögeleri arasında virgül bulunan sıralı cümleleri ayırmak için kullanılmıştır?",
+    "option_a": "At ölür, meydan kalır; yiğit ölür, şan kalır.",
+    "option_b": "Bu yıl; tarih, coğrafya ve vatandaşlık derslerine ağırlık verdim.",
+    "option_c": "Sınav yaklaştıkça; heyecanı da giderek artıyordu.",
+    "option_d": "Akşam eve geldi; hemen çalışmaya başladı.",
+    "option_e": "Kitapları masaya koydu; fakat okumaya fırsat bulamadı.",
+    "correct_option": "A",
+    "explanation": "Ögeleri arasında virgül bulunan sıralı cümleleri birbirinden ayırmak için noktalı virgül kullanılır; A seçeneğindeki atasözü bunun örnek kullanımını taşır.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0633",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 174,
+    "exam_type": "lisans",
+    "topic_name": "Noktalama İşaretleri",
+    "question_text": "Aşağıdaki cümlelerin hangisinde kesme işareti (') kullanımı TDK Yazım Kılavuzu'na göre yanlıştır?",
+    "option_a": "Kurtuluş Savaşı'nı konu alan bu roman büyük ilgi gördü.",
+    "option_b": "Türk Dil Kurumu'nun yeni sözlüğü dijital ortamda da yayımlandı.",
+    "option_c": "1923'te Cumhuriyet ilan edildiğinde ülke yeni bir döneme girdi.",
+    "option_d": "Türkiye'mizin her köşesinde farklı bir kültürel zenginlik vardır.",
+    "option_e": "TDK'nin güncellenen kurallarını dikkatle inceledik.",
+    "correct_option": "B",
+    "explanation": "Kurum, kuruluş, kurul, birleşim, oturum ve iş yeri adlarına gelen ekler kesme işaretiyle ayrılmaz ('Türk Dil Kurumunun' şeklinde yazılmalıdır).\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0634",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 174,
+    "exam_type": "lisans",
+    "topic_name": "Noktalama İşaretleri",
+    "question_text": "Aşağıdaki cümlelerin hangisinde virgülün (,) kullanımıyla ilgili bir yanlışlık yapılmıştır?",
+    "option_a": "Genç, doktora gidip şikâyetlerini ayrıntılı biçimde anlattı.",
+    "option_b": "Evet, yarın sabahki toplantıya ben de katılacağım.",
+    "option_c": "Ya bu konuyu bugün bitirirsin, ya da yarın ek süre istersin.",
+    "option_d": "Sabaha kadar kar yağdı, her yer bembeyaz oldu.",
+    "option_e": "Öğretmen, öğrencilerine çalışma yöntemlerini tek tek açıkladı.",
+    "correct_option": "C",
+    "explanation": "Tekrarlı bağlaçlardan (hem... hem, ne... ne, ya... ya) önce ve sonra virgül konmaz; C seçeneğinde 'ya ... ya da' arasına virgül konması yanlıştır.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0635",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 174,
+    "exam_type": "lisans",
+    "topic_name": "Noktalama İşaretleri",
+    "question_text": "Aşağıdaki cümlelerin hangisinde iki nokta (:) yanlış kullanılmıştır?",
+    "option_a": "Kendimi takdim edeyim: Meclis kâtiplerindenim.",
+    "option_b": "Edebiyatımızda başlıca nesir türleri şunlardır: makale, deneme, fıkra ve eleştiri.",
+    "option_c": "Bu kararın temel amacı şudur: Üretimi sürdürülebilir kılmak.",
+    "option_d": "Başarılı olmak istiyorsan: düzenli çalışmalı ve planlı hareket etmelisin.",
+    "option_e": "Öğretmen sınıfa girip sordu: \"Ödevinizi kimler tamamladı?\"",
+    "correct_option": "D",
+    "explanation": "D seçeneğinde koşul yan cümlesinden sonra açıklama veya örnek sıralaması olmadığı hâlde iki nokta kullanılmıştır; burada noktalama işareti gerekmez.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0636",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 174,
+    "exam_type": "lisans",
+    "topic_name": "Noktalama İşaretleri",
+    "question_text": "Aşağıdaki cümlelerin hangisinde soru işareti (?) yanlış kullanılmıştır?",
+    "option_a": "Bu tarihî yapı kaçıncı yüzyıldan kalmıştır?",
+    "option_b": "Fuzuli (1495? - 1556) divan edebiyatının en önemli şairlerindendir.",
+    "option_c": "Gümrükteki memur başını kaldırdı: — Adınız?",
+    "option_d": "Söylediklerimi gerçekten anlamadın mı, yoksa anlamazlıktan mı geliyorsun?",
+    "option_e": "Akşam eve kaçta döneceğini bilmiyorum?",
+    "correct_option": "E",
+    "explanation": "E seçeneğindeki cümle soru anlamı değil bildirme anlamı ('bilmiyorum') taşımaktadır; cümle sonuna soru işareti değil nokta konmalıdır.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0637",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 174,
+    "exam_type": "lisans",
+    "topic_name": "Noktalama İşaretleri",
+    "question_text": "Aşağıdaki cümlelerin hangisinde tırnak işareti (\" \") veya tek tırnak (' ') kullanımı TDK kurallarına uygundur?",
+    "option_a": "Edebiyat öğretmeni: \"Şiirde 'imge' kavramını iyi kavramak gerekir.\" dedi.",
+    "option_b": "Bugün \"Türkçe\" dersinde sıfat konusunu işledik.",
+    "option_c": "Yunus Emre'nin \"Risaletü'n-Nushiyye\" adlı eseri \"mesnevi\" biçiminde yazılmıştır.",
+    "option_d": "\"Çalıkuşu\"'nu lise yıllarında büyük bir zevkle okumuştum.",
+    "option_e": "Yarın saat 10.00'da \"toplantı\" yapılacağını duyurdular.",
+    "correct_option": "A",
+    "explanation": "Tırnak içinde verilen cümlenin içinde yeniden tırnağa alınması gereken bir söz ('imge') bulunursa tek tırnak işareti kullanılır. D seçeneğinde tırnaktan sonra ayrıca kesme işareti kullanılması yanlıştır.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0638",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 174,
+    "exam_type": "lisans",
+    "topic_name": "Noktalama İşaretleri",
+    "question_text": "Aşağıdaki cümlelerin hangisinde kısa çizgi (-) TDK kurallarına aykırı kullanılmıştır?",
+    "option_a": "Aydın-İzmir kara yolu bakım nedeniyle tek şeride düşürüldü.",
+    "option_b": "Saat 09-30'da başlayacak olan sınav için erken yola çıktık.",
+    "option_c": "1914-1918 yılları arasında Birinci Dünya Savaşı yaşanmıştır.",
+    "option_d": "Bu köyde küçük -ama çok verimli- bir bahçemiz vardı.",
+    "option_e": "Ankara-İstanbul hızlı tren seferleri günde altı kez yapılıyor.",
+    "correct_option": "B",
+    "explanation": "Saat ve dakika gösteren sayıları birbirinden ayırmak için kısa çizgi değil nokta (09.30) kullanılır.\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0639",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 174,
+    "exam_type": "lisans",
+    "topic_name": "Noktalama İşaretleri",
+    "question_text": "Aşağıdaki cümlelerin hangisinde üç nokta (...) yanlış kullanılmıştır?",
+    "option_a": "Önümüzde uçsuz bucaksız bir ova, masmavi bir gökyüzü...",
+    "option_b": "Kılavuzu karga olanın burnu b...tan çıkmaz.",
+    "option_c": "Masada üç temel araç duruyordu: defter, kalem, silgi...",
+    "option_d": "... derken birden şiddetli bir yağmur bastırdı.",
+    "option_e": "Sana uğurlar olsun... Ayrılıyor yolumuz!",
+    "correct_option": "C",
+    "explanation": "C seçeneğinde 'üç temel araç' denilerek sayı verilmiş ve üç öge de sayılmıştır; örnekler tamamlandığı için cümle sonuna üç nokta değil nokta konmalıdır.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0640",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 174,
+    "exam_type": "lisans",
+    "topic_name": "Noktalama İşaretleri",
+    "question_text": "Aşağıdaki cümlelerin hangisinde virgül, anlam karışıklığını (anlam belirsizliğini) önlemek amacıyla kullanılmıştır?",
+    "option_a": "Elmalar, armutlar ve şeftaliler sepete özenle yerleştirildi.",
+    "option_b": "Eve geldi, çantasını bıraktı ve mutfağa geçti.",
+    "option_c": "Kitap okumak, insanın kelime dağarcığını zenginleştirir.",
+    "option_d": "İhtiyar, adama dönerek yolun ne kadar sürdüğünü sordu.",
+    "option_e": "Hayır, bu teklifi kabul etmem mümkün değil.",
+    "correct_option": "D",
+    "explanation": "'İhtiyar' sözcüğünden sonra virgül konmasaydı 'ihtiyar adam' sıfat tamlaması oluşur ve özne değişirdi; virgül burada anlam karışıklığını önlemektedir.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0641",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 174,
+    "exam_type": "lisans",
+    "topic_name": "Noktalama İşaretleri",
+    "question_text": "Aşağıdaki cümlelerin hangisinde yay ayraç (parantez) TDK kurallarına uygun biçimde kullanılmıştır?",
+    "option_a": "Sınavın (15 Temmuz)'da yapılacağı duyuruldu.",
+    "option_b": "Mehmet Akif Ersoy (1873-1936) yılında vefat etmiştir.",
+    "option_c": "Bu konuyla ilgili ayrıntılı bilgi 2024 (Ek-2)'te yer almaktadır.",
+    "option_d": "Yazarın ilk romanı 1950 (yılı)nda basılmıştır.",
+    "option_e": "Mehmet Akif Ersoy'un (1873-1936) şiirlerinde toplumsal duyarlılık öne çıkar.",
+    "correct_option": "E",
+    "explanation": "Özel veya cins isme ait ek, ayraçtan önce yazılır ('Mehmet Akif Ersoy'un (1873-1936)'); doğum ve ölüm yılları ayraç içinde gösterilir.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0642",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 167,
+    "exam_type": "lisans",
+    "topic_name": "Cümlede Anlam",
+    "question_text": "Aşağıdaki seçeneklerin hangisinde konuşan kişi, henüz gerçekleşmemiş bir durumu bir an için gerçekleşmiş gibi kabul etmektedir?",
+    "option_a": "Tut ki bütün belgeleri vaktinde teslim ettin, yine de kurul onayını beklemen gerekecek.",
+    "option_b": "Yarın sabah hava açık olursa yürüyüşe çıkabiliriz.",
+    "option_c": "Geciktiği için treni kaçırmış olabilir.",
+    "option_d": "Keşke bu kitabı yıllar önce okumuş olsaydım.",
+    "option_e": "Yaptığı planla yıl sonuna kadar tüm borçlarını kapatmayı hedefliyor.",
+    "correct_option": "A",
+    "explanation": "'Tut ki' ifadesi gerçekleşmemiş bir durumu bir an için gerçekleşmiş sayma (varsayım) anlamı taşır.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0643",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 167,
+    "exam_type": "lisans",
+    "topic_name": "Cümlede Anlam",
+    "question_text": "Aşağıdaki cümlelerin hangisinde aşamalı (giderek artan veya azalan) bir durum söz konusudur?",
+    "option_a": "Okula gitmek üzere sabah erkenden evden ayrıldı.",
+    "option_b": "Şehir merkezindeki trafik yoğunluğu her geçen gün daha da artıyor.",
+    "option_c": "Bu tablodaki renkler izleyiciye huzur veriyor.",
+    "option_d": "Söz verdiği gibi bütün raporları eksiksiz hazırladı.",
+    "option_e": "Kütüphanedeki kitapların tamamını alfabetik sıraya dizdik.",
+    "correct_option": "B",
+    "explanation": "'Her geçen gün daha da artıyor' ifadesi zamanla derece derece ilerleyen aşamalı bir durumu anlatır.\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0644",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 167,
+    "exam_type": "lisans",
+    "topic_name": "Cümlede Anlam",
+    "question_text": "Aşağıdaki cümlelerin hangisinde örtülü anlam (doğrudan söylenmediği hâlde cümleden çıkarılabilen yargı) vardır?",
+    "option_a": "Öğleden sonra kütüphanede sessizce ders çalıştı.",
+    "option_b": "Yağmur durunca çocuklar bahçeye koştu.",
+    "option_c": "Bu yıl da düzenlenen bilim şenliğine katılım yüksekti.",
+    "option_d": "Masadaki kahve fincanı henüz soğumamıştı.",
+    "option_e": "Çiftçiler hasat mevsimi için hazırlıklarını tamamladı.",
+    "correct_option": "C",
+    "explanation": "'Bu yıl da' ifadesindeki 'da' bağlacı, bilim şenliğinin önceki yıllarda da düzenlendiği anlamını örtülü biçimde vermektedir.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0645",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 167,
+    "exam_type": "lisans",
+    "topic_name": "Cümlede Anlam",
+    "question_text": "Aşağıdaki cümlelerin hangisinde sanatçının üslubuna (biçemine) yönelik bir değerlendirme yapılmıştır?",
+    "option_a": "Yazar, romanında Anadolu köylüsünün geçim mücadelesini ele almıştır.",
+    "option_b": "Hikâyelerindeki olaylar Cumhuriyet'in ilk yıllarındaki bir kasabada geçer.",
+    "option_c": "Şair, eserlerinde daha çok doğa sevgisi ve yalnızlık temasını işlemiştir.",
+    "option_d": "Romancı, kısa ve devrik cümleler kurarak anlatıma akıcı bir ritim kazandırmıştır.",
+    "option_e": "Yazarın son kitabı üç yüz sayfadan ve on iki bölümden oluşmaktadır.",
+    "correct_option": "D",
+    "explanation": "Kısa ve devrik cümleler kurulması ve anlatımın akıcı olması eserin ne anlattığını (içerik) değil, nasıl anlattığını (üslup) gösterir.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0646",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 167,
+    "exam_type": "lisans",
+    "topic_name": "Cümlede Anlam",
+    "question_text": "Aşağıdaki cümlelerin hangisinde öz eleştiri söz konusudur?",
+    "option_a": "Arkadaşımın bu kadar aceleci davranmasını bir türlü anlayamadım.",
+    "option_b": "Dergide yayımlanan son öykü, kurgu bakımından oldukça zayıftı.",
+    "option_c": "Yöneticiler, çalışanların görüşlerini almadan karar vermemelidir.",
+    "option_d": "Bu projenin başarılı olmasında ekip arkadaşlarımın payı büyüktür.",
+    "option_e": "Sunum sırasında ayrıntılara fazla takıldığım için asıl konuyu yeterince vurgulayamadım.",
+    "correct_option": "E",
+    "explanation": "Konuşan kişi kendi davranışını (ayrıntılara fazla takılmasını) olumsuz yönden değerlendirerek öz eleştiri yapmaktadır.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0647",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 167,
+    "exam_type": "lisans",
+    "topic_name": "Cümlede Anlam",
+    "question_text": "Aşağıdaki cümlelerin hangisinde koşula bağlılık anlamı vardır?",
+    "option_a": "Kaynakları düzenli biçimde sınıflandırdığın takdirde aradığın belgeyi saniyeler içinde bulursun.",
+    "option_b": "İşlerini erken bitirmek için öğle arasını bile kullanmadı.",
+    "option_c": "Hava çok soğuk olduğundan bahçedeki çiçekler donmuştu.",
+    "option_d": "Söylediklerine bakılırsa bu yarışmaya uzun süredir hazırlanıyor.",
+    "option_e": "Yıllar sonra doğduğu mahalleye dönünce çocukluk anıları canlandı.",
+    "correct_option": "A",
+    "explanation": "'Sınıflandırdığın takdirde' ifadesi temel yargının gerçekleşmesini bir koşula bağlamaktadır.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0648",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 167,
+    "exam_type": "lisans",
+    "topic_name": "Cümlede Anlam",
+    "question_text": "Aşağıdaki cümlelerin hangisinde yakınma (şikâyet etme) anlamı vardır?",
+    "option_a": "Geçen yaz yaptığımız Karadeniz gezisi hâlâ aklımda.",
+    "option_b": "Ne zaman önemli bir toplantı yapsak aynı kişilerin söz kesmesinden bıktık artık.",
+    "option_c": "Bu mahallede yeni açılan fırının ekmekleri gerçekten çok lezzetli.",
+    "option_d": "Keşke dün akşamki konsere bilet almayı unutmasaydım.",
+    "option_e": "Yarın hava güneşli olursa pikniğe gidebiliriz.",
+    "correct_option": "B",
+    "explanation": "B seçeneğinde başkalarının süregelen olumsuz davranışından duyulan rahatsızlık (yakınma) dile getirilmektedir; D seçeneği ise hayıflanma cümlesidir.\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0649",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 167,
+    "exam_type": "lisans",
+    "topic_name": "Cümlede Anlam",
+    "question_text": "\"Yazar, son romanında tarihsel gerçekliği birebir aktarmak yerine olayları kendi hayal dünyasında yeniden yoğurarak okura sunmuştur.\" cümlesine göre bu romanla ilgili kesin olarak söylenebilecek yargı aşağıdakilerden hangisidir?",
+    "option_a": "Yazarın ilk tarihî romanıdır.",
+    "option_b": "Tüm karakterleri hayal ürünüdür.",
+    "option_c": "Olayların aktarımında kurgusal bir dönüştürmeye gidilmiştir.",
+    "option_d": "Okurlar tarafından diğer eserlerinden daha çok beğenilmiştir.",
+    "option_e": "Tarihî kaynaklardan hiç yararlanılmamıştır.",
+    "correct_option": "C",
+    "explanation": "Cümlede yazarın olayları kendi hayal dünyasında yeniden yoğurduğu belirtildiği için kurgusal bir dönüştürme yapıldığı kesin olarak çıkarılabilir.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0650",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 167,
+    "exam_type": "lisans",
+    "topic_name": "Cümlede Anlam",
+    "question_text": "Aşağıdaki cümlelerin hangisinde küçümseme veya azımsama anlamı yoktur?",
+    "option_a": "Bu kadar bütçeyle mi dev bir kültür merkezi kuracakmışsınız?",
+    "option_b": "İki sayfacık özet yazarak sınavı geçeceğini sanıyor.",
+    "option_c": "Koskoca şirketin yıllık kârı sadece bu kadarcık mıymış?",
+    "option_d": "Küçük bir kasabada yetişmesine rağmen ulusal çapta önemli başarılara imza attı.",
+    "option_e": "Sen kim, böyle kapsamlı bir projeyi yönetmek kim!",
+    "correct_option": "D",
+    "explanation": "D seçeneğinde bir kişinin zorlu koşullara rağmen elde ettiği başarı takdir edilmektedir; diğer seçeneklerde ise küçümseme veya azımsama vardır.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-turkce-0651",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 167,
+    "exam_type": "lisans",
+    "topic_name": "Cümlede Anlam",
+    "question_text": "Aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi yoktur?",
+    "option_a": "Sağlıklı kalabilmek için her sabah yarım saat tempolu yürüyüş yapıyor.",
+    "option_b": "Kitabı vaktinde teslim etmek amacıyla gece geç saatlere kadar çalıştı.",
+    "option_c": "Sınav stresini azaltayım diye nefes egzersizleri uyguluyorum.",
+    "option_d": "Yabancı dilini geliştirmek üzere yaz kursuna kayıt yaptırdı.",
+    "option_e": "Trafik kazası yüzünden çevre yolu iki saat boyunca ulaşıma kapandı.",
+    "correct_option": "E",
+    "explanation": "E seçeneğinde yolun kapanmasının sebebi (trafik kazası) belirtilmiştir; yani burada amaç-sonuç değil neden-sonuç ilişkisi vardır.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
   }
 ]

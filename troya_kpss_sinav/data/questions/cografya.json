@@ -7400,5 +7400,405 @@
     "explanation": "İç Anadolu Bölgesi, Türkiye'nin ortasında yer aldığından herhangi bir denize kıyısı bulunmayan bölgelerden biridir; Güneydoğu Anadolu ve Doğu Anadolu'nun da kıyısı yoktur.",
     "difficulty": 1,
     "year": null
+  },
+  {
+    "uid": "kpss-cografya-0363",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 565,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Konumu",
+    "question_text": "Türkiye'nin Kuzey Yarım Küre'de ve Yengeç Dönencesi'nin kuzeyinde yer almasının doğrudan sonucu aşağıdakilerden hangisidir?",
+    "option_a": "Güneş ışınlarının yıl boyunca hiçbir zaman dik açıyla gelmemesi ve gölge yönünün öğle vakti daima kuzeyi göstermesi",
+    "option_b": "Ülke genelinde doğuya doğru gidildikçe ortalama yükseltinin artması",
+    "option_c": "Üç tarafının denizlerle çevrili olması",
+    "option_d": "Aynı anda farklı mevsim özelliklerinin yaşanabilmesi",
+    "option_e": "Karadeniz kıyılarında yağış rejiminin düzenli olması",
+    "correct_option": "A",
+    "explanation": "Türkiye 23° 27' kuzey enleminin (Yengeç Dönencesi) kuzeyinde bulunduğu için güneş ışınları dik açıyla gelmez ve öğle vakti cisimlerin gölgesi daima kuzeye düşer.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0364",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 565,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Konumu",
+    "question_text": "Türkiye'de 21 Haziran tarihinde güneyden kuzeye (örneğin Hatay'dan Sinop'a) doğru gidildikçe aşağıdakilerden hangisinde artış görülür?",
+    "option_a": "Güneş ışınlarının geliş açısı",
+    "option_b": "Gündüz süresi",
+    "option_c": "Karasallık şiddeti",
+    "option_d": "Çizgisel dönüş hızı",
+    "option_e": "İki meridyen arasındaki mesafe",
+    "correct_option": "B",
+    "explanation": "21 Haziran'da Kuzey Yarım Küre'de kuzeye doğru gidildikçe gündüz süresi uzar; bu tarihte Türkiye'de en uzun gündüz Sinop'ta yaşanır.\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0365",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 565,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Konumu",
+    "question_text": "Türkiye'de kuzeyden esen rüzgârların (yıldız, karayel, poyraz) sıcaklığı düşürmesi, güneyden esen rüzgârların (lodos, kıble, samyeli) ise sıcaklığı artırması aşağıdakilerden hangisinin sonucudur?",
+    "option_a": "Boylam farkının",
+    "option_b": "Yükseltinin batıdan doğuya artmasının",
+    "option_c": "Kuzey Yarım Küre'de yer almanın",
+    "option_d": "Asya ile Avrupa arasında köprü konumunda olmanın",
+    "option_e": "Dağların kıyıya paralel uzanmasının",
+    "correct_option": "C",
+    "explanation": "Türkiye Kuzey Yarım Küre'de olduğu için kuzey sektörlü rüzgârlar kutuplardan, güney sektörlü rüzgârlar ise ekvator yönünden gelir.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0366",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 565,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Konumu",
+    "question_text": "Türkiye'nin mutlak (matematik) konumunun sonuçları düşünüldüğünde, dağların güney yamaçlarının kuzey yamaçlarına göre yıl boyunca daha fazla güneş ışığı alıp ısınması hangi coğrafi etkenle açıklanır?",
+    "option_a": "Özel (göreceli) konum",
+    "option_b": "Denizellik etkisi",
+    "option_c": "Yükselti basamakları",
+    "option_d": "Bakı etkisi",
+    "option_e": "Föhn rüzgârları",
+    "correct_option": "D",
+    "explanation": "Yengeç Dönencesi'nin kuzeyinde yer alan Türkiye'de dağların güney yamaçları güneşe dönüktür; bu duruma bakı etkisi denir.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0367",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 565,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Konumu",
+    "question_text": "Aynı enlem üzerinde yer alan İzmir ve Van illeri için aşağıdakilerden hangisi yıl boyunca ortaktır?",
+    "option_a": "Yıllık ortalama sıcaklık değerleri",
+    "option_b": "Yerel saatleri",
+    "option_c": "Yıllık yağış miktarları",
+    "option_d": "Doğal bitki örtüleri",
+    "option_e": "Gece-gündüz süreleri ve ekvatora olan kuş uçuşu uzaklıkları",
+    "correct_option": "E",
+    "explanation": "Aynı enlemdeki merkezlerin ekvatora uzaklığı, güneş ışınlarını alma açısı ve gece-gündüz süreleri aynıdır; sıcaklık, yağış ve bitki örtüsü özel konum nedeniyle değişir.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0368",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 565,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Konumu",
+    "question_text": "Aşağıdakilerden hangisi Türkiye'nin özel (göreceli) konumunun bir sonucudur?",
+    "option_a": "Aynı gün içinde Antalya'da denize girilirken Erzurum'da kar yağışının görülebilmesi",
+    "option_b": "Dört mevsimin belirgin olarak yaşanması",
+    "option_c": "Orta Kuşak'ta yer alması nedeniyle cephesel yağışların görülmesi",
+    "option_d": "Güneyden kuzeye gidildikçe güneş ışınlarının geliş açısının küçülmesi",
+    "option_e": "Doğusu ile batısı arasında 76 dakikalık yerel saat farkı bulunması",
+    "correct_option": "A",
+    "explanation": "Aynı anda farklı mevsim özelliklerinin yaşanması yer şekilleri, yükselti ve denizellik gibi özel (göreceli) konum koşullarının sonucudur.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0369",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 565,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Konumu",
+    "question_text": "Türkiye'nin en güney noktası (36° K) ile en kuzey noktası (42° K) arasında 6° enlem farkı bulunmaktadır. İki paralel arası yaklaşık 111 km kabul edildiğinde, Türkiye'nin kuzeyi ile güneyi arasındaki kuş uçuşu mesafe yaklaşık kaç kilometredir?",
+    "option_a": "444 km",
+    "option_b": "666 km",
+    "option_c": "888 km",
+    "option_d": "1.110 km",
+    "option_e": "1.650 km",
+    "correct_option": "B",
+    "explanation": "42° - 36° = 6° enlem farkı vardır; 6 × 111 km = 666 km olarak hesaplanır.\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0370",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 565,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Konumu",
+    "question_text": "Türkiye'de 21 Mart ve 23 Eylül (ekinoks) tarihlerinde aşağıdakilerden hangisi ülke genelinde tüm illerde ortak olarak yaşanır?",
+    "option_a": "Güneşin tüm illerde aynı anda doğması",
+    "option_b": "Öğle vakti sıcaklık değerlerinin eşitlenmesi",
+    "option_c": "Gece ve gündüz sürelerinin 12'şer saat olarak eşitlenmesi",
+    "option_d": "Öğle vakti gölge boylarının sıfır olması",
+    "option_e": "Aynı anda aynı miktarda yağış düşmesi",
+    "correct_option": "C",
+    "explanation": "21 Mart ve 23 Eylül ekinoks tarihlerinde güneş ışınları Ekvator'a dik gelir ve Türkiye'deki tüm merkezlerde gece ile gündüz süreleri 12'şer saat olur.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0371",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 565,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Konumu",
+    "question_text": "Türkiye'de batı rüzgârlarının ve cephesel yağışların görülmesi, Akdeniz iklim kuşağının etkili olması ile dört mevsimin belirgin yaşanması, aşağıdaki matematik konum özelliklerinden hangisinin sonucudur?",
+    "option_a": "Başlangıç meridyeninin doğusunda yer almasının",
+    "option_b": "Doğu-batı yönünde geniş bir alana yayılmasının",
+    "option_c": "Ekvator'a sıfır derece uzaklıkta bulunmasının",
+    "option_d": "Kuzey Yarım Küre'nin Orta Kuşak'ında yer almasının",
+    "option_e": "Kutup dairesinin içinde yer almasının",
+    "correct_option": "D",
+    "explanation": "Akdeniz iklimi, Batı rüzgârları, Cephe yağışları ve Dört mevsimin belirgin yaşanması Türkiye'nin Orta Kuşak'ta yer almasının başlıca sonuçlarıdır.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0372",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 565,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Konumu",
+    "question_text": "Türkiye'nin jeopolitik önemini artıran aşağıdaki özelliklerden hangisi beşerî ve ekonomik coğrafi konum unsurları arasında yer alır?",
+    "option_a": "Üç tarafının denizlerle çevrili bir yarımada olması",
+    "option_b": "İstanbul ve Çanakkale boğazlarına sahip olması",
+    "option_c": "Zengin bor, krom ve linyit yataklarına sahip olması",
+    "option_d": "Dağların genellikle doğu-batı yönünde uzanması",
+    "option_e": "Uluslararası enerji boru hatları ve transit ticaret koridorları üzerinde bulunması",
+    "correct_option": "E",
+    "explanation": "Boru hatları ve ulaşım/ticaret koridorları insan yapımı beşerî-ekonomik jeopolitik unsurlardır; diğer seçenekler fiziki/doğal unsurlardır.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0373",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 572,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Bölgeleri",
+    "question_text": "Karadeniz Bölgesi'nde dağların kıyıya paralel ve hemen kıyı gerisinden başlaması aşağıdaki sonuçlardan hangisini doğurmuştur?",
+    "option_a": "Kıyı ile iç kesimler arasında ulaşımın geçitlerle sağlanmasına ve kıyı şeridinin bol yağış almasına",
+    "option_b": "Kıta sahanlığının çok geniş olmasına ve çok sayıda delta ovasının oluşmasına",
+    "option_c": "Kıyılarda girinti çıkıntının ve doğal koy sayısının çok fazla olmasına",
+    "option_d": "Bölge genelinde yaz kuraklığının çok şiddetli yaşanmasına",
+    "option_e": "Denizel etkinin iç kesimlere kolayca sokulmasına",
+    "correct_option": "A",
+    "explanation": "Karadeniz'de dağların kıyıya paralel uzanması yamaç yağışlarını artırır, kıta sahanlığını daraltır ve iç kesimlere ulaşımı Zigana, Kop gibi geçitlere bağlar.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0374",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 572,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Bölgeleri",
+    "question_text": "Ege Bölgesi'nde dağların (Kaz, Madra, Yunt, Bozdağlar, Aydın) genel olarak kıyıya dik uzanmasının en belirgin sonucu aşağıdakilerden hangisidir?",
+    "option_a": "Kıyılarda falezlerin (yalıyarların) çok yaygın olması",
+    "option_b": "Denizel iklim etkisinin iç kesimlere kadar sokulabilmesi ve kıyının girintili çıkıntılı olması",
+    "option_c": "Yıllık yağış miktarının Türkiye ortalamasının çok üzerinde olması",
+    "option_d": "Kıta sahanlığının oldukça dar kalması",
+    "option_e": "Boyuna kıyı tipinin görülmesi",
+    "correct_option": "B",
+    "explanation": "Ege'de dağların kıyıya dik uzanması enine kıyı tipini oluşturur; koy, körfez sayısı artar ve denizel hava iç kesimlere kadar ulaşır.\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0375",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 572,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Bölgeleri",
+    "question_text": "Akdeniz Bölgesi'nde özellikle Teke ve Taşeli platolarında karstik (eriyebilen) kayaçların yaygın olması aşağıdakilerden hangisine yol açmıştır?",
+    "option_a": "Bölgenin Türkiye'nin en yoğun nüfuslu alanlarından biri olmasına",
+    "option_b": "Bölgede yalnızca taş kömürü yataklarının oluşmasına",
+    "option_c": "Yüzey sularının yer altına sızması nedeniyle tarım ve yerleşme yoğunluğunun sınırlı kalmasına",
+    "option_d": "Akarsuların tamamının kapalı havza özelliği göstermesine",
+    "option_e": "Kış aylarının çok sert ve donlu geçmesine",
+    "correct_option": "C",
+    "explanation": "Teke ve Taşeli platolarında engebeli karstik arazi ve yüzey suyu yetersizliği tarım ve yerleşmeyi sınırlandırır.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0376",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 572,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Bölgeleri",
+    "question_text": "İç Anadolu Bölgesi'nde ilkbahar aylarında görülen ve halk arasında \"kırkikindi\" olarak adlandırılan yağışların oluşum türü aşağıdakilerden hangisidir?",
+    "option_a": "Yamaç (orografik) yağışları",
+    "option_b": "Cephe (frontal) yağışları",
+    "option_c": "Muson yağışları",
+    "option_d": "Yükselim (konveksiyonel) yağışları",
+    "option_e": "Tropikal siklon yağışları",
+    "correct_option": "D",
+    "explanation": "İlkbaharda ısınan havanın yükselip soğumasıyla oluşan kırkikindi yağışları yükselim (konveksiyonel) yağışıdır.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0377",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 572,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Bölgeleri",
+    "question_text": "Doğu Anadolu Bölgesi'nin Erzurum-Kars Bölümünde yaz mevsiminin serin ve yağışlı geçmesi ile verimli çernezyom topraklarının bulunması, bölgede hangi ekonomik faaliyetin öne çıkmasını sağlamıştır?",
+    "option_a": "Zeytin ve turunçgil tarımının",
+    "option_b": "Kıyı balıkçılığının",
+    "option_c": "Seracılık (örtü altı) tarımının",
+    "option_d": "Pamuk ve mısır üretiminin",
+    "option_e": "Alpin çayırlarına dayalı büyükbaş (mera) hayvancılığının",
+    "correct_option": "E",
+    "explanation": "Erzurum-Kars Bölümünde yaz yağışlarıyla yeşeren gür çayırlar büyükbaş mera hayvancılığının gelişmesini sağlamıştır.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0378",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 572,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Bölgeleri",
+    "question_text": "Güneydoğu Anadolu Projesi'nin (GAP) hayata geçirilmesiyle birlikte Güneydoğu Anadolu Bölgesi'nde aşağıdakilerden hangisinin yaşanması beklenmez?",
+    "option_a": "Bölgedeki yaz sıcaklık ortalamalarının kutup iklimi düzeyine düşmesi",
+    "option_b": "Sulanan alanların artmasıyla pamuk üretiminin büyük ölçüde yükselmesi",
+    "option_c": "Tarım ürünlerinde çeşitliliğin ve verimin artması",
+    "option_d": "Tarıma dayalı sanayi kollarının gelişmesi",
+    "option_e": "Bölge dışına verilen ekonomik göçün azalma eğilimine girmesi",
+    "correct_option": "A",
+    "explanation": "GAP sulama ve enerji yatırımları tarımsal verimi, ürün çeşitliliğini ve istihdamı artırır; ancak bölgenin makro iklim kuşağını kutup iklimine dönüştürmez.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0379",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 572,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Bölgeleri",
+    "question_text": "Marmara Bölgesi'nin diğer altı coğrafi bölgeden farklı olarak \"iklim çeşitliliği\" bakımından en zengin bölge olmasının temel nedeni aşağıdakilerden hangisidir?",
+    "option_a": "Ortalama yükseltisinin Türkiye'deki en yüksek değerde olması",
+    "option_b": "Karadeniz, Akdeniz ve karasal iklimler arasında geçiş özelliği göstermesi",
+    "option_c": "Tamamının ekvatoral kuşak içinde kalması",
+    "option_d": "Yüzölçümünün diğer bölgelerden büyük olması",
+    "option_e": "Yalnızca yüksek platolardan oluşması",
+    "correct_option": "B",
+    "explanation": "Marmara Bölgesi bulunduğu geçiş konumu sayesinde Karadeniz, Akdeniz ve karasal iklim özelliklerinin üçünü birden barındırır.\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0380",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 572,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Bölgeleri",
+    "question_text": "Türkiye'deki coğrafi bölgeler arasında güneşlenme süresi ve yaz buharlaşma şiddeti en yüksek, buna karşılık orman alanı oranı en düşük olan bölge aşağıdakilerden hangisidir?",
+    "option_a": "Karadeniz Bölgesi",
+    "option_b": "Marmara Bölgesi",
+    "option_c": "Güneydoğu Anadolu Bölgesi",
+    "option_d": "Ege Bölgesi",
+    "option_e": "Akdeniz Bölgesi",
+    "correct_option": "C",
+    "explanation": "Güneydoğu Anadolu Bölgesi karasallık, enlem ve güneyden gelen sıcak rüzgârlar nedeniyle en yüksek yaz buharlaşmasına ve en düşük orman oranına sahiptir.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0381",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 572,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Bölgeleri",
+    "question_text": "İç Anadolu Bölgesi'nde Tuz Gölü ve çevresinin Türkiye'nin en az yağış alan yerlerinden biri olmasının temel nedeni aşağıdakilerden hangisidir?",
+    "option_a": "Kutup rüzgârlarının doğrudan etkisinde kalması",
+    "option_b": "Yükseltisinin 3.000 metrenin üzerinde olması",
+    "option_c": "Yüzeyinin tamamen volkanik bazaltlarla kaplı olması",
+    "option_d": "Kuzeyden ve güneyden yüksek dağ sıralarıyla çevrili olup denizel nemli hava kütlelerine kapalı kalması",
+    "option_e": "Ekvatoral alçak basınç kuşağı içinde yer alması",
+    "correct_option": "D",
+    "explanation": "Kuzey Anadolu Dağları ve Toroslar denizel nemli havanın iç kesime ulaşmasını engellediğinden Tuz Gölü çevresi Türkiye'nin en az yağış alan sahasıdır.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-cografya-0382",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 572,
+    "exam_type": "lisans",
+    "topic_name": "Türkiye'nin Coğrafi Bölgeleri",
+    "question_text": "Türkiye'nin bölgeleri arasında nüfus yoğunluğunun en fazla olduğu bölge ile ortalama yükseltisinin en fazla olduğu bölge sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?",
+    "option_a": "Ege Bölgesi — İç Anadolu Bölgesi",
+    "option_b": "Karadeniz Bölgesi — Güneydoğu Anadolu Bölgesi",
+    "option_c": "Akdeniz Bölgesi — Karadeniz Bölgesi",
+    "option_d": "İç Anadolu Bölgesi — Marmara Bölgesi",
+    "option_e": "Marmara Bölgesi — Doğu Anadolu Bölgesi",
+    "correct_option": "E",
+    "explanation": "Yüzölçümü küçük ancak nüfusu en fazla olan Marmara Bölgesi nüfus yoğunluğunda; ortalama yükseltide ise Doğu Anadolu Bölgesi ilk sıradadır.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
   }
 ]

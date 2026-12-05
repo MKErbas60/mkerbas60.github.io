@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "content_version": 7,
-  "generated_at": "2026-12-02T12:26:40Z",
+  "content_version": 12,
+  "generated_at": "2026-12-05T13:52:45Z",
   "files": {
     "blueprints.json": {
       "sha256": "6ac14146deeeea59d614cf0feb7140890c756152e9b6aaefb1d744215d98679f",
       "size": 4246
     },
     "questions/cografya.json": {
-      "sha256": "8302b4f6cb13ed16a216f3096a60872ed110e67498b1b28d83b067d1c2560df0",
-      "size": 321379
+      "sha256": "75c6ee476b6fafba8710b1c91b70707c97068b4c609a32d8ba4ee15f42eba1a2",
+      "size": 334248
     },
     "questions/geometri.json": {
-      "sha256": "bd138fc295c379543643ef92015ddab8e3f6e89394540539012f104922b03cef",
-      "size": 99466
+      "sha256": "696d49efe67b0c035b5a689a5920f52a02217131c472a6126bc150ec385a2a45",
+      "size": 220759
     },
     "questions/guncel.json": {
       "sha256": "1cd69fb0629db1bf8bb9edf91463123ee1902befe136ee55617d80d98fb8a70c",
       "size": 179043
     },
     "questions/matematik.json": {
-      "sha256": "b1afc4735b43ee5b7905bee872893a3e3a480682442921826e490797876da435",
-      "size": 567354
+      "sha256": "b0fb98664512f88bb532602f564272698c02906c645118bc816d254a32d188cf",
+      "size": 648354
     },
     "questions/tarih.json": {
-      "sha256": "ff5dead06af8fcf2687d8152d16b83712bd8b499fe279a48f36d1e8f267f8576",
-      "size": 581565
+      "sha256": "14506478f3a03e57b8d69e288a32100ec5d9a4518fa2f2f49aa2d14abd476616",
+      "size": 583682
     },
     "questions/turkce.json": {
-      "sha256": "81e1f36ed424d6e987b74ecf923cf45553298e8983431ac6ce285ee701a17617",
-      "size": 681290
+      "sha256": "076cd94ec0ea7d0b69b36cadbbee14d853db23e7a85b6cd6d3f71419d270969f",
+      "size": 688617
     },
     "questions/vatandaslik.json": {
       "sha256": "bbcbe617c15f4dd6d58bcce05a120e56952b1d1f436be2c9c778a044c42a858f",

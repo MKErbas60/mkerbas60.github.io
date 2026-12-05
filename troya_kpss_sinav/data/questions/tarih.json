@@ -13487,5 +13487,305 @@
     "explanation": "Demokrat Parti 1946 yılında kurulmuş olup Atatürk döneminden (1923-1938) sonra gerçekleşen siyasi bir gelişmedir. Aşar vergisinin kaldırılması (1925), Birinci Beş Yıllık Sanayi Planı (1934), Sümerbank'ın kurulması (1933) ve İzmir İktisat Kongresi (1923) ise Atatürk dönemindeki ekonomik inkılaplardır.",
     "difficulty": 2,
     "year": null
+  },
+  {
+    "uid": "kpss-tarih-0662",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "II. Meşrutiyet'in 23 Temmuz 1908'de ilan edilmesinde doğrudan etkili olan dış ve iç gelişme ikilisi aşağıdakilerden hangisidir?",
+    "option_a": "Reval Görüşmeleri sonrasında İttihat ve Terakki Cemiyetinin Makedonya'da başlattığı baskı ve ayaklanma",
+    "option_b": "Sened-i İttifak'ın ayanlar tarafından yürürlükten kaldırılması",
+    "option_c": "Londra Konferansı'nda Boğazlar Komisyonunun kurulması",
+    "option_d": "Babıâli Baskını ile Kâmil Paşa Hükûmetinin düşürülmesi",
+    "option_e": "Kuleli Vakası sonucunda meclisin İstanbul'da toplanması",
+    "correct_option": "A",
+    "explanation": "Haziran 1908'deki Reval Görüşmeleri'nin ardından toprak bütünlüğü endişesi artan İttihat ve Terakki Cemiyeti Makedonya'da harekete geçmiş, II. Abdülhamit de Kanun-i Esasi'yi yeniden yürürlüğe koymuştur.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0663",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "1909 yılında meşrutiyet rejimine karşı İstanbul'da çıkan 31 Mart Olayı'nı bastıran askerî birlik ve bu birliğin kurmay başkanı aşağıdakilerden hangisinde doğru verilmiştir?",
+    "option_a": "Kuva-yı Seyyare — Çerkez Ethem",
+    "option_b": "Hareket Ordusu — Mustafa Kemal (Atatürk)",
+    "option_c": "Yıldırım Orduları Grubu — Liman von Sanders",
+    "option_d": "Hamidiye Alayları — Şakir Paşa",
+    "option_e": "Teşkilat-ı Mahsusa — Süleyman Askerî Bey",
+    "correct_option": "B",
+    "explanation": "Selanik'te hazırlanan ve komutanlığını Mahmut Şevket Paşa'nın üstlendiği Hareket Ordusu'nun adını ve kurmay başkanlığını Mustafa Kemal üstlenmiştir.\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0664",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "31 Mart Olayı'nın bastırılmasının ardından 1909 yılında Kanun-i Esasi'de yapılan değişikliklerin temel sonucu aşağıdakilerden hangisidir?",
+    "option_a": "Padişahın mutlak veto ve sürgün yetkilerinin artırılması",
+    "option_b": "Ayan Meclisinin kapatılarak tek meclisli yapıya geçilmesi",
+    "option_c": "Hükûmetin padişaha karşı değil, Mebusan Meclisine karşı sorumlu hâle getirilmesi",
+    "option_d": "Siyasi partilerin kurulmasının tamamen yasaklanması",
+    "option_e": "Yasama yetkisinin bütünüyle padişah iradesine devredilmesi",
+    "correct_option": "C",
+    "explanation": "1909 anayasa değişiklikleriyle padişahın meclisi feshetme, mutlak veto ve sürgün yetkileri sınırlandırılmış; hükûmet Mebusan Meclisine karşı sorumlu kılınmıştır.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0665",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "İtalya'nın 1911'de Trablusgarp'a saldırması üzerine Osmanlı Devleti'nin bölgeye doğrudan güçlü bir ordu ve donanma gönderememesinin nedenleri arasında aşağıdakilerden hangisi yer almaz?",
+    "option_a": "Mısır'ın İngiltere işgali altında bulunması nedeniyle kara yolunun kapalı olması",
+    "option_b": "Osmanlı donanmasının Haliç'te bakımsız kalması sebebiyle denizden yeterli güç aktarılamaması",
+    "option_c": "Büyük Avrupa devletlerinin İtalya'nın Trablusgarp işgaline diplomatik onay vermesi",
+    "option_d": "Osmanlı Devleti'nin Balkan Savaşları'ndan yeni çıkmış ve ordusunu terhis etmiş olması",
+    "option_e": "Bölge savunmasının gönüllü subaylar ve yerel halkın direnişiyle yürütülmek zorunda kalınması",
+    "correct_option": "D",
+    "explanation": "Balkan Savaşları 1911 Trablusgarp Savaşı'ndan önce değil, Ekim 1912'de (Trablusgarp Savaşı devam ederken) başlamıştır.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0666",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "1912 Trablusgarp Savaşı'nı sona erdiren Uşi Antlaşması ile On İki Ada'nın geçici olarak İtalya'ya bırakılmasının gerekçesi aşağıdakilerden hangisidir?",
+    "option_a": "Adaların nüfusunun tamamen İtalyanlardan oluşması",
+    "option_b": "İngiltere'nin adaları Süveyş Kanalı güvenliği için İtalya'ya devretmesi",
+    "option_c": "Osmanlı Devleti'nin adalardaki askerî borçlarını İtalya'ya ödemesi",
+    "option_d": "Avusturya-Macaristan'ın Ege Denizi'nde askerî üs talep etmesi",
+    "option_e": "Balkan Savaşları sırasında Yunanistan'ın adaları işgal etmesini önlemek",
+    "correct_option": "E",
+    "explanation": "Osmanlı Devleti, Balkan Savaşları'nın başlaması üzerine Yunanistan'ın Ege adalarını işgal etmesini engellemek amacıyla On İki Ada'yı geçici olarak İtalya'ya emanet etmiştir.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0667",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "I. Balkan Savaşı sırasında Edirne'nin verilmesini önlemek ve yönetimi ele geçirmek isteyen İttihat ve Terakki Partisinin 23 Ocak 1913'te gerçekleştirdiği hükûmet darbesi aşağıdakilerden hangisidir?",
+    "option_a": "Babıâli Baskını",
+    "option_b": "Çırağan Baskını",
+    "option_c": "Vak'a-i Hayriye",
+    "option_d": "Edirne Vakası",
+    "option_e": "Kuleli Vakası",
+    "correct_option": "A",
+    "explanation": "23 Ocak 1913'teki Babıâli Baskını ile Kâmil Paşa Hükûmeti devrilmiş, yerine Mahmut Şevket Paşa Hükûmeti kurulmuştur.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0668",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "I. Balkan Savaşı sonunda Bulgaristan'ın aşırı büyümesinden rahatsız olan Balkan devletlerinin kendi aralarında savaştığı II. Balkan Savaşı'ndan yararlanan Osmanlı Devleti, hangi şehirleri Bulgaristan'dan geri almıştır?",
+    "option_a": "Selanik ve Manastır",
+    "option_b": "Edirne ve Kırklareli",
+    "option_c": "Yanya ve İşkodra",
+    "option_d": "Batum ve Kars",
+    "option_e": "Dedeağaç ve Kavala",
+    "correct_option": "B",
+    "explanation": "II. Balkan Savaşı'ndaki fırsatı değerlendiren Osmanlı ordusu Midye-Enez hattını aşarak Edirne ve Kırklareli'yi geri almış, bu durum 1913 İstanbul Antlaşması ile kesinleşmiştir.\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0669",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "XX. yüzyıl başlarında Osmanlı Devleti'ni dağılmaktan kurtarmak amacıyla ortaya atılan fikir akımlarından hangisi, dil, din ve soy ayrımı gözetmeksizin tüm tebaayı eşit vatandaşlık temelinde bir arada tutmayı hedeflemiştir?",
+    "option_a": "Türkçülük",
+    "option_b": "İslamcılık",
+    "option_c": "Osmanlıcılık",
+    "option_d": "Adem-i Merkeziyetçilik",
+    "option_e": "Batıcılık",
+    "correct_option": "C",
+    "explanation": "Osmanlıcılık akımı, imparatorluk sınırları içindeki tüm halkları din ve etnik köken farkı gözetmeden 'Osmanlı vatandaşı' kimliği altında birleştirmeyi amaçlamıştır.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0670",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "Osmanlı Devleti'nin I. Dünya Savaşı'nda kendi sınırları dışında, müttefiklerine yardım amacıyla asker gönderdiği cepheler aşağıdakilerden hangisinde bir arada verilmiştir?",
+    "option_a": "Kafkas – Kanal – Irak",
+    "option_b": "Çanakkale – Suriye – Hicaz",
+    "option_c": "Kafkas – Çanakkale – Yemen",
+    "option_d": "Galiçya – Romanya – Makedonya",
+    "option_e": "Irak – Makedonya – Kanal",
+    "correct_option": "D",
+    "explanation": "Osmanlı Devleti I. Dünya Savaşı'nda Galiçya, Romanya ve Makedonya cephelerine müttefiklerine destek amacıyla askerî birlik göndermiştir.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0671",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "I. Dünya Savaşı'nda İngiliz General Townshend komutasındaki birliklerin 1916 yılında Osmanlı ordusu tarafından kuşatılarak esir alındığı Irak Cephesi zaferi aşağıdakilerden hangisidir?",
+    "option_a": "Sarıkamış Harekâtı",
+    "option_b": "Conkbayırı Muharebesi",
+    "option_c": "Anafartalar Zaferi",
+    "option_d": "I. Kanal Harekâtı",
+    "option_e": "Kut'ül Amare Zaferi",
+    "correct_option": "E",
+    "explanation": "Halil (Kut) Paşa komutasındaki Osmanlı birlikleri 29 Nisan 1916'da Kut'ül Amare'de İngiliz kuvvetlerini teslim almıştır.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0672",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "Osmanlı Devleti'nin I. Dünya Savaşı yıllarında (1915) çıkardığı Sevk ve İskân Kanunu ile ilişkili gelişme aşağıdakilerden hangisinde doğru verilmiştir?",
+    "option_a": "Kafkas Cephesi'ndeki güvenlik gerekçeleriyle bazı Ermeni nüfusun Suriye ve çevresine zorunlu göç ettirilmesi",
+    "option_b": "Balkan Savaşları sonrası Rumeli göçmenlerinin İstanbul'a yerleştirilmesi",
+    "option_c": "Hicaz Demiryolu hattındaki Arap aşiretlerinin Anadolu'ya nakledilmesi",
+    "option_d": "Çanakkale köylerinin güvenlik amacıyla Trakya'ya taşınması",
+    "option_e": "Yunanistan ile nüfus mübadelesinin başlatılması",
+    "correct_option": "A",
+    "explanation": "Mayıs 1915'te çıkarılan Sevk ve İskân Kanunu ile savaş bölgesindeki güvenlik gerekçeleri doğrultusunda Ermeni nüfusun bir bölümü Suriye ve Mezopotamya'ya sevk edilmiştir.\r\nSonuç: Doğru cevap A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0673",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "I. Dünya Savaşı devam ederken İtilaf Devletleri arasında Osmanlı topraklarını paylaşmak amacıyla imzalanan gizli antlaşmalar, hangi devletin savaştan çekilmesi üzerine dünya kamuoyuna açıklanmıştır?",
+    "option_a": "İtalya",
+    "option_b": "Sovyet Rusya",
+    "option_c": "Fransa",
+    "option_d": "Japonya",
+    "option_e": "Yunanistan",
+    "correct_option": "B",
+    "explanation": "1917 Bolşevik İhtilali sonrası savaştan çekilen Sovyet Rusya, Çarlık dönemi gizli antlaşmalarını (Sykes-Picot, Petrograd vb.) dünya kamuoyuna açıklamıştır.\r\nSonuç: Doğru cevap B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0674",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "ABD Başkanı Woodrow Wilson'un Ocak 1918'de yayımladığı ilkelerin 12. maddesi Osmanlı Devleti bakımından aşağıdaki hükümlerden hangisini içermektedir?",
+    "option_a": "Osmanlı Devleti'nin tüm topraklarının İtilaf Devletleri mandasına bırakılmasını",
+    "option_b": "Boğazların yalnızca Osmanlı savaş gemilerine açık tutulmasını",
+    "option_c": "Türklerin çoğunlukta olduğu bölgelerde kesin egemenlik tanınmasını, diğer uluslara ise özerklik verilmesini",
+    "option_d": "Kapitülasyonların savaş sonrasında kalıcı olarak genişletilmesini",
+    "option_e": "Halifelik makamının İstanbul'dan kaldırılmasını",
+    "correct_option": "C",
+    "explanation": "Wilson İlkeleri'nin 12. maddesi, Türklerin çoğunlukta olduğu topraklarda Osmanlı egemenliğini güvence altına alırken, diğer milletlere özerk gelişim ve Boğazlara serbest geçiş öngörmüştür.\r\nSonuç: Doğru cevap C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0675",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "30 Ekim 1918 tarihli Mondros Ateşkes Antlaşması'nın, İtilaf Devletlerine güvenliklerini tehdit eden herhangi bir stratejik noktayı işgal etme yetkisi vererek Anadolu'nun işgaline hukukî zemin hazırlayan maddesi hangisidir?",
+    "option_a": "1. Madde",
+    "option_b": "5. Madde",
+    "option_c": "11. Madde",
+    "option_d": "7. Madde",
+    "option_e": "24. Madde",
+    "correct_option": "D",
+    "explanation": "Mondros'un 7. maddesi İtilaf Devletlerine güvenliklerini tehdit edecek durumda herhangi bir stratejik noktayı işgal etme hakkı tanımıştır; 24. madde ise Vilayet-i Sitte (altı doğu ili) ile ilgilidir.\r\nSonuç: Doğru cevap D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-tarih-0676",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 535,
+    "exam_type": "lisans",
+    "topic_name": "XX. Yüzyılda Osmanlı Devleti",
+    "question_text": "I. Dünya Savaşı sonunda Osmanlı Devleti adına 30 Ekim 1918'de Mondros Ateşkes Antlaşması'nı imzalayan hükûmet ve başdelegesi aşağıdakilerden hangisinde doğru verilmiştir?",
+    "option_a": "Damat Ferit Paşa Hükûmeti — Reşat Halis Bey",
+    "option_b": "Talat Paşa Hükûmeti — Cemal Paşa",
+    "option_c": "Sait Halim Paşa Hükûmeti — Enver Paşa",
+    "option_d": "Tevfik Paşa Hükûmeti — Ali Rıza Paşa",
+    "option_e": "Ahmet İzzet Paşa Hükûmeti — Bahriye Nazırı Rauf (Orbay) Bey",
+    "correct_option": "E",
+    "explanation": "Talat Paşa Hükûmetinin istifası sonrası kurulan Ahmet İzzet Paşa Hükûmeti adına Bahriye Nazırı Rauf (Orbay) Bey Mondros Ateşkes Antlaşması'nı imzalamıştır.\r\nSonuç: Doğru cevap E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
   }
 ]

@@ -12369,5 +12369,2605 @@
     "explanation": "Çözüm:\r\nAdım 1: Bu oran sorusunu işçinin 1 günde ürettiği ürün miktarını (günlük üretim kapasitesini) bularak çözelim.\r\nAdım 2: İşçi 5 günde toplam 120 ürün ürettiğine göre, 1 günde ürettiği ürün adedi: 120 ÷ 5 = 24 adettir.\r\nAdım 3: Aynı çalışma temposuyla (hızıyla) 9 gün boyunca çalışacağı söylenmiştir.\r\nAdım 4: 9 günde üreteceği toplam ürün miktarını bulmak için günlük üretim miktarı ile gün sayısını çarparız: 24 × 9 = 216 adet ürün üretir.\r\nSonuç: Doğru cevap D şıkkı, yani 216'dır.",
     "difficulty": 1,
     "year": null
+  },
+  {
+    "uid": "kpss-matematik-0598",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde a ∗ b = a + b − 7 işlemi tanımlanıyor. Bu işleme göre 4 sayısının tersi kaçtır?",
+    "option_a": "10",
+    "option_b": "11",
+    "option_c": "12",
+    "option_d": "13",
+    "option_e": "18",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Birim eleman: a + e − 7 = a ⇒ e = 7.\r\nAdım 2: 4 sayısının tersi t için 4 ∗ t = 7: 4 + t − 7 = 7 ⇒ t = 10.\r\nSonuç: Doğru cevap 10, yani A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0599",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde a ∗ b = a + b − 3 işlemi tanımlanıyor. Bu işleme göre birim (etkisiz) eleman kaçtır?",
+    "option_a": "3",
+    "option_b": "4",
+    "option_c": "5",
+    "option_d": "6",
+    "option_e": "7",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Birim eleman e için a ∗ e = a olmalıdır.\r\nAdım 2: a + e − 3 = a ⇒ e = 3.\r\nSonuç: Doğru cevap 3, yani A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0600",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde ∗ işlemi x ∗ y = 2x + 3y − 4 biçiminde tanımlanıyor. Buna göre (5 ∗ 5) ∗ 2 işleminin sonucu kaçtır?",
+    "option_a": "42",
+    "option_b": "44",
+    "option_c": "48",
+    "option_d": "52",
+    "option_e": "63",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Önce parantez: 5 ∗ 5 = 2·5 + 3·5 − 4 = 21.\r\nAdım 2: Sonra 21 ∗ 2 = 2·21 + 3·2 − 4 = 44.\r\nSonuç: Doğru cevap 44, yani B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0601",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde a ∗ b = a + b − 3 işlemi tanımlanıyor. Bu işleme göre 1 sayısının tersi kaçtır?",
+    "option_a": "2",
+    "option_b": "3",
+    "option_c": "4",
+    "option_d": "5",
+    "option_e": "7",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Birim eleman: a + e − 3 = a ⇒ e = 3.\r\nAdım 2: 1 sayısının tersi t için 1 ∗ t = 3: 1 + t − 3 = 3 ⇒ t = 5.\r\nSonuç: Doğru cevap 5, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0602",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "a ⊕ b = ab + 4a işlemi tanımlanıyor. Buna göre (7 ⊕ 6) − (6 ⊕ 7) farkı kaçtır?",
+    "option_a": "0",
+    "option_b": "4",
+    "option_c": "42",
+    "option_d": "52",
+    "option_e": "70",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: 7 ⊕ 6 = 7·6 + 4·7 = 70.\r\nAdım 2: 6 ⊕ 7 = 6·7 + 4·6 = 66.\r\nAdım 3: Fark = 70 − 66 = 4 (işlem değişmeli değildir).\r\nSonuç: Doğru cevap 4, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0603",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "a ⊕ b = ab + 6a işlemi tanımlanıyor. Buna göre (7 ⊕ 6) − (6 ⊕ 7) farkı kaçtır?",
+    "option_a": "0",
+    "option_b": "3",
+    "option_c": "4",
+    "option_d": "5",
+    "option_e": "6",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: 7 ⊕ 6 = 7·6 + 6·7 = 84.\r\nAdım 2: 6 ⊕ 7 = 6·7 + 6·6 = 78.\r\nAdım 3: Fark = 84 − 78 = 6 (işlem değişmeli değildir).\r\nSonuç: Doğru cevap 6, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0604",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde a ∗ b = a + b − 5 işlemi tanımlanıyor. Bu işleme göre 2 sayısının tersi kaçtır?",
+    "option_a": "3",
+    "option_b": "6",
+    "option_c": "7",
+    "option_d": "8",
+    "option_e": "12",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Birim eleman: a + e − 5 = a ⇒ e = 5.\r\nAdım 2: 2 sayısının tersi t için 2 ∗ t = 5: 2 + t − 5 = 5 ⇒ t = 8.\r\nSonuç: Doğru cevap 8, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0605",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde ∗ işlemi x ∗ y = 3x + 4y − 5 biçiminde tanımlanıyor. Buna göre (1 ∗ 2) ∗ 2 işleminin sonucu kaçtır?",
+    "option_a": "6",
+    "option_b": "17",
+    "option_c": "18",
+    "option_d": "19",
+    "option_e": "21",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Önce parantez: 1 ∗ 2 = 3·1 + 4·2 − 5 = 6.\r\nAdım 2: Sonra 6 ∗ 2 = 3·6 + 4·2 − 5 = 21.\r\nSonuç: Doğru cevap 21, yani E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0606",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde ∗ işlemi x ∗ y = x + 3y − 3 biçiminde tanımlanıyor. Buna göre (2 ∗ 4) ∗ 5 işleminin sonucu kaçtır?",
+    "option_a": "22",
+    "option_b": "23",
+    "option_c": "26",
+    "option_d": "35",
+    "option_e": "47",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Önce parantez: 2 ∗ 4 = 1·2 + 3·4 − 3 = 11.\r\nAdım 2: Sonra 11 ∗ 5 = 1·11 + 3·5 − 3 = 23.\r\nSonuç: Doğru cevap 23, yani B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0607",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "a ⊕ b = ab + 4a işlemi tanımlanıyor. Buna göre (5 ⊕ 3) − (3 ⊕ 5) farkı kaçtır?",
+    "option_a": "8",
+    "option_b": "9",
+    "option_c": "15",
+    "option_d": "32",
+    "option_e": "35",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: 5 ⊕ 3 = 5·3 + 4·5 = 35.\r\nAdım 2: 3 ⊕ 5 = 3·5 + 4·3 = 27.\r\nAdım 3: Fark = 35 − 27 = 8 (işlem değişmeli değildir).\r\nSonuç: Doğru cevap 8, yani A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0608",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde a ∗ b = a + b − 5 işlemi tanımlanıyor. Bu işleme göre 1 sayısının tersi kaçtır?",
+    "option_a": "4",
+    "option_b": "6",
+    "option_c": "8",
+    "option_d": "9",
+    "option_e": "11",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Birim eleman: a + e − 5 = a ⇒ e = 5.\r\nAdım 2: 1 sayısının tersi t için 1 ∗ t = 5: 1 + t − 5 = 5 ⇒ t = 9.\r\nSonuç: Doğru cevap 9, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0609",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde ∗ işlemi x ∗ y = 3x + 3y − 4 biçiminde tanımlanıyor. Buna göre (3 ∗ 1) ∗ 1 işleminin sonucu kaçtır?",
+    "option_a": "20",
+    "option_b": "23",
+    "option_c": "25",
+    "option_d": "27",
+    "option_e": "29",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Önce parantez: 3 ∗ 1 = 3·3 + 3·1 − 4 = 8.\r\nAdım 2: Sonra 8 ∗ 1 = 3·8 + 3·1 − 4 = 23.\r\nSonuç: Doğru cevap 23, yani B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0610",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde a ∗ b = a + b − 2 işlemi tanımlanıyor. Bu işleme göre 1 sayısının tersi kaçtır?",
+    "option_a": "1",
+    "option_b": "2",
+    "option_c": "3",
+    "option_d": "4",
+    "option_e": "5",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Birim eleman: a + e − 2 = a ⇒ e = 2.\r\nAdım 2: 1 sayısının tersi t için 1 ∗ t = 2: 1 + t − 2 = 2 ⇒ t = 3.\r\nSonuç: Doğru cevap 3, yani C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0611",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde a ∗ b = a + b − 4 işlemi tanımlanıyor. Bu işleme göre birim (etkisiz) eleman kaçtır?",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "2",
+    "option_d": "3",
+    "option_e": "4",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Birim eleman e için a ∗ e = a olmalıdır.\r\nAdım 2: a + e − 4 = a ⇒ e = 4.\r\nSonuç: Doğru cevap 4, yani E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0612",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde a ∗ b = a + b − 5 işlemi tanımlanıyor. Bu işleme göre birim (etkisiz) eleman kaçtır?",
+    "option_a": "1",
+    "option_b": "4",
+    "option_c": "5",
+    "option_d": "6",
+    "option_e": "10",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Birim eleman e için a ∗ e = a olmalıdır.\r\nAdım 2: a + e − 5 = a ⇒ e = 5.\r\nSonuç: Doğru cevap 5, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0613",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde a ∗ b = a + b − 7 işlemi tanımlanıyor. Bu işleme göre birim (etkisiz) eleman kaçtır?",
+    "option_a": "1",
+    "option_b": "6",
+    "option_c": "7",
+    "option_d": "8",
+    "option_e": "14",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Birim eleman e için a ∗ e = a olmalıdır.\r\nAdım 2: a + e − 7 = a ⇒ e = 7.\r\nSonuç: Doğru cevap 7, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0614",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde ∗ işlemi x ∗ y = 3x + 2y − 5 biçiminde tanımlanıyor. Buna göre (4 ∗ 2) ∗ 1 işleminin sonucu kaçtır?",
+    "option_a": "20",
+    "option_b": "27",
+    "option_c": "30",
+    "option_d": "33",
+    "option_e": "35",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Önce parantez: 4 ∗ 2 = 3·4 + 2·2 − 5 = 11.\r\nAdım 2: Sonra 11 ∗ 1 = 3·11 + 2·1 − 5 = 30.\r\nSonuç: Doğru cevap 30, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0615",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "a Δ b = a² − 2b işlemi tanımlanıyor. Buna göre 6 Δ 2 − 2 Δ 6 farkı kaçtır?",
+    "option_a": "24",
+    "option_b": "28",
+    "option_c": "32",
+    "option_d": "36",
+    "option_e": "40",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: 6 Δ 2 = 6² − 2·2 = 32.\r\nAdım 2: 2 Δ 6 = 2² − 2·6 = -8.\r\nAdım 3: Fark = 32 − (-8) = 40\r\nSonuç: Doğru cevap 40, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0616",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "a ⊕ b = ab + 3a işlemi tanımlanıyor. Buna göre (5 ⊕ 2) − (2 ⊕ 5) farkı kaçtır?",
+    "option_a": "0",
+    "option_b": "7",
+    "option_c": "8",
+    "option_d": "9",
+    "option_e": "10",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: 5 ⊕ 2 = 5·2 + 3·5 = 25.\r\nAdım 2: 2 ⊕ 5 = 2·5 + 3·2 = 16.\r\nAdım 3: Fark = 25 − 16 = 9 (işlem değişmeli değildir).\r\nSonuç: Doğru cevap 9, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0617",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 428,
+    "exam_type": "lisans",
+    "topic_name": "İşlem",
+    "question_text": "Reel sayılar kümesinde a ∗ b = a + b − 2 işlemi tanımlanıyor. Bu işleme göre birim (etkisiz) eleman kaçtır?",
+    "option_a": "2",
+    "option_b": "3",
+    "option_c": "4",
+    "option_d": "5",
+    "option_e": "6",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Birim eleman e için a ∗ e = a olmalıdır.\r\nAdım 2: a + e − 2 = a ⇒ e = 2.\r\nSonuç: Doğru cevap 2, yani A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0618",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "215 · 624 + 927 işleminin sonucunun 9 ile bölümünden kalan kaçtır?",
+    "option_a": "3",
+    "option_b": "4",
+    "option_c": "5",
+    "option_d": "6",
+    "option_e": "7",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Kalanlarla işlem yapılabilir: 215 ≡ 8, 624 ≡ 3, 927 ≡ 0 (mod 9).\r\nAdım 2: 8 · 3 + 0 = 24 ≡ 6 (mod 9).\r\nSonuç: Doğru cevap 6, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0619",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "542 · 243 + 394 işleminin sonucunun 7 ile bölümünden kalan kaçtır?",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "2",
+    "option_d": "3",
+    "option_e": "4",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Kalanlarla işlem yapılabilir: 542 ≡ 3, 243 ≡ 5, 394 ≡ 2 (mod 7).\r\nAdım 2: 3 · 5 + 2 = 17 ≡ 3 (mod 7).\r\nSonuç: Doğru cevap 3, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0620",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "5 ile bölündüğünde 4, 6 ile bölündüğünde 1 kalanını veren en küçük pozitif tam sayı kaçtır?",
+    "option_a": "19",
+    "option_b": "20",
+    "option_c": "24",
+    "option_d": "25",
+    "option_e": "49",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: 6 ile bölümünden 1 kalanını veren sayılar: 1, 7, 13, 19, 25, …\r\nAdım 2: Bunlardan 5 ile bölümünden 4 kalanı veren en küçüğü 19 sayısıdır.\r\nSonuç: Doğru cevap 19, yani A şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0621",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "Kadranlı bir duvar saatinin akrebi şu anda tam 9 rakamının üzerindedir. 258 saat sonra akrep hangi rakamın üzerinde olur?",
+    "option_a": "2",
+    "option_b": "3",
+    "option_c": "4",
+    "option_d": "5",
+    "option_e": "6",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Kadranlı saat 12 saatte bir aynı konuma gelir: 258 = 12 · 21 + 6.\r\nAdım 2: 9 + 6 = 15 → akrep 3 rakamının üzerinde olur.\r\nSonuç: Doğru cevap 3, yani B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0622",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "Bugün günlerden Salı olduğuna göre bugünden 104 gün sonra hangi gündür?",
+    "option_a": "Pazartesi",
+    "option_b": "Salı",
+    "option_c": "Pazar",
+    "option_d": "Çarşamba",
+    "option_e": "Cumartesi",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Haftanın günleri 7 günde bir tekrar eder: 104 = 7 · 14 + 6.\r\nAdım 2: Salı gününden 6 gün sonrası Pazartesi olur.\r\nSonuç: Doğru cevap Pazartesi, yani A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0623",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "884 · 621 + 750 işleminin sonucunun 9 ile bölümünden kalan kaçtır?",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "2",
+    "option_d": "3",
+    "option_e": "4",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Kalanlarla işlem yapılabilir: 884 ≡ 2, 621 ≡ 0, 750 ≡ 3 (mod 9).\r\nAdım 2: 2 · 0 + 3 = 3 ≡ 3 (mod 9).\r\nSonuç: Doğru cevap 3, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0624",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "3 ile bölündüğünde 2, 7 ile bölündüğünde 6 kalanını veren en küçük pozitif tam sayı kaçtır?",
+    "option_a": "12",
+    "option_b": "17",
+    "option_c": "20",
+    "option_d": "23",
+    "option_e": "27",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: 7 ile bölümünden 6 kalanını veren sayılar: 6, 13, 20, …\r\nAdım 2: Bunlardan 3 ile bölümünden 2 kalanı veren en küçüğü 20 sayısıdır.\r\nSonuç: Doğru cevap 20, yani C şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0625",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "Bugün günlerden Pazar olduğuna göre bugünden 371 gün sonra hangi gündür?",
+    "option_a": "Pazartesi",
+    "option_b": "Cumartesi",
+    "option_c": "Pazar",
+    "option_d": "Salı",
+    "option_e": "Cuma",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Haftanın günleri 7 günde bir tekrar eder: 371 = 7 · 53 + 0.\r\nAdım 2: Pazar gününden 0 gün sonrası Pazar olur.\r\nSonuç: Doğru cevap Pazar, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0626",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "722 · 969 + 299 işleminin sonucunun 9 ile bölümünden kalan kaçtır?",
+    "option_a": "1",
+    "option_b": "2",
+    "option_c": "3",
+    "option_d": "4",
+    "option_e": "5",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Kalanlarla işlem yapılabilir: 722 ≡ 2, 969 ≡ 6, 299 ≡ 2 (mod 9).\r\nAdım 2: 2 · 6 + 2 = 14 ≡ 5 (mod 9).\r\nSonuç: Doğru cevap 5, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0627",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "Kadranlı bir duvar saatinin akrebi şu anda tam 2 rakamının üzerindedir. 248 saat sonra akrep hangi rakamın üzerinde olur?",
+    "option_a": "8",
+    "option_b": "9",
+    "option_c": "10",
+    "option_d": "11",
+    "option_e": "12",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Kadranlı saat 12 saatte bir aynı konuma gelir: 248 = 12 · 20 + 8.\r\nAdım 2: 2 + 8 = 10 → akrep 10 rakamının üzerinde olur.\r\nSonuç: Doğru cevap 10, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0628",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "4 ile bölündüğünde 1, 7 ile bölündüğünde 2 kalanını veren en küçük pozitif tam sayı kaçtır?",
+    "option_a": "9",
+    "option_b": "10",
+    "option_c": "13",
+    "option_d": "16",
+    "option_e": "37",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: 7 ile bölümünden 2 kalanını veren sayılar: 2, 9, 16, 23, …\r\nAdım 2: Bunlardan 4 ile bölümünden 1 kalanı veren en küçüğü 9 sayısıdır.\r\nSonuç: Doğru cevap 9, yani A şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0629",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "532 · 264 + 752 işleminin sonucunun 7 ile bölümünden kalan kaçtır?",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "2",
+    "option_d": "3",
+    "option_e": "4",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Kalanlarla işlem yapılabilir: 532 ≡ 0, 264 ≡ 5, 752 ≡ 3 (mod 7).\r\nAdım 2: 0 · 5 + 3 = 3 ≡ 3 (mod 7).\r\nSonuç: Doğru cevap 3, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0630",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "7^2078 sayısının 5 ile bölümünden kalan kaçtır?",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "2",
+    "option_d": "3",
+    "option_e": "4",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: 7 sayısının kuvvetlerinin 5 ile bölümünden kalanlar 4 adımda tekrar eder: 2, 4, 3, 1.\r\nAdım 2: 2078 sayısının 4 ile bölümünden kalan 2 olduğundan kalan, döngünün bu sıradaki elemanıdır: 4.\r\nSonuç: Doğru cevap 4, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0631",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "5 ile bölündüğünde 3, 6 ile bölündüğünde 5 kalanını veren en küçük pozitif tam sayı kaçtır?",
+    "option_a": "15",
+    "option_b": "18",
+    "option_c": "23",
+    "option_d": "28",
+    "option_e": "29",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: 6 ile bölümünden 5 kalanını veren sayılar: 5, 11, 17, 23, 29, …\r\nAdım 2: Bunlardan 5 ile bölümünden 3 kalanı veren en küçüğü 23 sayısıdır.\r\nSonuç: Doğru cevap 23, yani C şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0632",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "9^2042 sayısının 5 ile bölümünden kalan kaçtır?",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "2",
+    "option_d": "3",
+    "option_e": "4",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: 9 sayısının kuvvetlerinin 5 ile bölümünden kalanlar 2 adımda tekrar eder: 4, 1.\r\nAdım 2: 2042 sayısının 2 ile bölümünden kalan 2 olduğundan kalan, döngünün bu sıradaki elemanıdır: 1.\r\nSonuç: Doğru cevap 1, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0633",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "4 ile bölündüğünde 2, 5 ile bölündüğünde 1 kalanını veren en küçük pozitif tam sayı kaçtır?",
+    "option_a": "2",
+    "option_b": "3",
+    "option_c": "4",
+    "option_d": "5",
+    "option_e": "6",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: 5 ile bölümünden 1 kalanını veren sayılar: 1, 6, 11, 16, …\r\nAdım 2: Bunlardan 4 ile bölümünden 2 kalanı veren en küçüğü 6 sayısıdır.\r\nSonuç: Doğru cevap 6, yani E şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0634",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "Kadranlı bir duvar saatinin akrebi şu anda tam 7 rakamının üzerindedir. 133 saat sonra akrep hangi rakamın üzerinde olur?",
+    "option_a": "7",
+    "option_b": "8",
+    "option_c": "9",
+    "option_d": "10",
+    "option_e": "11",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Kadranlı saat 12 saatte bir aynı konuma gelir: 133 = 12 · 11 + 1.\r\nAdım 2: 7 + 1 = 8 → akrep 8 rakamının üzerinde olur.\r\nSonuç: Doğru cevap 8, yani B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0635",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "Bugün günlerden Salı olduğuna göre bugünden 298 gün sonra hangi gündür?",
+    "option_a": "Pazar",
+    "option_b": "Cumartesi",
+    "option_c": "Cuma",
+    "option_d": "Pazartesi",
+    "option_e": "Perşembe",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Haftanın günleri 7 günde bir tekrar eder: 298 = 7 · 42 + 4.\r\nAdım 2: Salı gününden 4 gün sonrası Cumartesi olur.\r\nSonuç: Doğru cevap Cumartesi, yani B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0636",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "Bugün günlerden Pazartesi olduğuna göre bugünden 228 gün sonra hangi gündür?",
+    "option_a": "Cumartesi",
+    "option_b": "Perşembe",
+    "option_c": "Pazar",
+    "option_d": "Çarşamba",
+    "option_e": "Cuma",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Haftanın günleri 7 günde bir tekrar eder: 228 = 7 · 32 + 4.\r\nAdım 2: Pazartesi gününden 4 gün sonrası Cuma olur.\r\nSonuç: Doğru cevap Cuma, yani E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0637",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 429,
+    "exam_type": "lisans",
+    "topic_name": "Modüler Aritmetik",
+    "question_text": "Bugün günlerden Çarşamba olduğuna göre bugünden 286 gün sonra hangi gündür?",
+    "option_a": "Salı",
+    "option_b": "Çarşamba",
+    "option_c": "Pazartesi",
+    "option_d": "Perşembe",
+    "option_e": "Pazar",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Haftanın günleri 7 günde bir tekrar eder: 286 = 7 · 40 + 6.\r\nAdım 2: Çarşamba gününden 6 gün sonrası Salı olur.\r\nSonuç: Doğru cevap Salı, yani A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0638",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "7 arkadaş bir fotoğraf çekimi için yan yana dizilecektir. Kaç farklı diziliş yapılabilir?",
+    "option_a": "1440",
+    "option_b": "2520",
+    "option_c": "5040",
+    "option_d": "5544",
+    "option_e": "117649",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: 7 farklı kişinin bir sıraya dizilişi 7! ile bulunur.\r\nAdım 2: 7! = 5040\r\nSonuç: Doğru cevap 5040, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0639",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "{0, 1, 2, 3, 4, 5, 6, 7} kümesinin elemanları kullanılarak rakamları birbirinden farklı üç basamaklı kaç doğal sayı yazılabilir?",
+    "option_a": "178",
+    "option_b": "207",
+    "option_c": "236",
+    "option_d": "265",
+    "option_e": "294",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Kümede 8 rakam vardır ve 0 yüzler basamağına yazılamaz.\r\nAdım 2: Yüzler basamağı: 7 seçenek (0 hariç); onlar: kalan 7; birler: kalan 6.\r\nAdım 3: 7 · 7 · 6 = 294\r\nSonuç: Doğru cevap 294, yani E şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0640",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "Birbirinden farklı 7 kitap bir rafa yan yana dizilecektir. Kaç farklı sıralama yapılabilir?",
+    "option_a": "1440",
+    "option_b": "2520",
+    "option_c": "5040",
+    "option_d": "5544",
+    "option_e": "117649",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: 7 farklı kişinin bir sıraya dizilişi 7! ile bulunur.\r\nAdım 2: 7! = 5040\r\nSonuç: Doğru cevap 5040, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0641",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "SAKARYA kelimesinin harfleri yer değiştirilerek anlamlı ya da anlamsız kaç farklı kelime yazılabilir?",
+    "option_a": "420",
+    "option_b": "720",
+    "option_c": "840",
+    "option_d": "2520",
+    "option_e": "5040",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Kelimede 7 harf vardır; A harfi 3 kez tekrar etmektedir.\r\nAdım 2: Tekrarlı permütasyon: n! / (tekrar sayılarının faktöriyellerinin çarpımı).\r\nAdım 3: 7! / 6 = 5040 / 6 = 840\r\nSonuç: Doğru cevap 840, yani C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0642",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "{0, 1, 2, 3, 4, 5, 6} kümesinin elemanları kullanılarak rakamları birbirinden farklı üç basamaklı kaç doğal sayı yazılabilir?",
+    "option_a": "180",
+    "option_b": "209",
+    "option_c": "210",
+    "option_d": "216",
+    "option_e": "294",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Kümede 7 rakam vardır ve 0 yüzler basamağına yazılamaz.\r\nAdım 2: Yüzler basamağı: 6 seçenek (0 hariç); onlar: kalan 6; birler: kalan 5.\r\nAdım 3: 6 · 6 · 5 = 180\r\nSonuç: Doğru cevap 180, yani A şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0643",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "6 kişi yuvarlak bir masa etrafında oturacaktır. Dönme sonucu aynı olan dizilişler özdeş sayıldığına göre kaç farklı diziliş vardır?",
+    "option_a": "24",
+    "option_b": "60",
+    "option_c": "108",
+    "option_d": "120",
+    "option_e": "288",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Dairesel sıralamada bir kişi sabitlenir, kalanlar sıralanır.\r\nAdım 2: (6 − 1)! = 5! = 120\r\nSonuç: Doğru cevap 120, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0644",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "ELELE kelimesinin harfleri yer değiştirilerek anlamlı ya da anlamsız kaç farklı kelime yazılabilir?",
+    "option_a": "5",
+    "option_b": "10",
+    "option_c": "24",
+    "option_d": "60",
+    "option_e": "120",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Kelimede 5 harf vardır; E harfi 3 kez, L harfi 2 kez tekrar etmektedir.\r\nAdım 2: Tekrarlı permütasyon: n! / (tekrar sayılarının faktöriyellerinin çarpımı).\r\nAdım 3: 5! / 12 = 120 / 12 = 10\r\nSonuç: Doğru cevap 10, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0645",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "8 koşucunun yarıştığı bir yarışta tüm koşucular farklı sürelerle bitirmiştir. Bitiriş sıralaması kaç farklı biçimde oluşabilir?",
+    "option_a": "5040",
+    "option_b": "10080",
+    "option_c": "20160",
+    "option_d": "40320",
+    "option_e": "2097152",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: 8 farklı kişinin bir sıraya dizilişi 8! ile bulunur.\r\nAdım 2: 8! = 40320\r\nSonuç: Doğru cevap 40320, yani D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0646",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "6 koşucunun yarıştığı bir yarışta tüm koşucular farklı sürelerle bitirmiştir. Bitiriş sıralaması kaç farklı biçimde oluşabilir?",
+    "option_a": "360",
+    "option_b": "720",
+    "option_c": "792",
+    "option_d": "864",
+    "option_e": "7776",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: 6 farklı kişinin bir sıraya dizilişi 6! ile bulunur.\r\nAdım 2: 6! = 720\r\nSonuç: Doğru cevap 720, yani B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0647",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "MASAL kelimesinin harfleri yer değiştirilerek anlamlı ya da anlamsız kaç farklı kelime yazılabilir?",
+    "option_a": "30",
+    "option_b": "60",
+    "option_c": "66",
+    "option_d": "72",
+    "option_e": "120",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Kelimede 5 harf vardır; A harfi 2 kez tekrar etmektedir.\r\nAdım 2: Tekrarlı permütasyon: n! / (tekrar sayılarının faktöriyellerinin çarpımı).\r\nAdım 3: 5! / 2 = 120 / 2 = 60\r\nSonuç: Doğru cevap 60, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0648",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "9 kişilik bir dernek yönetiminden bir başkan ve bir başkan yardımcısı seçilecektir. Bir kişi birden fazla göreve seçilemeyeceğine göre kaç farklı seçim yapılabilir?",
+    "option_a": "9",
+    "option_b": "36",
+    "option_c": "72",
+    "option_d": "79",
+    "option_e": "81",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Görevler birbirinden farklı olduğundan sıra önemlidir; permütasyon kullanılır.\r\nAdım 2: P(9, 2) = 9 · 8 = 72\r\nSonuç: Doğru cevap 72, yani C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0649",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "9 kişi bir çember oluşturacak biçimde el ele tutuşacaktır. Dönme sonucu aynı olan dizilişler özdeş sayıldığına göre kaç farklı diziliş vardır?",
+    "option_a": "5040",
+    "option_b": "20160",
+    "option_c": "36288",
+    "option_d": "40320",
+    "option_e": "90720",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Dairesel sıralamada bir kişi sabitlenir, kalanlar sıralanır.\r\nAdım 2: (9 − 1)! = 8! = 40320\r\nSonuç: Doğru cevap 40320, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0650",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "Burak ve Elif adlı kişilerin de aralarında bulunduğu 6 kişi bir sıraya dizilecektir. Burak ile Elif yan yana olmak koşuluyla kaç farklı diziliş vardır?",
+    "option_a": "48",
+    "option_b": "120",
+    "option_c": "192",
+    "option_d": "216",
+    "option_e": "240",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Burak ve Elif tek bir kişi gibi düşünülür: 5 birim 5! biçimde dizilir.\r\nAdım 2: Bu iki kişi kendi aralarında 2! = 2 biçimde yer değiştirir.\r\nAdım 3: 120 · 2 = 240\r\nSonuç: Doğru cevap 240, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0651",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "8 kişilik bir dernek yönetiminden bir başkan ve bir başkan yardımcısı seçilecektir. Bir kişi birden fazla göreve seçilemeyeceğine göre kaç farklı seçim yapılabilir?",
+    "option_a": "8",
+    "option_b": "28",
+    "option_c": "46",
+    "option_d": "51",
+    "option_e": "56",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Görevler birbirinden farklı olduğundan sıra önemlidir; permütasyon kullanılır.\r\nAdım 2: P(8, 2) = 8 · 7 = 56\r\nSonuç: Doğru cevap 56, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0652",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "Bir konserde 6 farklı şarkı art arda seslendirilecektir. Şarkılar kaç farklı sırayla seslendirilebilir?",
+    "option_a": "720",
+    "option_b": "792",
+    "option_c": "864",
+    "option_d": "936",
+    "option_e": "7776",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: 6 farklı kişinin bir sıraya dizilişi 6! ile bulunur.\r\nAdım 2: 6! = 720\r\nSonuç: Doğru cevap 720, yani A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0653",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "4 kişi yuvarlak bir masa etrafında oturacaktır. Dönme sonucu aynı olan dizilişler özdeş sayıldığına göre kaç farklı diziliş vardır?",
+    "option_a": "2",
+    "option_b": "3",
+    "option_c": "4",
+    "option_d": "5",
+    "option_e": "6",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Dairesel sıralamada bir kişi sabitlenir, kalanlar sıralanır.\r\nAdım 2: (4 − 1)! = 3! = 6\r\nSonuç: Doğru cevap 6, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0654",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "BAKLAVA kelimesinin harfleri yer değiştirilerek anlamlı ya da anlamsız kaç farklı kelime yazılabilir?",
+    "option_a": "840",
+    "option_b": "924",
+    "option_c": "1008",
+    "option_d": "2520",
+    "option_e": "5040",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Kelimede 7 harf vardır; A harfi 3 kez tekrar etmektedir.\r\nAdım 2: Tekrarlı permütasyon: n! / (tekrar sayılarının faktöriyellerinin çarpımı).\r\nAdım 3: 7! / 6 = 5040 / 6 = 840\r\nSonuç: Doğru cevap 840, yani A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0655",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "{0, 1, 2, 3, 4, 5, 6, 7, 8} kümesinin elemanları kullanılarak rakamları birbirinden farklı üç basamaklı kaç doğal sayı yazılabilir?",
+    "option_a": "448",
+    "option_b": "503",
+    "option_c": "504",
+    "option_d": "512",
+    "option_e": "648",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Kümede 9 rakam vardır ve 0 yüzler basamağına yazılamaz.\r\nAdım 2: Yüzler basamağı: 8 seçenek (0 hariç); onlar: kalan 8; birler: kalan 7.\r\nAdım 3: 8 · 8 · 7 = 448\r\nSonuç: Doğru cevap 448, yani A şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0656",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "7 kişilik bir dernek yönetiminden bir başkan ve bir başkan yardımcısı seçilecektir. Bir kişi birden fazla göreve seçilemeyeceğine göre kaç farklı seçim yapılabilir?",
+    "option_a": "7",
+    "option_b": "21",
+    "option_c": "38",
+    "option_d": "42",
+    "option_e": "49",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Görevler birbirinden farklı olduğundan sıra önemlidir; permütasyon kullanılır.\r\nAdım 2: P(7, 2) = 7 · 6 = 42\r\nSonuç: Doğru cevap 42, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0657",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 430,
+    "exam_type": "lisans",
+    "topic_name": "Permütasyon",
+    "question_text": "Burak ve Mert adlı kişilerin de aralarında bulunduğu 6 kişi bir sıraya dizilecektir. Burak ile Mert yan yana olmak koşuluyla kaç farklı diziliş vardır?",
+    "option_a": "120",
+    "option_b": "240",
+    "option_c": "264",
+    "option_d": "480",
+    "option_e": "720",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Burak ve Mert tek bir kişi gibi düşünülür: 5 birim 5! biçimde dizilir.\r\nAdım 2: Bu iki kişi kendi aralarında 2! = 2 biçimde yer değiştirir.\r\nAdım 3: 120 · 2 = 240\r\nSonuç: Doğru cevap 240, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0658",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "3 kadın ve 5 erkek arasından 3 kişilik bir komisyon seçilecektir. Komisyonda en az bir kadın bulunması koşuluyla kaç farklı seçim yapılabilir?",
+    "option_a": "10",
+    "option_b": "42",
+    "option_c": "46",
+    "option_d": "55",
+    "option_e": "56",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Tüm seçimler: C(8, 3) = 56.\r\nAdım 2: Hiç kadın olmayan seçimler: C(5, 3) = 10.\r\nAdım 3: En az bir kadın: 56 − 10 = 46\r\nSonuç: Doğru cevap 46, yani C şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0659",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "5 kadın ve 6 erkek arasından 2 kadın ve 1 erkekten oluşan üç kişilik bir ekip seçilecektir. Kaç farklı ekip oluşturulabilir?",
+    "option_a": "16",
+    "option_b": "42",
+    "option_c": "48",
+    "option_d": "54",
+    "option_e": "60",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Kadınlar: C(5, 2) = 10; erkek: C(6, 1) = 6.\r\nAdım 2: Seçimler birlikte yapıldığından çarpma ilkesi uygulanır.\r\nAdım 3: 10 · 6 = 60\r\nSonuç: Doğru cevap 60, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0660",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "7 öğretmen arasından 4 kişilik bir sınav kurulu oluşturulacaktır. Kaç farklı kurul oluşturulabilir?",
+    "option_a": "28",
+    "option_b": "32",
+    "option_c": "35",
+    "option_d": "70",
+    "option_e": "840",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Kurulda görev ayrımı yoktur; sıra önemsizdir, kombinasyon kullanılır.\r\nAdım 2: C(7, 4) = 840 / 4! = 35\r\nSonuç: Doğru cevap 35, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0661",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Herhangi üçü doğrusal olmayan 9 nokta veriliyor. Köşeleri bu noktalar olan kaç farklı üçgen çizilebilir?",
+    "option_a": "36",
+    "option_b": "72",
+    "option_c": "75",
+    "option_d": "84",
+    "option_e": "504",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Doğrusal olmayan her üç nokta bir üçgen belirtir.\r\nAdım 2: C(9, 3) = 84\r\nSonuç: Doğru cevap 84, yani D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0662",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "5 kadın ve 7 erkek arasından 2 kadın ve 1 erkekten oluşan üç kişilik bir ekip seçilecektir. Kaç farklı ekip oluşturulabilir?",
+    "option_a": "70",
+    "option_b": "77",
+    "option_c": "105",
+    "option_d": "140",
+    "option_e": "220",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Kadınlar: C(5, 2) = 10; erkek: C(7, 1) = 7.\r\nAdım 2: Seçimler birlikte yapıldığından çarpma ilkesi uygulanır.\r\nAdım 3: 10 · 7 = 70\r\nSonuç: Doğru cevap 70, yani A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0663",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Bir düzgün 11-genin köşegen sayısı kaçtır?",
+    "option_a": "28",
+    "option_b": "32",
+    "option_c": "36",
+    "option_d": "40",
+    "option_e": "44",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Köşelerden ikisini seçmenin yolu C(11, 2) = 55; bunların 11 tanesi kenardır.\r\nAdım 2: Köşegen sayısı = 55 − 11 = 44\r\nSonuç: Doğru cevap 44, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0664",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "10 öğretmen arasından 4 kişilik bir sınav kurulu oluşturulacaktır. Kaç farklı kurul oluşturulabilir?",
+    "option_a": "210",
+    "option_b": "231",
+    "option_c": "252",
+    "option_d": "420",
+    "option_e": "5040",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Kurulda görev ayrımı yoktur; sıra önemsizdir, kombinasyon kullanılır.\r\nAdım 2: C(10, 4) = 5040 / 4! = 210\r\nSonuç: Doğru cevap 210, yani A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0665",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Herhangi üçü doğrusal olmayan 10 nokta veriliyor. Köşeleri bu noktalar olan kaç farklı üçgen çizilebilir?",
+    "option_a": "90",
+    "option_b": "110",
+    "option_c": "120",
+    "option_d": "132",
+    "option_e": "720",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Doğrusal olmayan her üç nokta bir üçgen belirtir.\r\nAdım 2: C(10, 3) = 120\r\nSonuç: Doğru cevap 120, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0666",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "4 kadın ve 4 erkek arasından 3 kişilik bir komisyon seçilecektir. Komisyonda en az bir kadın bulunması koşuluyla kaç farklı seçim yapılabilir?",
+    "option_a": "4",
+    "option_b": "42",
+    "option_c": "47",
+    "option_d": "52",
+    "option_e": "56",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Tüm seçimler: C(8, 3) = 56.\r\nAdım 2: Hiç kadın olmayan seçimler: C(4, 3) = 4.\r\nAdım 3: En az bir kadın: 56 − 4 = 52\r\nSonuç: Doğru cevap 52, yani D şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0667",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Herhangi üçü doğrusal olmayan 8 nokta veriliyor. Köşeleri bu noktalar olan kaç farklı üçgen çizilebilir?",
+    "option_a": "28",
+    "option_b": "48",
+    "option_c": "56",
+    "option_d": "61",
+    "option_e": "336",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Doğrusal olmayan her üç nokta bir üçgen belirtir.\r\nAdım 2: C(8, 3) = 56\r\nSonuç: Doğru cevap 56, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0668",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Herhangi üçü doğrusal olmayan 6 nokta veriliyor. Köşeleri bu noktalar olan kaç farklı üçgen çizilebilir?",
+    "option_a": "14",
+    "option_b": "15",
+    "option_c": "18",
+    "option_d": "20",
+    "option_e": "30",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Doğrusal olmayan her üç nokta bir üçgen belirtir.\r\nAdım 2: C(6, 3) = 20\r\nSonuç: Doğru cevap 20, yani D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0669",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Can adlı kişinin de aralarında bulunduğu 9 kişiden 3 kişilik bir proje ekibi seçilecektir. Can ekipte mutlaka yer alacağına göre kaç farklı ekip oluşturulabilir?",
+    "option_a": "26",
+    "option_b": "28",
+    "option_c": "36",
+    "option_d": "56",
+    "option_e": "84",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Can ekibe alınmış sayılır; kalan 2 kişi diğer 8 kişiden seçilir.\r\nAdım 2: C(8, 2) = 28\r\nSonuç: Doğru cevap 28, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0670",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "7 kadın ve 5 erkek arasından 2 kadın ve 1 erkekten oluşan üç kişilik bir ekip seçilecektir. Kaç farklı ekip oluşturulabilir?",
+    "option_a": "26",
+    "option_b": "70",
+    "option_c": "85",
+    "option_d": "95",
+    "option_e": "105",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Kadınlar: C(7, 2) = 21; erkek: C(5, 1) = 5.\r\nAdım 2: Seçimler birlikte yapıldığından çarpma ilkesi uygulanır.\r\nAdım 3: 21 · 5 = 105\r\nSonuç: Doğru cevap 105, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0671",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "4 kadın ve 7 erkek arasından 2 kadın ve 1 erkekten oluşan üç kişilik bir ekip seçilecektir. Kaç farklı ekip oluşturulabilir?",
+    "option_a": "13",
+    "option_b": "42",
+    "option_c": "46",
+    "option_d": "84",
+    "option_e": "165",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Kadınlar: C(4, 2) = 6; erkek: C(7, 1) = 7.\r\nAdım 2: Seçimler birlikte yapıldığından çarpma ilkesi uygulanır.\r\nAdım 3: 6 · 7 = 42\r\nSonuç: Doğru cevap 42, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0672",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Herhangi üçü doğrusal olmayan 7 nokta veriliyor. Köşeleri bu noktalar olan kaç farklı üçgen çizilebilir?",
+    "option_a": "35",
+    "option_b": "38",
+    "option_c": "41",
+    "option_d": "42",
+    "option_e": "210",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Doğrusal olmayan her üç nokta bir üçgen belirtir.\r\nAdım 2: C(7, 3) = 35\r\nSonuç: Doğru cevap 35, yani A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0673",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Bir düzgün 7-genin köşegen sayısı kaçtır?",
+    "option_a": "13",
+    "option_b": "14",
+    "option_c": "15",
+    "option_d": "17",
+    "option_e": "21",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Köşelerden ikisini seçmenin yolu C(7, 2) = 21; bunların 7 tanesi kenardır.\r\nAdım 2: Köşegen sayısı = 21 − 7 = 14\r\nSonuç: Doğru cevap 14, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0674",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Selin adlı kişinin de aralarında bulunduğu 8 kişiden 4 kişilik bir proje ekibi seçilecektir. Selin ekipte mutlaka yer alacağına göre kaç farklı ekip oluşturulabilir?",
+    "option_a": "23",
+    "option_b": "26",
+    "option_c": "29",
+    "option_d": "32",
+    "option_e": "35",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Selin ekibe alınmış sayılır; kalan 3 kişi diğer 7 kişiden seçilir.\r\nAdım 2: C(7, 3) = 35\r\nSonuç: Doğru cevap 35, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0675",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "4 kadın ve 4 erkek arasından 2 kadın ve 1 erkekten oluşan üç kişilik bir ekip seçilecektir. Kaç farklı ekip oluşturulabilir?",
+    "option_a": "10",
+    "option_b": "20",
+    "option_c": "22",
+    "option_d": "24",
+    "option_e": "48",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Kadınlar: C(4, 2) = 6; erkek: C(4, 1) = 4.\r\nAdım 2: Seçimler birlikte yapıldığından çarpma ilkesi uygulanır.\r\nAdım 3: 6 · 4 = 24\r\nSonuç: Doğru cevap 24, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0676",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Elif adlı kişinin de aralarında bulunduğu 11 kişiden 4 kişilik bir proje ekibi seçilecektir. Elif ekipte mutlaka yer alacağına göre kaç farklı ekip oluşturulabilir?",
+    "option_a": "120",
+    "option_b": "132",
+    "option_c": "165",
+    "option_d": "210",
+    "option_e": "330",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Elif ekibe alınmış sayılır; kalan 3 kişi diğer 10 kişiden seçilir.\r\nAdım 2: C(10, 3) = 120\r\nSonuç: Doğru cevap 120, yani A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0677",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 431,
+    "exam_type": "lisans",
+    "topic_name": "Kombinasyon",
+    "question_text": "Can adlı kişinin de aralarında bulunduğu 8 kişiden 3 kişilik bir proje ekibi seçilecektir. Can ekipte mutlaka yer alacağına göre kaç farklı ekip oluşturulabilir?",
+    "option_a": "19",
+    "option_b": "21",
+    "option_c": "28",
+    "option_d": "35",
+    "option_e": "56",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Can ekibe alınmış sayılır; kalan 2 kişi diğer 7 kişiden seçilir.\r\nAdım 2: C(7, 2) = 21\r\nSonuç: Doğru cevap 21, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0678",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "Bir sınavı A adlı adayın geçme olasılığı 1/2, B adlı adayın geçme olasılığı ise 2/3 olarak veriliyor. Sonuçlar birbirinden bağımsız olduğuna göre en az birinin sınavı geçme olasılığı kaçtır?",
+    "option_a": "1/6",
+    "option_b": "1/3",
+    "option_c": "1/2",
+    "option_d": "5/6",
+    "option_e": "1",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Hiçbirinin geçmeme olasılığı: (1 − 1/2) · (1 − 2/3) = 1/6.\r\nAdım 2: En az biri: 1 − 1/6 = 5/6\r\nSonuç: Doğru cevap 5/6, yani D şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0679",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "Bir torbada 4 kırmızı ve 3 mavi top vardır. Torbadan aynı anda rastgele 2 top çekiliyor. Çekilen topların aynı renkte olma olasılığı kaçtır?",
+    "option_a": "1/7",
+    "option_b": "2/7",
+    "option_c": "3/7",
+    "option_d": "25/49",
+    "option_e": "4/7",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Tüm durumlar: C(7, 2) = 21.\r\nAdım 2: İkisi kırmızı: C(4, 2) = 6; ikisi mavi: C(3, 2) = 3.\r\nAdım 3: Olasılık = (6 + 3) / 21 = 3/7\r\nSonuç: Doğru cevap 3/7, yani C şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0680",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "8 kişilik bir gruptan rastgele 4 kişilik bir temsilci heyeti seçilecektir. Ayşe adlı kişinin bu heyette yer alma olasılığı kaçtır?",
+    "option_a": "1/70",
+    "option_b": "1/8",
+    "option_c": "1/4",
+    "option_d": "1/2",
+    "option_e": "4/7",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Ayşe adlı kişinin bulunduğu heyetler: C(7, 3) = 35; tüm heyetler: C(8, 4) = 70.\r\nAdım 2: Olasılık = 35/70 = 1/2\r\nSonuç: Doğru cevap 1/2, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0681",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "Hilesiz bir madeni para 5 kez atılıyor. En az bir kez tura gelme olasılığı kaçtır?",
+    "option_a": "1/32",
+    "option_b": "5/32",
+    "option_c": "1/2",
+    "option_d": "15/16",
+    "option_e": "31/32",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Hiç tura gelmemesi (hepsi yazı): (1/2)^5 = 1/32.\r\nAdım 2: En az bir tura: 1 − 1/32 = 31/32\r\nSonuç: Doğru cevap 31/32, yani E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0682",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "Bir torbada 5 kırmızı ve 5 mavi top vardır. Torbadan aynı anda rastgele 2 top çekiliyor. Çekilen topların aynı renkte olma olasılığı kaçtır?",
+    "option_a": "4/9",
+    "option_b": "1/2",
+    "option_c": "5/9",
+    "option_d": "2/3",
+    "option_e": "7/9",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Tüm durumlar: C(10, 2) = 45.\r\nAdım 2: İkisi kırmızı: C(5, 2) = 10; ikisi mavi: C(5, 2) = 10.\r\nAdım 3: Olasılık = (10 + 10) / 45 = 4/9\r\nSonuç: Doğru cevap 4/9, yani A şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0683",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "Bir torbada 4 kırmızı ve 5 mavi top vardır. Torbadan aynı anda rastgele 2 top çekiliyor. Çekilen topların aynı renkte olma olasılığı kaçtır?",
+    "option_a": "5/18",
+    "option_b": "4/9",
+    "option_c": "41/81",
+    "option_d": "5/9",
+    "option_e": "2/3",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Tüm durumlar: C(9, 2) = 36.\r\nAdım 2: İkisi kırmızı: C(4, 2) = 6; ikisi mavi: C(5, 2) = 10.\r\nAdım 3: Olasılık = (6 + 10) / 36 = 4/9\r\nSonuç: Doğru cevap 4/9, yani B şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0684",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "11 kişilik bir gruptan rastgele 4 kişilik bir temsilci heyeti seçilecektir. Burak adlı kişinin bu heyette yer alma olasılığı kaçtır?",
+    "option_a": "1/11",
+    "option_b": "1/4",
+    "option_c": "4/11",
+    "option_d": "2/5",
+    "option_e": "5/11",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Burak adlı kişinin bulunduğu heyetler: C(10, 3) = 120; tüm heyetler: C(11, 4) = 330.\r\nAdım 2: Olasılık = 120/330 = 4/11\r\nSonuç: Doğru cevap 4/11, yani C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0685",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "Hilesiz bir madeni para 3 kez atılıyor. En az bir kez tura gelme olasılığı kaçtır?",
+    "option_a": "1/8",
+    "option_b": "3/8",
+    "option_c": "1/2",
+    "option_d": "3/4",
+    "option_e": "7/8",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Hiç tura gelmemesi (hepsi yazı): (1/2)^3 = 1/8.\r\nAdım 2: En az bir tura: 1 − 1/8 = 7/8\r\nSonuç: Doğru cevap 7/8, yani E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0686",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "12 kişilik bir gruptan rastgele 4 kişilik bir temsilci heyeti seçilecektir. Selin adlı kişinin bu heyette yer alma olasılığı kaçtır?",
+    "option_a": "1/4",
+    "option_b": "1/3",
+    "option_c": "4/11",
+    "option_d": "2/3",
+    "option_e": "1",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Selin adlı kişinin bulunduğu heyetler: C(11, 3) = 165; tüm heyetler: C(12, 4) = 495.\r\nAdım 2: Olasılık = 165/495 = 1/3\r\nSonuç: Doğru cevap 1/3, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0687",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "Bir sınavı A adlı adayın geçme olasılığı 3/4, B adlı adayın geçme olasılığı ise 2/3 olarak veriliyor. Sonuçlar birbirinden bağımsız olduğuna göre ikisinin de sınavı geçme olasılığı kaçtır?",
+    "option_a": "1/12",
+    "option_b": "1/2",
+    "option_c": "17/24",
+    "option_d": "11/12",
+    "option_e": "1",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Bağımsız olaylarda 'ikisi birden' olasılığı çarpılarak bulunur.\r\nAdım 2: 3/4 · 2/3 = 1/2\r\nSonuç: Doğru cevap 1/2, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0688",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "1, 2, 3, …, 60 sayılarıyla numaralandırılmış 60 karttan rastgele biri çekiliyor. Çekilen kartın numarasının 2 veya 5 ile tam bölünebilme olasılığı kaçtır?",
+    "option_a": "2/5",
+    "option_b": "1/2",
+    "option_c": "3/5",
+    "option_d": "7/10",
+    "option_e": "4/5",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: 2 ile bölünenler: 30; 5 ile bölünenler: 12; ikisiyle birden (EKOK 10) bölünenler: 6.\r\nAdım 2: İstenen: 30 + 12 − 6 = 36.\r\nAdım 3: Olasılık = 36/60 = 3/5\r\nSonuç: Doğru cevap 3/5, yani C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0689",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "Bir torbada 5 kırmızı ve 4 mavi top vardır. Torbadan aynı anda rastgele 2 top çekiliyor. Çekilen topların aynı renkte olma olasılığı kaçtır?",
+    "option_a": "1/6",
+    "option_b": "2/9",
+    "option_c": "5/18",
+    "option_d": "1/3",
+    "option_e": "4/9",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Tüm durumlar: C(9, 2) = 36.\r\nAdım 2: İkisi kırmızı: C(5, 2) = 10; ikisi mavi: C(4, 2) = 6.\r\nAdım 3: Olasılık = (10 + 6) / 36 = 4/9\r\nSonuç: Doğru cevap 4/9, yani E şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0690",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "8 kişilik bir gruptan rastgele 3 kişilik bir temsilci heyeti seçilecektir. Can adlı kişinin bu heyette yer alma olasılığı kaçtır?",
+    "option_a": "1/56",
+    "option_b": "1/8",
+    "option_c": "1/4",
+    "option_d": "1/3",
+    "option_e": "3/8",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Can adlı kişinin bulunduğu heyetler: C(7, 2) = 21; tüm heyetler: C(8, 3) = 56.\r\nAdım 2: Olasılık = 21/56 = 3/8\r\nSonuç: Doğru cevap 3/8, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0691",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "İki hilesiz zar birlikte atılıyor. Üst yüze gelen sayıların toplamının 9 olma olasılığı kaçtır?",
+    "option_a": "1/9",
+    "option_b": "5/36",
+    "option_c": "1/6",
+    "option_d": "2/9",
+    "option_e": "1/3",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: İki zarda 6 · 6 = 36 eş olasılıklı durum vardır.\r\nAdım 2: Toplamı 9 olan ikililer: (3,6), (4,5), (5,4), (6,3) → 4 durum.\r\nAdım 3: Olasılık = 4/36 = 1/9\r\nSonuç: Doğru cevap 1/9, yani A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0692",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "İki hilesiz zar birlikte atılıyor. Üst yüze gelen sayıların toplamının 8 olma olasılığı kaçtır?",
+    "option_a": "5/36",
+    "option_b": "1/6",
+    "option_c": "7/36",
+    "option_d": "5/18",
+    "option_e": "5/12",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: İki zarda 6 · 6 = 36 eş olasılıklı durum vardır.\r\nAdım 2: Toplamı 8 olan ikililer: (2,6), (3,5), (4,4), (5,3), (6,2) → 5 durum.\r\nAdım 3: Olasılık = 5/36 = 5/36\r\nSonuç: Doğru cevap 5/36, yani A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0693",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "Bir torbada 6 kırmızı ve 6 mavi top vardır. Torbadan aynı anda rastgele 2 top çekiliyor. Çekilen topların aynı renkte olma olasılığı kaçtır?",
+    "option_a": "5/22",
+    "option_b": "3/11",
+    "option_c": "4/11",
+    "option_d": "5/11",
+    "option_e": "1/2",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Tüm durumlar: C(12, 2) = 66.\r\nAdım 2: İkisi kırmızı: C(6, 2) = 15; ikisi mavi: C(6, 2) = 15.\r\nAdım 3: Olasılık = (15 + 15) / 66 = 5/11\r\nSonuç: Doğru cevap 5/11, yani D şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0694",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "İki hilesiz zar birlikte atılıyor. Üst yüze gelen sayıların toplamının 6 olma olasılığı kaçtır?",
+    "option_a": "1/12",
+    "option_b": "1/9",
+    "option_c": "5/36",
+    "option_d": "1/6",
+    "option_e": "5/18",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: İki zarda 6 · 6 = 36 eş olasılıklı durum vardır.\r\nAdım 2: Toplamı 6 olan ikililer: (1,5), (2,4), (3,3), (4,2), (5,1) → 5 durum.\r\nAdım 3: Olasılık = 5/36 = 5/36\r\nSonuç: Doğru cevap 5/36, yani C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0695",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "11 kişilik bir gruptan rastgele 3 kişilik bir temsilci heyeti seçilecektir. Mert adlı kişinin bu heyette yer alma olasılığı kaçtır?",
+    "option_a": "1/11",
+    "option_b": "3/11",
+    "option_c": "3/10",
+    "option_d": "1/3",
+    "option_e": "4/11",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Mert adlı kişinin bulunduğu heyetler: C(10, 2) = 45; tüm heyetler: C(11, 3) = 165.\r\nAdım 2: Olasılık = 45/165 = 3/11\r\nSonuç: Doğru cevap 3/11, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0696",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "1, 2, 3, …, 50 sayılarıyla numaralandırılmış 50 karttan rastgele biri çekiliyor. Çekilen kartın numarasının 3 veya 4 ile tam bölünebilme olasılığı kaçtır?",
+    "option_a": "12/25",
+    "option_b": "13/25",
+    "option_c": "14/25",
+    "option_d": "3/5",
+    "option_e": "16/25",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: 3 ile bölünenler: 16; 4 ile bölünenler: 12; ikisiyle birden (EKOK 12) bölünenler: 4.\r\nAdım 2: İstenen: 16 + 12 − 4 = 24.\r\nAdım 3: Olasılık = 24/50 = 12/25\r\nSonuç: Doğru cevap 12/25, yani A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0697",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 432,
+    "exam_type": "lisans",
+    "topic_name": "Olasılık",
+    "question_text": "Hilesiz bir madeni para 4 kez atılıyor. En az bir kez tura gelme olasılığı kaçtır?",
+    "option_a": "1/4",
+    "option_b": "1/2",
+    "option_c": "7/8",
+    "option_d": "15/16",
+    "option_e": "1",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Hiç tura gelmemesi (hepsi yazı): (1/2)^4 = 1/16.\r\nAdım 2: En az bir tura: 1 − 1/16 = 15/16\r\nSonuç: Doğru cevap 15/16, yani D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0698",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "1/7 ÷ 1/2 − 1/6 işleminin sonucu kaçtır?",
+    "option_a": "1/21",
+    "option_b": "1/14",
+    "option_c": "2/21",
+    "option_d": "5/42",
+    "option_e": "3/7",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Önce bölme yapılır; bölme, ikinci kesrin ters çevrilip çarpılmasıdır: 1/7 × 2 = 2/7.\r\nAdım 2: Sonra çıkarma: 2/7 − 1/6 = 5/42.\r\nSonuç: Doğru cevap 5/42, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0699",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "3 + 1/(3 + 1/3) işleminin sonucu kaçtır?",
+    "option_a": "33/10",
+    "option_b": "17/5",
+    "option_c": "7/2",
+    "option_d": "4",
+    "option_e": "19/3",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: En içten başlanır: 3 + 1/3 = 10/3.\r\nAdım 2: 1/(10/3) = 3/10.\r\nAdım 3: 3 + 3/10 = 33/10.\r\nSonuç: Doğru cevap 33/10, yani A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0700",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "1/4, 2/3, 3/4, 6/7, 1/5 sayılarından en küçüğü hangisidir?",
+    "option_a": "3/4",
+    "option_b": "2/3",
+    "option_c": "1/5",
+    "option_d": "1/4",
+    "option_e": "6/7",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Kesirleri karşılaştırmak için ondalık değerlerine bakılabilir: 1/5 ≈ 0,200, 1/4 ≈ 0,250, 2/3 ≈ 0,667, 3/4 ≈ 0,750, 6/7 ≈ 0,857.\r\nAdım 2: Buna göre en küçüğü 1/5 sayısıdır.\r\nSonuç: Doğru cevap 1/5, yani C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0701",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "1/4 ÷ 2/3 − 1/6 işleminin sonucu kaçtır?",
+    "option_a": "1/12",
+    "option_b": "1/8",
+    "option_c": "1/6",
+    "option_d": "5/24",
+    "option_e": "1/2",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Önce bölme yapılır; bölme, ikinci kesrin ters çevrilip çarpılmasıdır: 1/4 × 3/2 = 3/8.\r\nAdım 2: Sonra çıkarma: 3/8 − 1/6 = 5/24.\r\nSonuç: Doğru cevap 5/24, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0702",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "Doluluk oranı 1/4 olan bir su deposuna 15 litre su eklendiğinde deponun doluluk oranı 1/2 oluyor. Deponun tamamı kaç litre su alır?",
+    "option_a": "30",
+    "option_b": "45",
+    "option_c": "54",
+    "option_d": "60",
+    "option_e": "66",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Eklenen su, deponun 1/2 − 1/4 = 1/4 kadarına karşılık gelir.\r\nAdım 2: Deponun tamamı: 15 ÷ 1/4 = 60 litre.\r\nSonuç: Doğru cevap 60, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0703",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "Bir sayının 1/3 ile çarpımı 3 olduğuna göre bu sayı kaçtır?",
+    "option_a": "6",
+    "option_b": "9",
+    "option_c": "10",
+    "option_d": "11",
+    "option_e": "18",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Aranan sayı a olsun: a × 1/3 = 3.\r\nAdım 2: a = 3 ÷ 1/3 = 3 × 3 = 9.\r\nSonuç: Doğru cevap 9, yani B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0704",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "Bir sayının 1/3 ile çarpımı 5 olduğuna göre bu sayı kaçtır?",
+    "option_a": "5",
+    "option_b": "8",
+    "option_c": "13",
+    "option_d": "14",
+    "option_e": "15",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Aranan sayı a olsun: a × 1/3 = 5.\r\nAdım 2: a = 5 ÷ 1/3 = 5 × 3 = 15.\r\nSonuç: Doğru cevap 15, yani E şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0705",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "2 + 1/(1 + 1/6) işleminin sonucu kaçtır?",
+    "option_a": "3/7",
+    "option_b": "15/7",
+    "option_c": "20/7",
+    "option_d": "19/6",
+    "option_e": "8",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: En içten başlanır: 1 + 1/6 = 7/6.\r\nAdım 2: 1/(7/6) = 6/7.\r\nAdım 3: 2 + 6/7 = 20/7.\r\nSonuç: Doğru cevap 20/7, yani C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0706",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "1/2 + 3/7 × 1/6 işleminin sonucu kaçtır?",
+    "option_a": "8/21",
+    "option_b": "43/84",
+    "option_c": "4/7",
+    "option_d": "5/7",
+    "option_e": "23/21",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: İşlem önceliği gereği önce çarpma yapılır: 3/7 × 1/6 = 1/14.\r\nAdım 2: Sonra toplama: 1/2 + 1/14 = 4/7.\r\nSonuç: Doğru cevap 4/7, yani C şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0707",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "1/3 + 3/4 × 1/2 işleminin sonucu kaçtır?",
+    "option_a": "17/24",
+    "option_b": "3/4",
+    "option_c": "19/24",
+    "option_d": "11/12",
+    "option_e": "19/12",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: İşlem önceliği gereği önce çarpma yapılır: 3/4 × 1/2 = 3/8.\r\nAdım 2: Sonra toplama: 1/3 + 3/8 = 17/24.\r\nSonuç: Doğru cevap 17/24, yani A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0708",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "Doluluk oranı 1/4 olan bir su deposuna 35 litre su eklendiğinde deponun doluluk oranı 1/2 oluyor. Deponun tamamı kaç litre su alır?",
+    "option_a": "70",
+    "option_b": "105",
+    "option_c": "112",
+    "option_d": "126",
+    "option_e": "140",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Eklenen su, deponun 1/2 − 1/4 = 1/4 kadarına karşılık gelir.\r\nAdım 2: Deponun tamamı: 35 ÷ 1/4 = 140 litre.\r\nSonuç: Doğru cevap 140, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0709",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "1 + 1/(3 + 1/4) işleminin sonucu kaçtır?",
+    "option_a": "2/7",
+    "option_b": "8/7",
+    "option_c": "15/13",
+    "option_d": "16/13",
+    "option_e": "17/13",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: En içten başlanır: 3 + 1/4 = 13/4.\r\nAdım 2: 1/(13/4) = 4/13.\r\nAdım 3: 1 + 4/13 = 17/13.\r\nSonuç: Doğru cevap 17/13, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0710",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "2/3, 3/7, 7/11, 9/10, 2/5 sayılarından en büyüğü hangisidir?",
+    "option_a": "2/5",
+    "option_b": "9/10",
+    "option_c": "3/7",
+    "option_d": "7/11",
+    "option_e": "2/3",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Kesirleri karşılaştırmak için ondalık değerlerine bakılabilir: 2/5 ≈ 0,400, 3/7 ≈ 0,429, 7/11 ≈ 0,636, 2/3 ≈ 0,667, 9/10 ≈ 0,900.\r\nAdım 2: Buna göre en büyüğü 9/10 sayısıdır.\r\nSonuç: Doğru cevap 9/10, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0711",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "3/4 + 3/4 × 1/2 işleminin sonucu kaçtır?",
+    "option_a": "17/16",
+    "option_b": "9/8",
+    "option_c": "5/4",
+    "option_d": "11/8",
+    "option_e": "2",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: İşlem önceliği gereği önce çarpma yapılır: 3/4 × 1/2 = 3/8.\r\nAdım 2: Sonra toplama: 3/4 + 3/8 = 9/8.\r\nSonuç: Doğru cevap 9/8, yani B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0712",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 417,
+    "exam_type": "lisans",
+    "topic_name": "Rasyonel Sayılar",
+    "question_text": "Bir sayının 4/7 ile çarpımı 32 olduğuna göre bu sayı kaçtır?",
+    "option_a": "56",
+    "option_b": "61",
+    "option_c": "63",
+    "option_d": "112",
+    "option_e": "128",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Aranan sayı a olsun: a × 4/7 = 32.\r\nAdım 2: a = 32 ÷ 4/7 = 32 × 7/4 = 56.\r\nSonuç: Doğru cevap 56, yani A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0713",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "4, 9, 19, 39, ? dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "59",
+    "option_b": "77",
+    "option_c": "78",
+    "option_d": "79",
+    "option_e": "80",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Her terim, bir önceki terimin 2 katının 1 fazlasıdır: 4·2+1 = 9, 9·2+1 = 19, 19·2+1 = 39.\r\nAdım 2: ? = 39·2+1 = 79.\r\nSonuç: Doğru cevap 79, yani D şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0714",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "3, 8, 15, 24, ? dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "35",
+    "option_b": "36",
+    "option_c": "38",
+    "option_d": "41",
+    "option_e": "48",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Terimler n² − 1 kuralına uyar (n = 2, 3, 4, …): 2²−1 = 3, 3²−1 = 8, 4²−1 = 15, 5²−1 = 24.\r\nAdım 2: Sıradaki n = 6 için ? = 6²−1 = 35.\r\nSonuç: Doğru cevap 35, yani A şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0715",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "2, 26, 4, 22, 6, 18, 8, ? dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "4",
+    "option_b": "10",
+    "option_c": "14",
+    "option_d": "15",
+    "option_e": "18",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Tek sıradaki terimler 2, 4, 6, 8 biçiminde 2'er artar; çift sıradakiler 26, 22, 18 biçiminde azalır.\r\nAdım 2: Çift sıradaki terimler 4 azaldığından ? = 18 − 4 = 14.\r\nSonuç: Doğru cevap 14, yani C şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0716",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "Aşağıdaki sayı üçlülerinin her birinde üçüncü sayı, ilk iki sayıdan aynı kurala göre elde edilmiştir: (2, 5, 17), (7, 3, 31), (7, 5, ?). Buna göre ? yerine hangi sayı gelmelidir?",
+    "option_a": "29",
+    "option_b": "36",
+    "option_c": "44",
+    "option_d": "47",
+    "option_e": "54",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Kural: üçüncü sayı ilk iki sayının çarpımı ile toplamının toplamı ile bulunur (a · b + a + b). Kontrol: 2, 5 → 17, 7, 3 → 31.\r\nAdım 2: (7, 5) için ? = 47.\r\nSonuç: Doğru cevap 47, yani D şıkkıdır.",
+    "difficulty": 3,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0717",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "5, ?, 45, 135, 405 dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "8",
+    "option_b": "13",
+    "option_c": "14",
+    "option_d": "15",
+    "option_e": "20",
+    "correct_option": "D",
+    "explanation": "Çözüm:\r\nAdım 1: Her terim bir öncekinin 3 katıdır: 5 → 15 → 45 → 135 → 405.\r\nAdım 2: ? = 5 · 3 = 15 (kontrol: 15 · 3 = 45).\r\nSonuç: Doğru cevap 15, yani D şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0718",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "1, 4, 11, 22, 37, ? dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "53",
+    "option_b": "56",
+    "option_c": "57",
+    "option_d": "60",
+    "option_e": "61",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Ardışık terimler arasındaki farklar: 3, 7, 11, 15; farklar 4 artmaktadır.\r\nAdım 2: Sıradaki fark 19 olduğundan ? = 37 + 19 = 56.\r\nSonuç: Doğru cevap 56, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0719",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "2, 7, 14, 23, ? dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "25",
+    "option_b": "28",
+    "option_c": "31",
+    "option_d": "32",
+    "option_e": "34",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Terimler n² − 2 kuralına uyar (n = 2, 3, 4, …): 2²−2 = 2, 3²−2 = 7, 4²−2 = 14, 5²−2 = 23.\r\nAdım 2: Sıradaki n = 6 için ? = 6²−2 = 34.\r\nSonuç: Doğru cevap 34, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0720",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "9, 10, 14, 21, 31, ? dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "41",
+    "option_b": "42",
+    "option_c": "44",
+    "option_d": "45",
+    "option_e": "47",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Ardışık terimler arasındaki farklar: 1, 4, 7, 10; farklar 3 artmaktadır.\r\nAdım 2: Sıradaki fark 13 olduğundan ? = 31 + 13 = 44.\r\nSonuç: Doğru cevap 44, yani C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0721",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "5, 11, 23, 47, ? dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "93",
+    "option_b": "94",
+    "option_c": "95",
+    "option_d": "96",
+    "option_e": "104",
+    "correct_option": "C",
+    "explanation": "Çözüm:\r\nAdım 1: Her terim, bir önceki terimin 2 katının 1 fazlasıdır: 5·2+1 = 11, 11·2+1 = 23, 23·2+1 = 47.\r\nAdım 2: ? = 47·2+1 = 95.\r\nSonuç: Doğru cevap 95, yani C şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0722",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "3, ?, 27, 81, 243 dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "9",
+    "option_b": "10",
+    "option_c": "12",
+    "option_d": "15",
+    "option_e": "24",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Her terim bir öncekinin 3 katıdır: 3 → 9 → 27 → 81 → 243.\r\nAdım 2: ? = 3 · 3 = 9 (kontrol: 9 · 3 = 27).\r\nSonuç: Doğru cevap 9, yani A şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0723",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "5, 13, 37, 109, ? dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "181",
+    "option_b": "261",
+    "option_c": "293",
+    "option_d": "323",
+    "option_e": "325",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Her terim, bir önceki terimin 3 katının 2 eksiğidir: 5·3-2 = 13, 13·3-2 = 37, 37·3-2 = 109.\r\nAdım 2: ? = 109·3-2 = 325.\r\nSonuç: Doğru cevap 325, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0724",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "1, 6, 13, 22, ? dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "24",
+    "option_b": "27",
+    "option_c": "30",
+    "option_d": "31",
+    "option_e": "33",
+    "correct_option": "E",
+    "explanation": "Çözüm:\r\nAdım 1: Terimler n² − 3 kuralına uyar (n = 2, 3, 4, …): 2²−3 = 1, 3²−3 = 6, 4²−3 = 13, 5²−3 = 22.\r\nAdım 2: Sıradaki n = 6 için ? = 6²−3 = 33.\r\nSonuç: Doğru cevap 33, yani E şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0725",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "2, 7, 22, 67, ? dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "201",
+    "option_b": "202",
+    "option_c": "203",
+    "option_d": "222",
+    "option_e": "242",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Her terim, bir önceki terimin 3 katının 1 fazlasıdır: 2·3+1 = 7, 7·3+1 = 22, 22·3+1 = 67.\r\nAdım 2: ? = 67·3+1 = 202.\r\nSonuç: Doğru cevap 202, yani B şıkkıdır.",
+    "difficulty": 2,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0726",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "1, 2, 4, ?, 16 dizisinde ? yerine hangi sayı gelmelidir?",
+    "option_a": "6",
+    "option_b": "8",
+    "option_c": "9",
+    "option_d": "10",
+    "option_e": "14",
+    "correct_option": "B",
+    "explanation": "Çözüm:\r\nAdım 1: Her terim bir öncekinin 2 katıdır: 1 → 2 → 4 → 8 → 16.\r\nAdım 2: ? = 4 · 2 = 8 (kontrol: 8 · 2 = 16).\r\nSonuç: Doğru cevap 8, yani B şıkkıdır.",
+    "difficulty": 1,
+    "year": null
+  },
+  {
+    "uid": "kpss-matematik-0727",
+    "levels": [
+      "lisans",
+      "onlisans"
+    ],
+    "topic_id": 434,
+    "exam_type": "lisans",
+    "topic_name": "Sayısal Mantık",
+    "question_text": "Aşağıdaki sayı üçlülerinin her birinde üçüncü sayı, ilk iki sayıdan aynı kurala göre elde edilmiştir: (6, 1, 14), (3, 5, 16), (6, 5, ?). Buna göre ? yerine hangi sayı gelmelidir?",
+    "option_a": "22",
+    "option_b": "24",
+    "option_c": "27",
+    "option_d": "31",
+    "option_e": "41",
+    "correct_option": "A",
+    "explanation": "Çözüm:\r\nAdım 1: Kural: üçüncü sayı ilk iki sayının toplamının 2 katı ile bulunur ((a + b) · 2). Kontrol: 6, 1 → 14, 3, 5 → 16.\r\nAdım 2: (6, 5) için ? = 22.\r\nSonuç: Doğru cevap 22, yani A şıkkıdır.",
+    "difficulty": 3,
+    "year": null
   }
 ]
