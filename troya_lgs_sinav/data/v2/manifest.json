@@ -1,0 +1,144 @@
+{
+  "app": "troya_lgs_sinav",
+  "compression": "gzip",
+  "content_version": 4,
+  "files": {
+    "blueprints.json": {
+      "pkg": "blueprints.json.pkg",
+      "raw_sha256": "080aee28425ca9411f47c52f2400f2ea3596535f88f6286729c5fc71a5a9b526",
+      "raw_size": 3106,
+      "sha256": "89e8c97d7e620462983d793a7781ac19c18a27291789cb8cce622f46ff23c28c",
+      "size": 516
+    },
+    "gunun-bilgileri.json": {
+      "pkg": "gunun-bilgileri.json.pkg",
+      "raw_sha256": "871dbb43f89d6f5262f3cc4c5aed87ed2619549bb6a09c4114eca10f6fe6702f",
+      "raw_size": 4427,
+      "sha256": "b6128e38016a358a53cccf98a791bc866c00f56a5844c3d247f99f64763fa02b",
+      "size": 2323
+    },
+    "questions/din-kulturu.json": {
+      "pkg": "questions/din-kulturu.json.pkg",
+      "raw_sha256": "d59de022f8d66aca013051548e103d5b1ed41a6b1abceb3a97415480726f67b4",
+      "raw_size": 927177,
+      "sha256": "c4e1df97f7bfdad749ddfbc26fca6b88afc3b6ddf170cab556a11d42f5aa83a5",
+      "size": 199524
+    },
+    "questions/fen-bilimleri.json": {
+      "pkg": "questions/fen-bilimleri.json.pkg",
+      "raw_sha256": "6a6ed32a19696410b6726273f22aae71d6ae8573d698dfb9e006bd06df684c9d",
+      "raw_size": 1333127,
+      "sha256": "b86a7660a5ce8c99ed7c96f27acf326adbe6704dda5bd2e7088f3cb3311677d7",
+      "size": 246697
+    },
+    "questions/ingilizce.json": {
+      "pkg": "questions/ingilizce.json.pkg",
+      "raw_sha256": "44885076f8cc9a40a5fd15e99d5f3865cfd74c1beebf6fafbb781e80aa535b49",
+      "raw_size": 1748175,
+      "sha256": "4dc1155e550795928bf696fb86bd627295948c1d7337a840bc74c8a5495e575b",
+      "size": 421712
+    },
+    "questions/inkilap-tarihi.json": {
+      "pkg": "questions/inkilap-tarihi.json.pkg",
+      "raw_sha256": "459956dea089b8821d3f5bff4e8388890b8a5aff228734cc8d6906a6c7a0bf00",
+      "raw_size": 1418365,
+      "sha256": "e964e361128344ce7fa2e58f561c6c21b54b95cc22aba03f1a3ecc8e58e393a9",
+      "size": 282110
+    },
+    "questions/matematik.json": {
+      "pkg": "questions/matematik.json.pkg",
+      "raw_sha256": "201692706fa5d9efe40a696b57934f1e9f8f2f6bbfc94573a89f2c45c5bd22db",
+      "raw_size": 1793063,
+      "sha256": "89e3dac444ee21a3cd46ef347fd61ff5f0444d7efdbe9834e7c42775c29b2601",
+      "size": 229388
+    },
+    "questions/turkce.json": {
+      "pkg": "questions/turkce.json.pkg",
+      "raw_sha256": "21aaac7293b89f429fae1aa78f2a2b39b9bff454fd9dacb784efa202da1acfed",
+      "raw_size": 2037518,
+      "sha256": "406aa03a174e806d76a61d77e982d1099a81a401ce3cfc63b1a4bfe4e182c803",
+      "size": 394033
+    },
+    "sinav.json": {
+      "pkg": "sinav.json.pkg",
+      "raw_sha256": "fc6fd78538dc1e6fbc07238dac310b87363415c27f69f1fcfb29444a89996d94",
+      "raw_size": 193,
+      "sha256": "0bd885ae96358cbeabc6f1f662c7821c3d9a04d108dd0d81f1416af32cff8e64",
+      "size": 117
+    },
+    "subjects.json": {
+      "pkg": "subjects.json.pkg",
+      "raw_sha256": "29d40d209705528f1e821489e0e55f7775da9ebb1721074d33f3d165c0bfe06a",
+      "raw_size": 1247,
+      "sha256": "77fc681df713f02f1a51ecae10b326013e013b1cfdb32209fd1df85a3055d96b",
+      "size": 339
+    },
+    "topics.json": {
+      "pkg": "topics.json.pkg",
+      "raw_sha256": "294ea21e865017978b94e8004b34c4f034a363526de200fb2b71d2374e205c4b",
+      "raw_size": 11923,
+      "sha256": "89a12ef6dbba1698bcf13156b2db95bb971345bd420311c48f450da294e51dde",
+      "size": 1277
+    },
+    "topics/din-kulturu.json": {
+      "pkg": "topics/din-kulturu.json.pkg",
+      "raw_sha256": "9af331c4ec9779758c2e572030cdacdb1b9d59c03063e56e187db2ce9b012a80",
+      "raw_size": 7631,
+      "sha256": "4eadd66cd98c7f43e8d8d6ee7d97e638ae3e1a8d8f29ee254c7cad7697767792",
+      "size": 3394
+    },
+    "topics/fen-bilimleri.json": {
+      "pkg": "topics/fen-bilimleri.json.pkg",
+      "raw_sha256": "ff296b8254900fe420b17617641dfafb187730148584123b52a4433a14db47ee",
+      "raw_size": 11837,
+      "sha256": "64810bcc2dc6fa18dc7fd26451d3cb70d78e9e3925735bfb52e349e662169a5b",
+      "size": 5035
+    },
+    "topics/ingilizce.json": {
+      "pkg": "topics/ingilizce.json.pkg",
+      "raw_sha256": "f701335e52c8f31fdd41450c6b29af291c318c93c39434cc190f0cc133c861e2",
+      "raw_size": 7975,
+      "sha256": "8d7ed197c9bb26b26678ae94aa770966a974cae4c17c5b8fc1c63dd4a0dc0e51",
+      "size": 3646
+    },
+    "topics/inkilap-tarihi.json": {
+      "pkg": "topics/inkilap-tarihi.json.pkg",
+      "raw_sha256": "53cfe481353e4bf0b8de58f9c1245101a0d52b9be74f3eae2f10f40fda5b74a4",
+      "raw_size": 13068,
+      "sha256": "97b70026b48774f6e74a0154828e8b918ef40c401be3ea6c6062c871d6784e2f",
+      "size": 5458
+    },
+    "topics/matematik.json": {
+      "pkg": "topics/matematik.json.pkg",
+      "raw_sha256": "d1003ba8cbd65978dd5e7154df05342d27541a54d8334b37553f4477333e83e4",
+      "raw_size": 11555,
+      "sha256": "ca878108071b7a17ca3d9b8dca42f11a9b742202e8021ab392ea4329d8164539",
+      "size": 4462
+    },
+    "topics/turkce.json": {
+      "pkg": "topics/turkce.json.pkg",
+      "raw_sha256": "abf4a33ea5ba9658facf5d8c31bf3db76fab234d783522ec1bf720dbfdbe2fde",
+      "raw_size": 16378,
+      "sha256": "a4e8d0891e2f22246c6885db613677b26ed97759b1f8a7855c9f38779c8fe198",
+      "size": 6572
+    },
+    "tr-provinces.json": {
+      "pkg": "tr-provinces.json.pkg",
+      "raw_sha256": "c5a41fe32e60b2d66009215ae1cd785d0991d1bd44f0a80f38cd480e68ddcbca",
+      "raw_size": 89142,
+      "sha256": "98c4f694f37ab9c15003d8e2df109828ee0f76e2ffd24a92e28487b40a7a6453",
+      "size": 29771
+    },
+    "world-continents.json": {
+      "pkg": "world-continents.json.pkg",
+      "raw_sha256": "bf6fd397e16962b6ce03f766bc74c0a95defc228531d589fe737e85f13eb806f",
+      "raw_size": 13531,
+      "sha256": "d744e1ccfae84f075a184d33b55e3d45095ecd581b66cb69ed49f9a85e5f01d8",
+      "size": 1353
+    }
+  },
+  "generated_at": "2026-12-06T08:57:55Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}

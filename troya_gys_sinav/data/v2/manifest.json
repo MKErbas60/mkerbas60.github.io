@@ -1,0 +1,165 @@
+{
+  "app": "troya_gys_sinav",
+  "compression": "gzip",
+  "content_version": 1,
+  "files": {
+    "blueprints.json": {
+      "pkg": "blueprints.json.pkg",
+      "raw_sha256": "5873152dc0241b7da17a7aeb51f9c6753fe1d88d5c4bc77e9067fb416a02e590",
+      "raw_size": 14397,
+      "sha256": "677b6ac6526fd1468cf746ea228a9523553690049f0ad5ae140a698e886d31f3",
+      "size": 1126
+    },
+    "questions/3071-sayili-dilekce-hakkinin-kullanilmasina-dair-kanun.json": {
+      "pkg": "questions/3071-sayili-dilekce-hakkinin-kullanilmasina-dair-kanun.json.pkg",
+      "raw_sha256": "14b903eae865773de4d170faa4c7c714ab35a4fa73d6a1102ab852d82e12532f",
+      "raw_size": 67918,
+      "sha256": "f0db609f56cc6bd8cfa60004e6e6640357c9f695d6e924bdcfd1353d5506a435",
+      "size": 9666
+    },
+    "questions/4483-sayili-memurlar-ve-diger-kamu-gorevlilerinin-yargilanmasi-hakkinda-kanun.json": {
+      "pkg": "questions/4483-sayili-memurlar-ve-diger-kamu-gorevlilerinin-yargilanmasi-hakkinda-kanun.json.pkg",
+      "raw_sha256": "f6c8d055d67e1f8201320612f010acc512b7b21905eeee1cbd61bcd90bb54ec7",
+      "raw_size": 76758,
+      "sha256": "90974a9527795cf57a1f1b0181b89a332de17da4f33421c0a3ede8964a2c04a6",
+      "size": 11873
+    },
+    "questions/4734-sayili-kamu-ihale-kanunu.json": {
+      "pkg": "questions/4734-sayili-kamu-ihale-kanunu.json.pkg",
+      "raw_sha256": "7ea5b444f29e1a681b298a3c6f978fe7edea178f29d2b7b7064c5d94d50953c3",
+      "raw_size": 78209,
+      "sha256": "ef755fd3290726ee4649cda1b5b97cbe3a574eb0fcb41de5a51c2f9da763ce66",
+      "size": 13552
+    },
+    "questions/4982-sayili-bilgi-edinme-hakki-kanunu.json": {
+      "pkg": "questions/4982-sayili-bilgi-edinme-hakki-kanunu.json.pkg",
+      "raw_sha256": "20709a52d566b5e1df4ee303744357b2534249a2e50fc6fed4b11034935db9bd",
+      "raw_size": 150300,
+      "sha256": "3f83ac3c2dd6f00bde7b2bcbd95aae2283e502fc000c9a0cb22c4f52f3242612",
+      "size": 26934
+    },
+    "questions/5018-sayili-kamu-mali-yonetimi-ve-kontrol-kanunu.json": {
+      "pkg": "questions/5018-sayili-kamu-mali-yonetimi-ve-kontrol-kanunu.json.pkg",
+      "raw_sha256": "875036183e175fdf359310b69aa477beb59623237de9b7e880b8bdc9fbebe3bc",
+      "raw_size": 118960,
+      "sha256": "b83a0c8a3ac755573dd9956ec2bfec0ea5091df9d60243be03e7b93f1b9de857",
+      "size": 21715
+    },
+    "questions/6331-sayili-is-sagligi-ve-guvenligi-kanunu.json": {
+      "pkg": "questions/6331-sayili-is-sagligi-ve-guvenligi-kanunu.json.pkg",
+      "raw_sha256": "41e02392b1eae9b63e2a257dd719c37f02429e263178f220bfa520f06c573de1",
+      "raw_size": 167616,
+      "sha256": "1f4c8715ad6f6a1d84065e6052017843946929d0f0dd5a684fc1727a6d245b7a",
+      "size": 30459
+    },
+    "questions/657-sayili-devlet-memurlari-kanunu.json": {
+      "pkg": "questions/657-sayili-devlet-memurlari-kanunu.json.pkg",
+      "raw_sha256": "a2d04729b7a3ce7d8efcefc765c9a8cb334a031ed1b2ed1bffd683bdbd7c578b",
+      "raw_size": 169875,
+      "sha256": "59270a74003b2d12f014ccb833877ddff8106afb67d672ed5118f18d6add0fe2",
+      "size": 29857
+    },
+    "questions/6698-sayili-kisisel-verilerin-korunmasi-kanunu.json": {
+      "pkg": "questions/6698-sayili-kisisel-verilerin-korunmasi-kanunu.json.pkg",
+      "raw_sha256": "9437d02dbdcfaceabf95d8ae3dcb38765267efae1a165ab11c7384d0c7b3a854",
+      "raw_size": 156950,
+      "sha256": "aa75ea21c497471bab29acd3f872f98c837da5e00c21c84f9d914f5bc9ebd9d3",
+      "size": 26816
+    },
+    "questions/7201-sayili-tebligat-kanunu.json": {
+      "pkg": "questions/7201-sayili-tebligat-kanunu.json.pkg",
+      "raw_sha256": "476410be65ac5381bdc8d0c3458be411861e00470c633a40b107c2e0a8b91257",
+      "raw_size": 154370,
+      "sha256": "0207e2d7fdf55db73cd5d9b0aa9431011b41a3798c02b58f939400fdc26c1135",
+      "size": 26978
+    },
+    "questions/7315-sayili-guvenlik-sorusturmasi-ve-arsiv-arastirmasi-kanunu.json": {
+      "pkg": "questions/7315-sayili-guvenlik-sorusturmasi-ve-arsiv-arastirmasi-kanunu.json.pkg",
+      "raw_sha256": "4343e6587966f284b03cae2f4b1c11befc04b48160f82537fdb3c099cabb97cb",
+      "raw_size": 165309,
+      "sha256": "77d2f63e5ab14567152342fb12423567e55a0dd61c257fe4ec5cf519e18f42b6",
+      "size": 26336
+    },
+    "questions/ataturk-ilkeleri-ve-inkilap-tarihi.json": {
+      "pkg": "questions/ataturk-ilkeleri-ve-inkilap-tarihi.json.pkg",
+      "raw_sha256": "7b31ee00ca8528cbbede41af9e6e9627d47d6b294d821b193a4dff0fcbcd1afd",
+      "raw_size": 221640,
+      "sha256": "985db85f1d1690f9b56c636f4a8a3eb21c840f02b4c3f75374d66d7bc198bf34",
+      "size": 32830
+    },
+    "questions/devlet-memurlarinin-sikayet-ve-muracaatlari-hakkinda-yonetmelik.json": {
+      "pkg": "questions/devlet-memurlarinin-sikayet-ve-muracaatlari-hakkinda-yonetmelik.json.pkg",
+      "raw_sha256": "aa9fc7439ff7240e8fe6b699b17cde55e89cf3e034e9f38cc295defc5ce03986",
+      "raw_size": 77812,
+      "sha256": "868ff9065c761281ddbf4c69d22fee7efd47f831a74b8b1fec36237214d9d861",
+      "size": 13869
+    },
+    "questions/genel-kultur-ve-genel-yetenek.json": {
+      "pkg": "questions/genel-kultur-ve-genel-yetenek.json.pkg",
+      "raw_sha256": "41c409359be9c9ee260c1651d538cca2f9547f11ae572a2cc5809f23a94bdac8",
+      "raw_size": 5726,
+      "sha256": "f32deb4de1a5f7dc193a4028450a1f47f8889aed2026fe2fda834168e90a9489",
+      "size": 1424
+    },
+    "questions/kamu-gorevlileri-etik-davranis-ilkeleri-ile-basvuru-usul-ve-esaslari-hakkinda-yonetmelik.json": {
+      "pkg": "questions/kamu-gorevlileri-etik-davranis-ilkeleri-ile-basvuru-usul-ve-esaslari-hakkinda-yonetmelik.json.pkg",
+      "raw_sha256": "b128823976821994a54a248061bb3e32c03cace0afd6b64a30542d1e1ddf1c2c",
+      "raw_size": 168874,
+      "sha256": "20de6399ef8e54ce2bcc50daeca7d02e6ccf6c09c3111b2861deaaf6d99535cb",
+      "size": 28454
+    },
+    "questions/mal-bildiriminde-bulunulmasi-hakkinda-yonetmelik.json": {
+      "pkg": "questions/mal-bildiriminde-bulunulmasi-hakkinda-yonetmelik.json.pkg",
+      "raw_sha256": "bf57e96fda4b6d09db8533d441fd37b3a54a6e74b77da7502b8e60f0d2be9403",
+      "raw_size": 116248,
+      "sha256": "2dbbccb5a74cff61497a564eb9ccd6e44209efb5f3c190101c0bee37ed8fe0b2",
+      "size": 20314
+    },
+    "questions/resmi-yazismalarda-uygulanacak-usul-ve-esaslar-hakkinda-yonetmelik.json": {
+      "pkg": "questions/resmi-yazismalarda-uygulanacak-usul-ve-esaslar-hakkinda-yonetmelik.json.pkg",
+      "raw_sha256": "aa118e738326bf08a614e5aca5d763585239ac05f565fa18fff2f07993b20ef2",
+      "raw_size": 117836,
+      "sha256": "2b2b295d44fde0e848b015df525d1289dabb8f6424c9e69b4b30ffd6c61d3bb7",
+      "size": 19550
+    },
+    "questions/turkce-ve-dil-bilgisi.json": {
+      "pkg": "questions/turkce-ve-dil-bilgisi.json.pkg",
+      "raw_sha256": "babe5f860c224dce0a34569f621753adb591085589d3de43fe82ac210710ec90",
+      "raw_size": 40210,
+      "sha256": "279b87e033f6fdbd04cf6e02a0b9b2f727d07b4d05552a7b3f7ee3ae9f530932",
+      "size": 8767
+    },
+    "questions/turkiye-cumhuriyeti-anayasasi.json": {
+      "pkg": "questions/turkiye-cumhuriyeti-anayasasi.json.pkg",
+      "raw_sha256": "5678783a7079101a5b5fc8fc220bc401d0d7e2b1efae89c65e16ac3a95b979f8",
+      "raw_size": 169784,
+      "sha256": "bdf23c077223a4b944dac44e8a253473362d3b6c82f405ac5020832cfd119f67",
+      "size": 30402
+    },
+    "sinav.json": {
+      "pkg": "sinav.json.pkg",
+      "raw_sha256": "56291ef825bf0f1d7b380aa897e5f67c9780c0042092a178cc4ea55437995d07",
+      "raw_size": 440,
+      "sha256": "1bb846a35bed0755de187efde30452caede6ab7ac5a0ae8c151f3f1cd57bab2f",
+      "size": 206
+    },
+    "subjects.json": {
+      "pkg": "subjects.json.pkg",
+      "raw_sha256": "5fdcb479b9b268a4060b34a3c065203a50124062eea4acf91e9c30fdd11081ea",
+      "raw_size": 7479,
+      "sha256": "8ad38f387aec660bfb0a6a363a27aac6b2a2b6f77784d65144b07d05d0c849df",
+      "size": 1709
+    },
+    "topics.json": {
+      "pkg": "topics.json.pkg",
+      "raw_sha256": "c1f820b48db7872d5273d3e8f10501ef5779e4a4f0f80c8f14866a2add5b739e",
+      "raw_size": 103776,
+      "sha256": "076bfe6fe607f088b86955d3a7421f3b44e547b5ff2a7afcfc4fcdb273999dd8",
+      "size": 9718
+    }
+  },
+  "generated_at": "2026-12-06T08:57:56Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}
