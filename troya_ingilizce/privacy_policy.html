@@ -61,7 +61,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <li>Kart tekrarı durumu, ezber seviyeleri, günün kart seçimi, alıştırma sonuçları, hatalar, günlük hedef ve seri</li>
 <li>Favoriler, oluşturduğunuz kelime listeleri ve kendi eklediğiniz kelimeler</li>
 <li>Seviye, aksan, okunuş, ses ve hatırlatma ayarları</li>
-<li>İsteğe bağlı: sizin aldığınız yedek dosyası (yalnızca siz paylaşır veya dışa aktarırsanız cihazdan çıkar)</li>
+<li>İsteğe bağlı: sizin aldığınız yedek dosyası (yalnızca siz paylaşır, dışa aktarır veya kendi Google Drive hesabınıza yüklerseniz cihazdan çıkar)</li>
 </ul>
 <h2>3. Üçüncü Taraf Hizmetler ve Paylaşılan Veriler</h2>
 <p>Uygulama aşağıdaki hizmetlerle iletişim kurar. Her internet isteğinde olduğu gibi IP adresiniz ilgili sağlayıcıya ulaşır. Bu hizmetlerin veri işlemesi kendi gizlilik politikalarına tabidir.</p>
@@ -70,6 +70,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><strong>Google AdMob</strong> (Google LLC)</td><td>Reklam gösterimi, reklam ölçümü ve dolandırıcılığın önlenmesi</td><td>Reklam Kimliği (AD_ID), IP adresi ve buna dayalı yaklaşık konum (ülke/şehir), cihaz modeli, işletim sistemi, dil, uygulama sürümü ve reklam etkileşimleri (gösterim/tıklama).</td></tr>
 <tr><td><strong>Google User Messaging Platform (UMP)</strong></td><td>AB/AEA, Birleşik Krallık ve İsviçre'de reklam rızasının alınması</td><td>Rıza tercihiniz (cihazda saklanır) ve rıza formunun gösterilmesi için gereken teknik bilgiler.</td></tr>
 <tr><td><strong>Google Play</strong> (Google LLC)</td><td>Uygulama içi güncelleme kontrolü ve uygulamayı değerlendirme penceresi</td><td>Google Play'in standart güncelleme/değerlendirme istekleri; bu veriler Google tarafından işlenir.</td></tr>
+<tr><td><strong>Google Drive</strong> (Google LLC) — <em>isteğe bağlı</em></td><td>Yedeğin kendi Google Drive hesabınıza yüklenmesi ve geri yüklenmesi</td><td>Belirlediğiniz parolayla cihazda şifrelenmiş yedek dosyası. Uygulama yalnızca kendi gizli uygulama klasörüne (<code>drive.appdata</code>) erişir; Drive'daki diğer dosyalarınızı göremez. Biz yedeğinizi göremeyiz.</td></tr>
 <tr><td><strong>Cihazın konuşma tanıma hizmeti</strong> (ör. Google) — <em>isteğe bağlı</em></td><td>Telaffuz alıştırmasında söylediğiniz cümlenin yazıya çevrilmesi</td><td>Yalnızca mikrofon düğmesine bastığınızda ses, cihazınızdaki konuşma tanıma hizmetine iletilir; hizmet sağlayıcı sesi kendi sunucularında işleyebilir. Uygulama ses kaydını saklamaz ve bize göndermez.</td></tr>
 </table>
 <p>Kişisel verilerinizi <strong>satmayız, kiralamayız</strong> ve yukarıda sayılanlar dışında hiçbir üçüncü tarafla paylaşmayız. Paylaş düğmesini kullandığınızda içerik yalnızca sizin seçtiğiniz uygulamaya aktarılır.</p>
@@ -89,6 +90,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><code>WAKE_LOCK, FOREGROUND_SERVICE, VIBRATE</code></td><td>Kütüphanelerin (reklam SDK'sı, arka plan görev yöneticisi) otomatik eklediği teknik izinler; kişisel veriye erişim sağlamaz.</td></tr>
 <tr><td><code>POST_NOTIFICATIONS</code></td><td>Hatırlatıcı bildirimlerini göstermek (Android 13+ için sizden izin istenir).</td></tr>
 <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Cihaz yeniden başladığında günlük hatırlatmayı yeniden kurmak.</td></tr>
+<tr><td><code>FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK, WAKE_LOCK</code></td><td>Eller serbest dinlemenin ekran kapalıyken de sürmesi ve bildirimden yönetilmesi.</td></tr>
 <tr><td><code>RECORD_AUDIO</code></td><td>Yalnızca telaffuz alıştırmasında, siz başlattığınızda konuşmanızı dinlemek.</td></tr>
 </table>
 <p><strong>İstenmeyen izinler:</strong> Konum, kamera, kişiler, SMS, arama kayıtları veya dosyalara geniş erişim izni istenmez.</p>
@@ -134,7 +136,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <li>Flashcard review state, memorisation levels, daily card selection, exercise results, mistakes, daily goal and streak</li>
 <li>Favourites, the word lists you create and the words you add yourself</li>
 <li>Level, accent, pronunciation, voice and reminder settings</li>
-<li>Optional: a backup file you create (it leaves the device only if you share or export it)</li>
+<li>Optional: a backup file you create (it leaves the device only if you share, export or upload it to your own Google Drive)</li>
 </ul>
 <h2>3. Third-Party Services and Shared Data</h2>
 <p>The App communicates with the following services. As with any internet request, your IP address reaches the provider. Their processing is governed by their own privacy policies.</p>
@@ -143,6 +145,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><strong>Google AdMob</strong> (Google LLC)</td><td>Serving and measuring ads and preventing fraud</td><td>Advertising ID (AD_ID), IP address and approximate location derived from it (country/city), device model, OS, language, app version and ad interactions (impressions/clicks).</td></tr>
 <tr><td><strong>Google User Messaging Platform (UMP)</strong></td><td>Collecting ad consent in the EU/EEA, UK and Switzerland</td><td>Your consent choice (stored on the device) and technical data needed to display the consent form.</td></tr>
 <tr><td><strong>Google Play</strong> (Google LLC)</td><td>In-app update checks and the in-app review prompt</td><td>Google Play's standard update/review requests; processed by Google.</td></tr>
+<tr><td><strong>Google Drive</strong> (Google LLC) — <em>isteğe bağlı</em></td><td>Uploading and restoring a backup to your own Google Drive</td><td>A backup file encrypted on the device with a password you choose. The app only accesses its own hidden app folder (<code>drive.appdata</code>) and cannot see your other Drive files. We cannot see your backup.</td></tr>
 <tr><td><strong>Cihazın konuşma tanıma hizmeti</strong> (ör. Google) — <em>isteğe bağlı</em></td><td>Turning what you say into text in pronunciation practice</td><td>Only when you press the microphone button, audio is passed to the speech recognition service on your device; its provider may process it on its servers. The app does not keep the recording or send it to us.</td></tr>
 </table>
 <p>We <strong>do not sell or rent</strong> your personal data and do not share it with any third party other than those listed above. When you use the Share button, content goes only to the app you choose.</p>
@@ -162,6 +165,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><code>WAKE_LOCK, FOREGROUND_SERVICE, VIBRATE</code></td><td>Technical permissions added automatically by libraries (ads SDK, background work manager); they grant no access to personal data.</td></tr>
 <tr><td><code>POST_NOTIFICATIONS</code></td><td>Showing reminder notifications (asked from you on Android 13+).</td></tr>
 <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restoring the daily reminder after the device restarts.</td></tr>
+<tr><td><code>FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK, WAKE_LOCK</code></td><td>Keeping hands-free listening playing when the screen is off, with controls in the notification.</td></tr>
 <tr><td><code>RECORD_AUDIO</code></td><td>Listening to you only during pronunciation practice, when you start it.</td></tr>
 </table>
 <p><strong>Not requested:</strong> Location, camera, contacts, SMS, call log or broad file access permissions are not requested.</p>
