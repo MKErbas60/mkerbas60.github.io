@@ -5,3 +5,8 @@
 *.ico binary
 *.mp3 binary
 *.mp4 binary
+
+# ADR-0009 imzalı içerik: imza baytlar üzerinden; satır sonu dönüşümü imzayı bozar.
+**/data/v2/manifest.json -text
+**/data/v2/manifest.sig -text
+*.pkg binary
