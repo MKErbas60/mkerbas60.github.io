@@ -1,0 +1,18 @@
+{
+  "app": "islami_bilgi_yarismasi",
+  "compression": "gzip",
+  "content_version": 16,
+  "files": {
+    "questions.json": {
+      "pkg": "questions.json.pkg",
+      "raw_sha256": "3183846368e142b60468738e358d0e8861d0941b277abdf1087bff5b540290b9",
+      "raw_size": 3958963,
+      "sha256": "9abd73eeac487335a48bfc90df184946ae8da9c60c3a32e683a5aa88df3690db",
+      "size": 862659
+    }
+  },
+  "generated_at": "2026-12-12T21:45:41Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}
