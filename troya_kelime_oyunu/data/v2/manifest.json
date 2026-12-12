@@ -1,0 +1,18 @@
+{
+  "app": "troya_kelime_oyunu",
+  "compression": "gzip",
+  "content_version": 1,
+  "files": {
+    "word_themes.json": {
+      "pkg": "word_themes.json.pkg",
+      "raw_sha256": "ac32d047c6a841e491fd30bc2a9b76eff7c3469dc783c8491184b7527ca783bc",
+      "raw_size": 65153,
+      "sha256": "0b7627ef5dd62770370bf0aade71dda45727482b0ac4be396ffcf761b71ffdec",
+      "size": 14528
+    }
+  },
+  "generated_at": "2026-12-12T12:02:01Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}

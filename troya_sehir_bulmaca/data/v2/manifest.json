@@ -1,0 +1,25 @@
+{
+  "app": "troya_sehir_bulmaca",
+  "compression": "gzip",
+  "content_version": 1,
+  "files": {
+    "atlas.json": {
+      "pkg": "atlas.json.pkg",
+      "raw_sha256": "143cb13f769186d054bbdd0e0e0d673f34a1bf17aec0742b908fb58b32a8cdc0",
+      "raw_size": 181486,
+      "sha256": "0c913bcf307d1e701c549cca658ef1b5004ab77ece1238b922696c9c5e6ebe5c",
+      "size": 54098
+    },
+    "clues.json": {
+      "pkg": "clues.json.pkg",
+      "raw_sha256": "446d7f96ffcc3d05ff1586ad44c0cbdd5984d8e5a764993d24d30737507df155",
+      "raw_size": 25352,
+      "sha256": "6c58243f7a91ecb9223fb61e9aa46387fa708e7bf55bc8e7e75df840b4f500e6",
+      "size": 8164
+    }
+  },
+  "generated_at": "2026-12-12T12:02:02Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}

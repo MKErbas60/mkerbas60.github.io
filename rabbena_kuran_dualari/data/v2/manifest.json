@@ -1,0 +1,18 @@
+{
+  "app": "rabbena_kuran_dualari",
+  "compression": "gzip",
+  "content_version": 5,
+  "files": {
+    "duas.json": {
+      "pkg": "duas.json.pkg",
+      "raw_sha256": "35960052169b851bbc68be662c7e984fad7676ec5992c57556176bff8f5397d7",
+      "raw_size": 142344,
+      "sha256": "d877a198fb1daf4a5970665d159a30f87069fad80c03ffb7f4b20a1c8f507b9d",
+      "size": 42429
+    }
+  },
+  "generated_at": "2026-12-12T12:02:00Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}

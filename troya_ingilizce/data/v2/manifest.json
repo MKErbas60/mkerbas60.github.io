@@ -1,0 +1,18 @@
+{
+  "app": "troya_ingilizce",
+  "compression": "gzip",
+  "content_version": 12,
+  "files": {
+    "troya_ingilizce_s1.db": {
+      "pkg": "troya_ingilizce_s1.db.pkg",
+      "raw_sha256": "40cb24888caa925d985702b9269a7ec4e7b479a615b8b31abbee314be225d7af",
+      "raw_size": 12861440,
+      "sha256": "365ee2b5e6e6112cd5fd5017704899c5211b304a4787ee7e02e3edf470533749",
+      "size": 5266930
+    }
+  },
+  "generated_at": "2026-12-12T12:02:03Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}

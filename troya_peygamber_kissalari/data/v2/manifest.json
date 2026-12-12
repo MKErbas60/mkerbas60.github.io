@@ -1,0 +1,53 @@
+{
+  "app": "troya_peygamber_kissalari",
+  "compression": "gzip",
+  "content_version": 1,
+  "files": {
+    "daily_hadiths_en.json": {
+      "pkg": "daily_hadiths_en.json.pkg",
+      "raw_sha256": "eff94f6f2667e3dcac1969531c1a0ce8e417c858c43266fd71292d1a9dc474f5",
+      "raw_size": 10205,
+      "sha256": "6dbaa15afdc79c988b390ab57f28b673d68a6b442d7645ef4f473377c77ecebb",
+      "size": 3062
+    },
+    "daily_hadiths_tr.json": {
+      "pkg": "daily_hadiths_tr.json.pkg",
+      "raw_sha256": "df11fd868bd7c667eddd2aa61c2e73f92f4f43a0e6b0fc825982cd992d22830a",
+      "raw_size": 10138,
+      "sha256": "37261c79f5de37219d8119ac44d5a0dc6ceb2e0d1a5e3899f15252e1aafc90a8",
+      "size": 3055
+    },
+    "prophet_prayers_en.json": {
+      "pkg": "prophet_prayers_en.json.pkg",
+      "raw_sha256": "650d57fe604a62317926432a7e12a4c1a21687e3f7ae46eb75809e8f00079ba7",
+      "raw_size": 20449,
+      "sha256": "b4c65ad45575cd5830f288475d32cca678c6f350aaade49af04f5df1b00e5e05",
+      "size": 6653
+    },
+    "prophet_prayers_tr.json": {
+      "pkg": "prophet_prayers_tr.json.pkg",
+      "raw_sha256": "6634a751a12a1732214467768d508c4b1947a73d760ec147bd83da95fc198d55",
+      "raw_size": 20064,
+      "sha256": "feff45083f49ad830952f3eb1df9631a24016838640c9d8f3200af552d641662",
+      "size": 6660
+    },
+    "prophets_stories_en.json": {
+      "pkg": "prophets_stories_en.json.pkg",
+      "raw_sha256": "9ed2ebb0d65a18b2fed4d9dace755b2b23f59512fc70c3cf355533d109299c38",
+      "raw_size": 264372,
+      "sha256": "920d39070e18496ba607afa4e015805b14268f4c87ad1a330d5a3eb0aa6cd700",
+      "size": 83832
+    },
+    "prophets_stories_tr.json": {
+      "pkg": "prophets_stories_tr.json.pkg",
+      "raw_sha256": "ae238b05a97c4b3e6550cd663689332280f8b7d569f8aa4411d0d7a9454aa767",
+      "raw_size": 984767,
+      "sha256": "ec3d32b07cc863333023f537e3ff5f15828f83a5bcfdfac6dca14bb435e9bcd3",
+      "size": 324886
+    }
+  },
+  "generated_at": "2026-12-12T12:02:02Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}

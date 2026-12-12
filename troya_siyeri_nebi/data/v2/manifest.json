@@ -1,0 +1,109 @@
+{
+  "app": "troya_siyeri_nebi",
+  "compression": "gzip",
+  "content_version": 2,
+  "files": {
+    "people.json": {
+      "pkg": "people.json.pkg",
+      "raw_sha256": "a8553aa228e8b8fcae45ae86ea34e722d3cf481c4d3993cbc4b79b9bde5a1539",
+      "raw_size": 43607,
+      "sha256": "a9204a1734914c6035ba07cef6d0808abfaa4b3e107140468eff6128cb22f904",
+      "size": 13729
+    },
+    "places.json": {
+      "pkg": "places.json.pkg",
+      "raw_sha256": "dda4b1fb7fee1abba99a77a9ea16c9e60ac91db4a1da6242ed6d9c51b8859fe0",
+      "raw_size": 11566,
+      "sha256": "5cf764eaa88c1a88b961b49c63bfe0d524576ffa71021a1c42887a3b8a890664",
+      "size": 4370
+    },
+    "semail.json": {
+      "pkg": "semail.json.pkg",
+      "raw_sha256": "639e82476c7cd47e005e9b88f5a79917673c5475b9eeebedbb5d5018159576e7",
+      "raw_size": 95775,
+      "sha256": "1cc9d8bcb2e0f5ad358e64e60c647437c60a9b7d24e6a7e1c86d5a6b11f3044f",
+      "size": 33647
+    },
+    "siyer\\ahlak.json": {
+      "pkg": "siyer\\ahlak.json.pkg",
+      "raw_sha256": "70afacd4ff63c785274a05c30e6c6b8e7666d8f55a8ebf13b9e80b6b65e9ddf0",
+      "raw_size": 107202,
+      "sha256": "09a83828f5b75ef41f07e7d934570594551ef4e0d5549cd19bc044eda2417957",
+      "size": 35353
+    },
+    "siyer\\dogus.json": {
+      "pkg": "siyer\\dogus.json.pkg",
+      "raw_sha256": "868b60fdb7120df3c7821762fa2b832061bf502310b8554298e9519f332c857e",
+      "raw_size": 68150,
+      "sha256": "0e91a3365cb2e1a2e9ac6296c610d5aab80e333dea6b4adf41723c855b03c94e",
+      "size": 22671
+    },
+    "siyer\\fetih.json": {
+      "pkg": "siyer\\fetih.json.pkg",
+      "raw_sha256": "fcac4d8f111be438503666c0fcd3f27481ccfe6c67170f307cdfa70d275d2623",
+      "raw_size": 123808,
+      "sha256": "309aeb3ffb0157dcf302fb3cd55e90c377526b458a361ca86491d16de0874633",
+      "size": 39141
+    },
+    "siyer\\genclik.json": {
+      "pkg": "siyer\\genclik.json.pkg",
+      "raw_sha256": "e41b580c3d646f6622c8bd458c45082cdf24c55379a5420582453b85e1d185c4",
+      "raw_size": 56300,
+      "sha256": "6b713a82ab7ed8e90ad0858f7a69b23176654341f37e22974a5c8f7ba18f9300",
+      "size": 18855
+    },
+    "siyer\\hicret.json": {
+      "pkg": "siyer\\hicret.json.pkg",
+      "raw_sha256": "2aa14505f86af2401e96218f62d2dd922e7932e80d76b9f2e3561c7f32fac4e8",
+      "raw_size": 49356,
+      "sha256": "7a41c83ce9edc08f233e39c357eaccac04683ee85e118972dcb793687807f5f8",
+      "size": 16129
+    },
+    "siyer\\medine.json": {
+      "pkg": "siyer\\medine.json.pkg",
+      "raw_sha256": "1ded25d06c4ae0530547c3b7ca2479e72a1a4c5fcbb0bb4e96a7f94af1d25b4d",
+      "raw_size": 67087,
+      "sha256": "2904d006f3de5eeed38615ee5c41c8cb7ebe48b13de1fa858097e20cb0eb0a31",
+      "size": 22344
+    },
+    "siyer\\mekke.json": {
+      "pkg": "siyer\\mekke.json.pkg",
+      "raw_sha256": "c91010ea77dfdb76814ce435ce0524f9f9fa94cca39e314484de73a5270f82aa",
+      "raw_size": 138078,
+      "sha256": "5b503b11c4b0e52982ace116a59258270bdbcc1204105e1896c93c8f37b1db13",
+      "size": 43408
+    },
+    "siyer\\savunma.json": {
+      "pkg": "siyer\\savunma.json.pkg",
+      "raw_sha256": "bd0dd5d46035db8c81faa276e9a7c852c6ddd222b3957e1e37380d37f3d182e8",
+      "raw_size": 109910,
+      "sha256": "e2790f7a3876f66a0307b70f07968646bc647bdd6e70ac0963b60ff6e262fd71",
+      "size": 35110
+    },
+    "siyer\\vahiy.json": {
+      "pkg": "siyer\\vahiy.json.pkg",
+      "raw_sha256": "cedeced6045b6fe71aab9b764affab61085fddc5fb521bde5d241f60344eccbd",
+      "raw_size": 45962,
+      "sha256": "0d2ae1cee0a5805e0b68982763c1ddf961f232ce432bd85ce2a370543a7eae8a",
+      "size": 15210
+    },
+    "siyer\\veda.json": {
+      "pkg": "siyer\\veda.json.pkg",
+      "raw_sha256": "a90f96ed654b0d4efe0e96df5cb6edc8d9613e47352f75ebf59c8eba7d7be578",
+      "raw_size": 61765,
+      "sha256": "20a485be39f8e8a52c60c486cb47e35b00e079eac3b0997a8f8443608b5c5ae4",
+      "size": 20427
+    },
+    "timeline.json": {
+      "pkg": "timeline.json.pkg",
+      "raw_sha256": "6f1e4c011339df7f4011298678affd05023660062afbc1b38e0f794e8845c136",
+      "raw_size": 7839,
+      "sha256": "91a0d604daa2a4ab5c04b8f6e252eaa066cc0f13035ff02dfb96b27dee064e42",
+      "size": 2235
+    }
+  },
+  "generated_at": "2026-12-12T12:02:02Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}

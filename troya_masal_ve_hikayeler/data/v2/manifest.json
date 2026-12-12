@@ -1,0 +1,95 @@
+{
+  "app": "troya_masal_ve_hikayeler",
+  "compression": "gzip",
+  "content_version": 1,
+  "files": {
+    "month_01.json": {
+      "pkg": "month_01.json.pkg",
+      "raw_sha256": "f780d82bf89bf0a520c15388d937f21e7f94ca7b57adbc0c91eb1eddd418f6a3",
+      "raw_size": 337725,
+      "sha256": "548974f1fd5aaab74a98d6f5fdb297327f878e4368358e508d87a7a24f90227d",
+      "size": 114164
+    },
+    "month_02.json": {
+      "pkg": "month_02.json.pkg",
+      "raw_sha256": "e336df00b977a6d07281493ee6909d36b1091780f549d8127026f4068d6ebf38",
+      "raw_size": 90355,
+      "sha256": "bcd2772e3babe358427e09bc0904a9a1fe70b376033d1e795b284d2c54c46538",
+      "size": 28559
+    },
+    "month_03.json": {
+      "pkg": "month_03.json.pkg",
+      "raw_sha256": "931225c7c0a8edcb24209a81ace27299bf6615a5668c6affc7183edcf79003ba",
+      "raw_size": 98554,
+      "sha256": "17d112adc60916b212ee6f0c4d24e236eb00ca0d4d009e8e1fe99cd891da7014",
+      "size": 30907
+    },
+    "month_04.json": {
+      "pkg": "month_04.json.pkg",
+      "raw_sha256": "020db1e2456575f158d33c7b24dbf8f6307b980be7ae79559139fbc99823fee1",
+      "raw_size": 94205,
+      "sha256": "d33ee1d58db5c8cef30e3100d3f9ff49f69c3ec5c25288a7befc2423100735cd",
+      "size": 29248
+    },
+    "month_05.json": {
+      "pkg": "month_05.json.pkg",
+      "raw_sha256": "3ef028a5860b629712b40c03a7f21621d609c4143a624c3e752fa9cb653a7a3e",
+      "raw_size": 97951,
+      "sha256": "f0d4e48509daf65e940454f5ea7f5013d0de835de788d1ae935c2bd02771374e",
+      "size": 30314
+    },
+    "month_06.json": {
+      "pkg": "month_06.json.pkg",
+      "raw_sha256": "8bfc73c30302e7273c77e80b0d1f2aa1292c93ea4d941e5602014aa76af1e43a",
+      "raw_size": 97392,
+      "sha256": "42989a686634ea8efcb0845418c1c2c147de2c7ab303561542400972e0283fb0",
+      "size": 30619
+    },
+    "month_07.json": {
+      "pkg": "month_07.json.pkg",
+      "raw_sha256": "2d87f578d86e275c13128f62b19c3b4019da5f9197881988586710cc20fd740b",
+      "raw_size": 98304,
+      "sha256": "c37e6dc1b53630721846973d913ab18cbbaf1232a0d59c5c1c3b5412ff232abe",
+      "size": 31006
+    },
+    "month_08.json": {
+      "pkg": "month_08.json.pkg",
+      "raw_sha256": "e1792609fd73f694d28ac2a3a0dc6c4dd2895736041fce9cd96ceefd14f447a0",
+      "raw_size": 103676,
+      "sha256": "7f8d3bce59c805db58cbad793f1cdaaf6d7b4ed50face461855d83ed060d4bb6",
+      "size": 32820
+    },
+    "month_09.json": {
+      "pkg": "month_09.json.pkg",
+      "raw_sha256": "25a63c0d7bf24c147051b2649cc50e185bfa42a14a0db7c659a3b5cc28674b73",
+      "raw_size": 95291,
+      "sha256": "a743fba777f7ff904808c4c980650565eab1697aac45c24869f77ab0a3ed249c",
+      "size": 29706
+    },
+    "month_10.json": {
+      "pkg": "month_10.json.pkg",
+      "raw_sha256": "73e60d677083a06b3e54e449e3d2161705a8843ba5b34c80a4683df8fbf8af0b",
+      "raw_size": 96612,
+      "sha256": "0c5d3e3c03eb4d68570300fcdc1498be4a84e58fdc3d5e19a6fdd1a5f56e5bfa",
+      "size": 30466
+    },
+    "month_11.json": {
+      "pkg": "month_11.json.pkg",
+      "raw_sha256": "a786e131c093687caabc3c9b8de321a8a27017821d803b981b6537b067a46546",
+      "raw_size": 92674,
+      "sha256": "71739c9fe10028bbf50dc8ba8000b9199a089de9d1f5077f944218890c7b5e3d",
+      "size": 28936
+    },
+    "month_12.json": {
+      "pkg": "month_12.json.pkg",
+      "raw_sha256": "5471cd56730d75f0c1ed5f1581cb79cd3b85a37bac63830bd32b90a370183611",
+      "raw_size": 97372,
+      "sha256": "cef2871799ea829924c89cfb08f4fe34d2e8482ba66bb07d57a144ad8409d4c7",
+      "size": 30269
+    }
+  },
+  "generated_at": "2026-12-12T12:02:01Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}

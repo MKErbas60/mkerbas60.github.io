@@ -1,0 +1,18 @@
+{
+  "app": "troya_harf_carki",
+  "compression": "gzip",
+  "content_version": 1,
+  "files": {
+    "bonus_words.txt": {
+      "pkg": "bonus_words.txt.pkg",
+      "raw_sha256": "bd4751d55797cbbb9322a54288166ac55c9926ef2401c7e4c7050844d222c760",
+      "raw_size": 45783,
+      "sha256": "5851d01532134b018310930e4d5521cbf3dc2717b74c4e93a1a5bad0eed560af",
+      "size": 21426
+    }
+  },
+  "generated_at": "2026-12-12T12:02:00Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}
