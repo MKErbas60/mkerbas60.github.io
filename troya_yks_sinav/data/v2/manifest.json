@@ -1,7 +1,7 @@
 {
   "app": "troya_yks_sinav",
   "compression": "gzip",
-  "content_version": 6,
+  "content_version": 8,
   "files": {
     "blueprints.json": {
       "pkg": "blueprints.json.pkg",
@@ -82,10 +82,10 @@
     },
     "questions/ayt-matematik.json": {
       "pkg": "questions/ayt-matematik.json.pkg",
-      "raw_sha256": "a39e29b5c33d6a996a19bc87ca04619dbd50cccf3de9ac2a284c43b0e2cb3c0a",
-      "raw_size": 1270921,
-      "sha256": "8e0ae8e78dff2c18dac76c9b0c9436059daf4ee1d4035d70a6dd35e0eefcfa25",
-      "size": 164262
+      "raw_sha256": "d85bb71bd810d28c590f3968cd3e8a40f360e3ed733ee5af26e227b46dd38d90",
+      "raw_size": 1206176,
+      "sha256": "6c65ec2cadc41124af6f862b13aef976d32958aa7e5f8f77b3f50362cfece5d3",
+      "size": 162859
     },
     "questions/ayt-tarih1.json": {
       "pkg": "questions/ayt-tarih1.json.pkg",
@@ -138,10 +138,10 @@
     },
     "questions/tyt-geometri.json": {
       "pkg": "questions/tyt-geometri.json.pkg",
-      "raw_sha256": "c77753f2ef15551e64823e7e256931f7863265a583f88172f9d3d4455298ced8",
-      "raw_size": 749161,
-      "sha256": "6cbc90af9d961dc1a4557db1ff092ecd0afab8c9ccba09a1cfb1c8b213d02afd",
-      "size": 109150
+      "raw_sha256": "089a001ab47d827cf073e2c4b8e35fd29c68a020ca347eb2676a61edec932ddc",
+      "raw_size": 677121,
+      "sha256": "f0410d52a1a7e154659003b3c286f8506922dbf521025016830279921aaa9505",
+      "size": 106566
     },
     "questions/tyt-kimya.json": {
       "pkg": "questions/tyt-kimya.json.pkg",
@@ -152,10 +152,10 @@
     },
     "questions/tyt-matematik.json": {
       "pkg": "questions/tyt-matematik.json.pkg",
-      "raw_sha256": "1bb094f4ed22eca3f92a1e4f85767f93b3ba37c49be2effb506d59d9c752f161",
-      "raw_size": 2314505,
-      "sha256": "5080da0be748fa35ad94673bddc87f0390614572054a89c9a566e28b09c5cfa3",
-      "size": 354233
+      "raw_sha256": "9685f8d17367ebebbe2e876a5bc3b12ef4a42e4205604c175d5e8d514ab79531",
+      "raw_size": 1972220,
+      "sha256": "1bfc459113cbc846c131bbb1770d3c3451c900f885af87afd3f648f9ad52b8f8",
+      "size": 342868
     },
     "questions/tyt-tarih.json": {
       "pkg": "questions/tyt-tarih.json.pkg",
@@ -410,7 +410,7 @@
       "size": 1353
     }
   },
-  "generated_at": "2026-12-06T08:57:55Z",
+  "generated_at": "2026-12-12T21:42:09Z",
   "key_id": "2026-main",
   "schema": 2,
   "signature_alg": "ECDSA-P256-SHA256"
