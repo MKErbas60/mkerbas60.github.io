@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "content_version": 4,
-  "generated_at": "2026-11-27T19:19:12.316022Z",
+  "content_version": 5,
+  "generated_at": "2026-12-14T05:02:12.404178Z",
   "files": {
     "blueprints.json": {
       "sha256": "080aee28425ca9411f47c52f2400f2ea3596535f88f6286729c5fc71a5a9b526",
@@ -12,28 +12,28 @@
       "size": 4427
     },
     "questions/din-kulturu.json": {
-      "sha256": "d59de022f8d66aca013051548e103d5b1ed41a6b1abceb3a97415480726f67b4",
-      "size": 927177
+      "sha256": "491d1ff5140d3b2a1301fa775cd64946048af6794c795f90a77c5887dc392717",
+      "size": 1003680
     },
     "questions/fen-bilimleri.json": {
-      "sha256": "6a6ed32a19696410b6726273f22aae71d6ae8573d698dfb9e006bd06df684c9d",
-      "size": 1333127
+      "sha256": "e2b24834a6270dbab17397b52a98b817b61a20aa5a26654ab434388c3e6c5085",
+      "size": 1404509
     },
     "questions/ingilizce.json": {
-      "sha256": "44885076f8cc9a40a5fd15e99d5f3865cfd74c1beebf6fafbb781e80aa535b49",
-      "size": 1748175
+      "sha256": "24a5c1039941c186c2ee347d0d6bbb88b7e37eebabb1e7e071f9dd689c1d245f",
+      "size": 1811799
     },
     "questions/inkilap-tarihi.json": {
-      "sha256": "459956dea089b8821d3f5bff4e8388890b8a5aff228734cc8d6906a6c7a0bf00",
-      "size": 1418365
+      "sha256": "973c75986e149604549a4e4637656827f7e7c3dde90ab4964d5a846295f35506",
+      "size": 1501245
     },
     "questions/matematik.json": {
-      "sha256": "201692706fa5d9efe40a696b57934f1e9f8f2f6bbfc94573a89f2c45c5bd22db",
-      "size": 1793063
+      "sha256": "e935b7c7fadc9f7ad96f11419743b903596dd5732f5e20da321948e06ab54294",
+      "size": 1858957
     },
     "questions/turkce.json": {
-      "sha256": "21aaac7293b89f429fae1aa78f2a2b39b9bff454fd9dacb784efa202da1acfed",
-      "size": 2037518
+      "sha256": "46d7e2a69a432e9e669a4d490f1f112f65572a32d88d6b97fd6c5e8a13956df9",
+      "size": 2116860
     },
     "sinav.json": {
       "sha256": "fc6fd78538dc1e6fbc07238dac310b87363415c27f69f1fcfb29444a89996d94",
