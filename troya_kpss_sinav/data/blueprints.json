@@ -46,13 +46,13 @@
   {
     "id": 4,
     "name": "KPSS Önlisans - Tam Sınav",
-    "description": "30 Türkçe + 27 Matematik + 27 Tarih + 18 Coğrafya + 9 Vatandaşlık + 6 Güncel Bilgiler + 3 Geometri = 120 soru",
+    "description": "30 Türkçe + 30 Matematik + 27 Tarih + 18 Coğrafya + 9 Vatandaşlık + 6 Güncel Bilgiler = 120 soru",
     "duration_minutes": 130,
     "exam_type": "onlisans",
     "order_index": 4,
     "configs": [
       { "subject_id": 1, "question_count": 30 },
-      { "subject_id": 2, "question_count": 25 },
+      { "subject_id": 2, "question_count": 30 },
       { "subject_id": 4, "question_count": 27 },
       { "subject_id": 5, "question_count": 18 },
       { "subject_id": 6, "question_count": 9  },
@@ -62,13 +62,13 @@
   {
     "id": 5,
     "name": "KPSS Önlisans - Genel Yetenek",
-    "description": "30 Türkçe + 25 Matematik = 55 soru",
+    "description": "30 Türkçe + 30 Matematik = 60 soru",
     "duration_minutes": 65,
     "exam_type": "onlisans",
     "order_index": 5,
     "configs": [
       { "subject_id": 1, "question_count": 30 },
-      { "subject_id": 2, "question_count": 25 }
+      { "subject_id": 2, "question_count": 30 }
     ]
   },
   {
@@ -88,13 +88,13 @@
   {
     "id": 7,
     "name": "KPSS Ortaöğretim - Tam Sınav",
-    "description": "30 Türkçe + 27 Matematik + 27 Tarih + 18 Coğrafya + 9 Vatandaşlık + 6 Güncel Bilgiler = 120 soru",
+    "description": "30 Türkçe + 30 Matematik + 27 Tarih + 18 Coğrafya + 9 Vatandaşlık + 6 Güncel Bilgiler = 120 soru",
     "duration_minutes": 130,
     "exam_type": "ortaogretim",
     "order_index": 7,
     "configs": [
       { "subject_id": 1, "question_count": 30 },
-      { "subject_id": 2, "question_count": 27 },
+      { "subject_id": 2, "question_count": 30 },
       { "subject_id": 4, "question_count": 27 },
       { "subject_id": 5, "question_count": 18 },
       { "subject_id": 6, "question_count": 9  },
@@ -104,13 +104,13 @@
   {
     "id": 8,
     "name": "KPSS Ortaöğretim - Genel Yetenek",
-    "description": "30 Türkçe + 27 Matematik = 57 soru",
+    "description": "30 Türkçe + 30 Matematik = 60 soru",
     "duration_minutes": 65,
     "exam_type": "ortaogretim",
     "order_index": 8,
     "configs": [
       { "subject_id": 1, "question_count": 30 },
-      { "subject_id": 2, "question_count": 27 }
+      { "subject_id": 2, "question_count": 30 }
     ]
   },
   {
