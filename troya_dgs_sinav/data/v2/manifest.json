@@ -1,17 +1,17 @@
 {
-  "app": "troya_dgs",
+  "app": "troya_dgs_sinav",
   "compression": "gzip",
-  "content_version": 12,
+  "content_version": 22,
   "files": {
     "dgs_icerik_s1.db": {
       "pkg": "dgs_icerik_s1.db.pkg",
-      "raw_sha256": "0bd91eac9d3ad19214db88c1a5f2bd35f5c9627dd063cb0af331b38d25fcc445",
-      "raw_size": 1089536,
-      "sha256": "7c83d5b1b9dbbc417e0f30e9a3f8bf40300ca98299fc97a0411acb2a967a260a",
-      "size": 296082
+      "raw_sha256": "491bb5232aed088a3a278730bdfdc994eb503b485e45af90e4041484fd1c6e41",
+      "raw_size": 9961472,
+      "sha256": "919fcbebbf20f4f1874057266d6715059da455a06b5be76dbce2dde20dea9dc9",
+      "size": 2735722
     }
   },
-  "generated_at": "2026-12-12T21:45:41Z",
+  "generated_at": "2026-12-16T14:31:58Z",
   "key_id": "2026-main",
   "schema": 2,
   "signature_alg": "ECDSA-P256-SHA256"
