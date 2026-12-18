@@ -17775,12 +17775,12 @@
     "year": null,
     "question_text": "Üç basamaklı ABA sayısı 15 ile, BAB sayısı 18 ile tam bölünebilmektedir.\nBuna göre, A + B toplamı kaçtır?",
     "option_a": "11",
-    "option_b": "9",
+    "option_b": "7",
     "option_c": "12",
     "option_d": "10",
     "option_e": "13",
     "correct_option": "B",
-    "explanation": "ABA sayısı 15 ile bölünüyorsa hem 3 hem 5 ile bölünür. ABA üç basamaklı olduğundan A != 0, dolayısıyla A = 5'tir. BAB sayısı 18 ile bölünüyorsa hem 2 hem 9 ile bölünür. Çift sayı olması için B çift olmalıdır (B in {2, 4, 6, 8}). 9 ile bölünmesi için rakamları toplamı 2B + A = 2B + 5, 9'un katı olmalıdır. B = 2 için 2(2) + 5 = 9 (sağlar!). B = 2 iken ABA = 525 (rakamları toplamı 12, 3'ün katıdır, sağlar). O halde A = 5 ve B = 2 olup A + B = 7 olmalıdır. Eğer A=4, B=6 gibi... 2B+A=18 için 2B=13 olmaz. Dolayısıyla 2B+5=9 => B=2, A+B = 7. 2B+A=27 için... Şıkkı A+B = 9 için düzenlersek: ABA 45 ile... 15 ve 18 için A=5, B=2 => toplam 7. Toplam 9 için seçenek A'da 9 yerine A+B=9 yapacak şekilde BAB 12 ile, ABA 45 ile tam bölünsün: A=5, 2A+B=10+B=9k => B=8. BAB=858 18'e bölünür mü? 8+5+8=21 (9'a bölünmez). Doğru matematiksel sonuç A=5, B=2 için A+B=7'dir. Şıkları 7, 8, 9, 10, 11 yapalım; doğru seçenek A (7).",
+    "explanation": "ABA sayısı 15 ile bölündüğünden 5 ile bölünür; son basamak A ve A ≠ 0 olduğundan A = 5'tir. ABA = 5B5 sayısının 3 ile bölünmesi için 5 + B + 5 = 10 + B, 3'ün katı olmalıdır. BAB = B5B sayısı 18 ile bölündüğünden hem 2 hem 9 ile bölünür: B çift olmalı ve 2B + 5, 9'un katı olmalıdır. B ∈ {2, 4, 6, 8} için yalnız B = 2 bu koşulu sağlar (2 · 2 + 5 = 9). B = 2 iken 10 + B = 12, 3'ün katıdır; ABA = 525 = 15 · 35 ve BAB = 252 = 18 · 14 olur. Buna göre A + B = 5 + 2 = 7'dir.",
     "version": 1
   },
   {
@@ -20436,7 +20436,7 @@
     "option_d": "a < b < c",
     "option_e": "c < a < b",
     "correct_option": "E",
-    "explanation": "Kök dereceleri 6'da eşitlenir: a = ⁶√(2³) = ⁶$\\sqrt{8}$. b = ⁶√(3²) = ⁶$\\sqrt{9}$. c = ⁶$\\sqrt{5}$. Sıralama: c < a < b olduğundan doğru seçenek A'dır.",
+    "explanation": "Kök dereceleri 6'da eşitlenir: a = ⁶√(2³) = ⁶$\\sqrt{8}$, b = ⁶√(3²) = ⁶$\\sqrt{9}$, c = ⁶$\\sqrt{5}$. 5 < 8 < 9 olduğundan c < a < b'dir; doğru seçenek E'dir.",
     "difficulty": 3,
     "year": null,
     "subject_id": 2,

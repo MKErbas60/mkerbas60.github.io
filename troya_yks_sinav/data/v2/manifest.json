@@ -1,7 +1,7 @@
 {
   "app": "troya_yks_sinav",
   "compression": "gzip",
-  "content_version": 10,
+  "content_version": 11,
   "files": {
     "blueprints.json": {
       "pkg": "blueprints.json.pkg",
@@ -152,10 +152,10 @@
     },
     "questions/tyt-matematik.json": {
       "pkg": "questions/tyt-matematik.json.pkg",
-      "raw_sha256": "c999e85144a1c5fc3231b406d02cc43c09ad14a94f101e369e7bfd4be9bd98bc",
-      "raw_size": 1810960,
-      "sha256": "44a9d1d68c217d88d226e224051d78d8b165d28c2f1d062b9c744a2c89125427",
-      "size": 336878
+      "raw_sha256": "105ea14cd477e078f3a850b0fd793fe1f0dc4d3fa02c41e177f53d47f3d06487",
+      "raw_size": 1810493,
+      "sha256": "44e5dd2e7af7b286e1feea81ad9770d3754ff9d4ad3d430c0a4fa798ae8f2624",
+      "size": 336696
     },
     "questions/tyt-tarih.json": {
       "pkg": "questions/tyt-tarih.json.pkg",
@@ -166,10 +166,10 @@
     },
     "questions/tyt-turkce.json": {
       "pkg": "questions/tyt-turkce.json.pkg",
-      "raw_sha256": "aa76a7c1575193f1292ec43abe2e5ac041de2a255cef8574859024849a20fc15",
-      "raw_size": 2015552,
-      "sha256": "bc606cc6f0a74162d896a92ca3b4f2ee47abe8b52631f8643a6f74933f0806d7",
-      "size": 469182
+      "raw_sha256": "6610aed8c167e904ba57cc443322f1ed210fe898c31781c4b9068ef56bc6aef8",
+      "raw_size": 2012844,
+      "sha256": "43ff28043c9ad175c7e9b4f45565c349416ba770d989b0ca2a48c9499ccfaaa6",
+      "size": 468601
     },
     "questions/ydt-almanca.json": {
       "pkg": "questions/ydt-almanca.json.pkg",
@@ -410,7 +410,7 @@
       "size": 1353
     }
   },
-  "generated_at": "2026-12-15T21:40:15Z",
+  "generated_at": "2026-12-18T13:05:02Z",
   "key_id": "2026-main",
   "schema": 2,
   "signature_alg": "ECDSA-P256-SHA256"

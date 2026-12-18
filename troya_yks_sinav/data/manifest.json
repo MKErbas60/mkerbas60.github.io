@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "content_version": 10,
-  "generated_at": "2026-12-15T20:46:43.505092Z",
+  "content_version": 11,
+  "generated_at": "2026-12-18T12:43:20.047636Z",
   "files": {
     "blueprints.json": {
       "sha256": "0f293cfd533e8e2c787f627c7e6a67a4c87f68b011768184e877ec0bb44b2dd9",
@@ -88,16 +88,16 @@
       "size": 766433
     },
     "questions/tyt-matematik.json": {
-      "sha256": "c999e85144a1c5fc3231b406d02cc43c09ad14a94f101e369e7bfd4be9bd98bc",
-      "size": 1810960
+      "sha256": "105ea14cd477e078f3a850b0fd793fe1f0dc4d3fa02c41e177f53d47f3d06487",
+      "size": 1810493
     },
     "questions/tyt-tarih.json": {
       "sha256": "2794f97648039005a12ba5279918297465d81744abcfa67cd9b657d2e0c908d7",
       "size": 1080120
     },
     "questions/tyt-turkce.json": {
-      "sha256": "aa76a7c1575193f1292ec43abe2e5ac041de2a255cef8574859024849a20fc15",
-      "size": 2015552
+      "sha256": "6610aed8c167e904ba57cc443322f1ed210fe898c31781c4b9068ef56bc6aef8",
+      "size": 2012844
     },
     "questions/ydt-almanca.json": {
       "sha256": "49aab622c3538e64b73a87ef0b6ae1431cd0475fae24c6f026083be042be1365",
