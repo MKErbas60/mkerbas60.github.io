@@ -1,0 +1,18 @@
+{
+  "app": "troya_yds_sinav",
+  "compression": "gzip",
+  "content_version": 5,
+  "files": {
+    "yds_icerik_s1.db": {
+      "pkg": "yds_icerik_s1.db.pkg",
+      "raw_sha256": "38a846c0b30b5a6e1fc78b1f22faf0a5e57fcbd9f1067c49082b47779f3e1f3d",
+      "raw_size": 10899456,
+      "sha256": "1f5a929c1a4a77d23823fb5e2405517cba15702baa1629040a12fee6a9da2218",
+      "size": 3434111
+    }
+  },
+  "generated_at": "2026-12-21T11:08:14Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}

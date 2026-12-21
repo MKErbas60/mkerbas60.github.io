@@ -1,0 +1,18 @@
+{
+  "app": "troya_ales_sinav",
+  "compression": "gzip",
+  "content_version": 16,
+  "files": {
+    "ales_icerik_s1.db": {
+      "pkg": "ales_icerik_s1.db.pkg",
+      "raw_sha256": "449839e4a7d57895eab1e8bc918e5cf7e5adc522e9f282152f42d58a1f1de911",
+      "raw_size": 4431872,
+      "sha256": "6a101b34ef15107260fc7e1e1096133f9a33b0accda250231c30839b12b608e3",
+      "size": 1246831
+    }
+  },
+  "generated_at": "2026-12-21T11:08:14Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}

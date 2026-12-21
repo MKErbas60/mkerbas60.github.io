@@ -1,7 +1,7 @@
 {
   "app": "troya_gys_sinav",
   "compression": "gzip",
-  "content_version": 1,
+  "content_version": 3,
   "files": {
     "blueprints.json": {
       "pkg": "blueprints.json.pkg",
@@ -12,129 +12,129 @@
     },
     "questions/3071-sayili-dilekce-hakkinin-kullanilmasina-dair-kanun.json": {
       "pkg": "questions/3071-sayili-dilekce-hakkinin-kullanilmasina-dair-kanun.json.pkg",
-      "raw_sha256": "14b903eae865773de4d170faa4c7c714ab35a4fa73d6a1102ab852d82e12532f",
-      "raw_size": 67918,
-      "sha256": "f0db609f56cc6bd8cfa60004e6e6640357c9f695d6e924bdcfd1353d5506a435",
-      "size": 9666
+      "raw_sha256": "e38266f21487a8301706f5a478c5185ffd2f56d47ae01486e0a49ea372f26b79",
+      "raw_size": 233038,
+      "sha256": "9cd911cab1c1e468a6a6e132fa87bb4ddd24589d4efc737afe0ee4693d100341",
+      "size": 37665
     },
     "questions/4483-sayili-memurlar-ve-diger-kamu-gorevlilerinin-yargilanmasi-hakkinda-kanun.json": {
       "pkg": "questions/4483-sayili-memurlar-ve-diger-kamu-gorevlilerinin-yargilanmasi-hakkinda-kanun.json.pkg",
-      "raw_sha256": "f6c8d055d67e1f8201320612f010acc512b7b21905eeee1cbd61bcd90bb54ec7",
-      "raw_size": 76758,
-      "sha256": "90974a9527795cf57a1f1b0181b89a332de17da4f33421c0a3ede8964a2c04a6",
-      "size": 11873
+      "raw_sha256": "a2c7ff442238804cede3eff8e53ef41226796d7326f2d59f0e792747264fa5d7",
+      "raw_size": 279413,
+      "sha256": "d1029df9aa1178d54adc50fed34cb291ad1a26f1ad2e8c7c20dd52176687e20d",
+      "size": 42200
     },
     "questions/4734-sayili-kamu-ihale-kanunu.json": {
       "pkg": "questions/4734-sayili-kamu-ihale-kanunu.json.pkg",
-      "raw_sha256": "7ea5b444f29e1a681b298a3c6f978fe7edea178f29d2b7b7064c5d94d50953c3",
-      "raw_size": 78209,
-      "sha256": "ef755fd3290726ee4649cda1b5b97cbe3a574eb0fcb41de5a51c2f9da763ce66",
-      "size": 13552
+      "raw_sha256": "c378f06a6a52ac6deb42d3a3754c0cbd2c24e159cf9a478746fcb931ddac2973",
+      "raw_size": 341890,
+      "sha256": "a75b3348c159b0ecae9cd5fd2a7096e1f05e0d5147ff9ebb98cc991651c0db42",
+      "size": 62201
     },
     "questions/4982-sayili-bilgi-edinme-hakki-kanunu.json": {
       "pkg": "questions/4982-sayili-bilgi-edinme-hakki-kanunu.json.pkg",
-      "raw_sha256": "20709a52d566b5e1df4ee303744357b2534249a2e50fc6fed4b11034935db9bd",
-      "raw_size": 150300,
-      "sha256": "3f83ac3c2dd6f00bde7b2bcbd95aae2283e502fc000c9a0cb22c4f52f3242612",
-      "size": 26934
+      "raw_sha256": "ddcbb9668c088627a915b323063dda03205bce1b098bcfaa7427fcacd504b9e5",
+      "raw_size": 372082,
+      "sha256": "e91faf2f572512ed41572362dcf1b177842b5a1d47d6d46fc848e151b50d81ef",
+      "size": 64824
     },
     "questions/5018-sayili-kamu-mali-yonetimi-ve-kontrol-kanunu.json": {
       "pkg": "questions/5018-sayili-kamu-mali-yonetimi-ve-kontrol-kanunu.json.pkg",
-      "raw_sha256": "875036183e175fdf359310b69aa477beb59623237de9b7e880b8bdc9fbebe3bc",
-      "raw_size": 118960,
-      "sha256": "b83a0c8a3ac755573dd9956ec2bfec0ea5091df9d60243be03e7b93f1b9de857",
-      "size": 21715
+      "raw_sha256": "46c6a1b0ab9b4eff873578ef7804d500e843f1b27a1ee5f3875ee81816a4bb01",
+      "raw_size": 413229,
+      "sha256": "936273e0504740b2eae802cf0b7324553065a62e5a8b94e8cada1f1f191ba4dc",
+      "size": 71672
     },
     "questions/6331-sayili-is-sagligi-ve-guvenligi-kanunu.json": {
       "pkg": "questions/6331-sayili-is-sagligi-ve-guvenligi-kanunu.json.pkg",
-      "raw_sha256": "41e02392b1eae9b63e2a257dd719c37f02429e263178f220bfa520f06c573de1",
-      "raw_size": 167616,
-      "sha256": "1f4c8715ad6f6a1d84065e6052017843946929d0f0dd5a684fc1727a6d245b7a",
-      "size": 30459
+      "raw_sha256": "75baba86365b23efb9449a4c957fca3a0d2c6a6bb7ab066b368874656cac3728",
+      "raw_size": 509140,
+      "sha256": "5cc4602de5642283a41acc69de7a4bf18283f1f324c9b3f9d36ae1118798da02",
+      "size": 88444
     },
     "questions/657-sayili-devlet-memurlari-kanunu.json": {
       "pkg": "questions/657-sayili-devlet-memurlari-kanunu.json.pkg",
-      "raw_sha256": "a2d04729b7a3ce7d8efcefc765c9a8cb334a031ed1b2ed1bffd683bdbd7c578b",
-      "raw_size": 169875,
-      "sha256": "59270a74003b2d12f014ccb833877ddff8106afb67d672ed5118f18d6add0fe2",
-      "size": 29857
+      "raw_sha256": "409267db482b3baf33edc1a2e984533b27fca5fba464001223d885077b02e13b",
+      "raw_size": 509649,
+      "sha256": "5439e38bb7539e408264c349e516ec2a8474391459c16e22d2df7d7036df69f6",
+      "size": 92909
     },
     "questions/6698-sayili-kisisel-verilerin-korunmasi-kanunu.json": {
       "pkg": "questions/6698-sayili-kisisel-verilerin-korunmasi-kanunu.json.pkg",
-      "raw_sha256": "9437d02dbdcfaceabf95d8ae3dcb38765267efae1a165ab11c7384d0c7b3a854",
-      "raw_size": 156950,
-      "sha256": "aa75ea21c497471bab29acd3f872f98c837da5e00c21c84f9d914f5bc9ebd9d3",
-      "size": 26816
+      "raw_sha256": "397fc482f055dd09d1ccea1c2793d903b206913ef3525c254e20cabb4d3a601f",
+      "raw_size": 387885,
+      "sha256": "543f11d8a4e00fceb52f4744af0462156913ec6adf0340558c57dd71e24f41ef",
+      "size": 64860
     },
     "questions/7201-sayili-tebligat-kanunu.json": {
       "pkg": "questions/7201-sayili-tebligat-kanunu.json.pkg",
-      "raw_sha256": "476410be65ac5381bdc8d0c3458be411861e00470c633a40b107c2e0a8b91257",
-      "raw_size": 154370,
-      "sha256": "0207e2d7fdf55db73cd5d9b0aa9431011b41a3798c02b58f939400fdc26c1135",
-      "size": 26978
+      "raw_sha256": "169da01bb43a7a65e918ffa0fce793b220f1411e8e994741d889542887cc9c14",
+      "raw_size": 500185,
+      "sha256": "4bc0b9b8dea685a0bcc41affaf63298e78d4756c9baa708b836ee4a6ed53a624",
+      "size": 88946
     },
     "questions/7315-sayili-guvenlik-sorusturmasi-ve-arsiv-arastirmasi-kanunu.json": {
       "pkg": "questions/7315-sayili-guvenlik-sorusturmasi-ve-arsiv-arastirmasi-kanunu.json.pkg",
-      "raw_sha256": "4343e6587966f284b03cae2f4b1c11befc04b48160f82537fdb3c099cabb97cb",
-      "raw_size": 165309,
-      "sha256": "77d2f63e5ab14567152342fb12423567e55a0dd61c257fe4ec5cf519e18f42b6",
-      "size": 26336
+      "raw_sha256": "f5ea0690fb48fce5eda0d7c8d5785de05bb57bffa69112c16856954d4ae01bdd",
+      "raw_size": 379498,
+      "sha256": "b5b341c6873c606989b2a8f3c99208eacae22360b3a24a0f32b7faf570e9429e",
+      "size": 59499
     },
     "questions/ataturk-ilkeleri-ve-inkilap-tarihi.json": {
       "pkg": "questions/ataturk-ilkeleri-ve-inkilap-tarihi.json.pkg",
-      "raw_sha256": "7b31ee00ca8528cbbede41af9e6e9627d47d6b294d821b193a4dff0fcbcd1afd",
-      "raw_size": 221640,
-      "sha256": "985db85f1d1690f9b56c636f4a8a3eb21c840f02b4c3f75374d66d7bc198bf34",
-      "size": 32830
+      "raw_sha256": "01e543a33707a6d45492d59db25c6c13efd1d501b8d45663d63a7a91751792f9",
+      "raw_size": 632621,
+      "sha256": "ba07e6b750755929d3cbf16aadb3de8425fb4a10080fd870934e44f51b1ec527",
+      "size": 118456
     },
     "questions/devlet-memurlarinin-sikayet-ve-muracaatlari-hakkinda-yonetmelik.json": {
       "pkg": "questions/devlet-memurlarinin-sikayet-ve-muracaatlari-hakkinda-yonetmelik.json.pkg",
-      "raw_sha256": "aa9fc7439ff7240e8fe6b699b17cde55e89cf3e034e9f38cc295defc5ce03986",
-      "raw_size": 77812,
-      "sha256": "868ff9065c761281ddbf4c69d22fee7efd47f831a74b8b1fec36237214d9d861",
-      "size": 13869
+      "raw_sha256": "f3694befcf19604e886c0ad0d6aebf03d92b466f20c1bf40075958c216bb14c3",
+      "raw_size": 201646,
+      "sha256": "64270e8277795b5964ae85fb6700f93d4d26dd4fe0516b94fa4ed02b16a0753c",
+      "size": 32616
     },
     "questions/genel-kultur-ve-genel-yetenek.json": {
       "pkg": "questions/genel-kultur-ve-genel-yetenek.json.pkg",
-      "raw_sha256": "41c409359be9c9ee260c1651d538cca2f9547f11ae572a2cc5809f23a94bdac8",
-      "raw_size": 5726,
-      "sha256": "f32deb4de1a5f7dc193a4028450a1f47f8889aed2026fe2fda834168e90a9489",
-      "size": 1424
+      "raw_sha256": "9518b7f4b7f4374b1a6ed711065c39f9a628d63fe11fa157fa735a8526570c5d",
+      "raw_size": 239010,
+      "sha256": "4f93830b2a30b38e812c69de157db7dc0539190687b198e29152a7160be2cb98",
+      "size": 53349
     },
     "questions/kamu-gorevlileri-etik-davranis-ilkeleri-ile-basvuru-usul-ve-esaslari-hakkinda-yonetmelik.json": {
       "pkg": "questions/kamu-gorevlileri-etik-davranis-ilkeleri-ile-basvuru-usul-ve-esaslari-hakkinda-yonetmelik.json.pkg",
-      "raw_sha256": "b128823976821994a54a248061bb3e32c03cace0afd6b64a30542d1e1ddf1c2c",
-      "raw_size": 168874,
-      "sha256": "20de6399ef8e54ce2bcc50daeca7d02e6ccf6c09c3111b2861deaaf6d99535cb",
-      "size": 28454
+      "raw_sha256": "145f356161d92a1506946b29b7a955771ec8278924a2dff3f9a9ce0884284786",
+      "raw_size": 410879,
+      "sha256": "5200a7ac94eb82005c5d16bba4cd324e8e95095e1377f29d3cb3e3b57818b370",
+      "size": 70369
     },
     "questions/mal-bildiriminde-bulunulmasi-hakkinda-yonetmelik.json": {
       "pkg": "questions/mal-bildiriminde-bulunulmasi-hakkinda-yonetmelik.json.pkg",
-      "raw_sha256": "bf57e96fda4b6d09db8533d441fd37b3a54a6e74b77da7502b8e60f0d2be9403",
-      "raw_size": 116248,
-      "sha256": "2dbbccb5a74cff61497a564eb9ccd6e44209efb5f3c190101c0bee37ed8fe0b2",
-      "size": 20314
+      "raw_sha256": "5966a027513b37350b6503fecc1208e2a7587806fbd7dc5b5a7a8b7d816e12ba",
+      "raw_size": 280297,
+      "sha256": "58c2c5ddd814e4155cd2da7871d566ab04339e0172d1e47fa8ffc8e6265e044f",
+      "size": 47670
     },
     "questions/resmi-yazismalarda-uygulanacak-usul-ve-esaslar-hakkinda-yonetmelik.json": {
       "pkg": "questions/resmi-yazismalarda-uygulanacak-usul-ve-esaslar-hakkinda-yonetmelik.json.pkg",
-      "raw_sha256": "aa118e738326bf08a614e5aca5d763585239ac05f565fa18fff2f07993b20ef2",
-      "raw_size": 117836,
-      "sha256": "2b2b295d44fde0e848b015df525d1289dabb8f6424c9e69b4b30ffd6c61d3bb7",
-      "size": 19550
+      "raw_sha256": "53cd990933f2c49b765fe1d0e9facf6d477fb56df129dcc9bee72d82a32cee55",
+      "raw_size": 356910,
+      "sha256": "f090f20837c4d9e0edf22a0da0f84eca7f07627b7962562c4fd7f7b048df61fb",
+      "size": 61727
     },
     "questions/turkce-ve-dil-bilgisi.json": {
       "pkg": "questions/turkce-ve-dil-bilgisi.json.pkg",
-      "raw_sha256": "babe5f860c224dce0a34569f621753adb591085589d3de43fe82ac210710ec90",
-      "raw_size": 40210,
-      "sha256": "279b87e033f6fdbd04cf6e02a0b9b2f727d07b4d05552a7b3f7ee3ae9f530932",
-      "size": 8767
+      "raw_sha256": "311fda353fb5f1c48e933861246609309ada271fda9e42f4a733113f8e7ee25e",
+      "raw_size": 274919,
+      "sha256": "09da936b8bfb2ed375737e5f882ef43d91b935f67fc0a627d091992c1fe622b7",
+      "size": 60037
     },
     "questions/turkiye-cumhuriyeti-anayasasi.json": {
       "pkg": "questions/turkiye-cumhuriyeti-anayasasi.json.pkg",
-      "raw_sha256": "5678783a7079101a5b5fc8fc220bc401d0d7e2b1efae89c65e16ac3a95b979f8",
-      "raw_size": 169784,
-      "sha256": "bdf23c077223a4b944dac44e8a253473362d3b6c82f405ac5020832cfd119f67",
-      "size": 30402
+      "raw_sha256": "1a8bc4b5a1a18d3773d56c0f5d42b45ea45e39d2cde90722bb95a5f24d6cb20b",
+      "raw_size": 532513,
+      "sha256": "c1e9068c7ad90e23a75113e9634c53dc0f81b9d982c11d293fac4b3021839f06",
+      "size": 95138
     },
     "sinav.json": {
       "pkg": "sinav.json.pkg",
@@ -158,7 +158,7 @@
       "size": 9718
     }
   },
-  "generated_at": "2026-12-06T08:57:56Z",
+  "generated_at": "2026-12-21T11:08:13Z",
   "key_id": "2026-main",
   "schema": 2,
   "signature_alg": "ECDSA-P256-SHA256"

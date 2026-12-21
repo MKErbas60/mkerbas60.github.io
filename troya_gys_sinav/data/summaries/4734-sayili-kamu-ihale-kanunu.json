@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "id": "4734_01",
+      "article_number": "Md. 1–5",
+      "title": "Amaç, Kapsam ve İhalelerde Temel İlkeler",
+      "content": "## Kapsam (Md. 2)\n\nGenel bütçe kapsamındaki kamu idareleri, özel bütçeli idareler, il özel idareleri, belediyeler, KİT'ler ve sosyal güvenlik kuruluşlarının **kullanımında bulunan her türlü kaynaktan karşılanan mal veya hizmet alımları ile yapım işleri** bu Kanuna tabidir.\n\n## Temel İlkeler (Md. 5)\n\n- İdareler; **saydamlığı, rekabeti, eşit muameleyi, güvenirliği, gizliliği, kamuoyu denetimini**, ihtiyaçların uygun şartlarla ve zamanında karşılanmasını ve **kaynakların verimli kullanılmasını** sağlamakla sorumludur.\n- Aralarında doğal bağlantı olmadığı sürece **mal alımı, hizmet alımı ve yapım işleri bir arada ihale edilemez**.\n- Eşik değerlerin altında kalmak amacıyla işler **kısımlara bölünemez**.\n- **Ödeneği bulunmayan** hiçbir iş için ihaleye çıkılamaz.",
+      "tags": [
+        "temel ilkeler",
+        "saydamlık",
+        "ödenek şartı"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "4734_02",
+      "article_number": "Md. 6–11",
+      "title": "İhale Komisyonu, Yaklaşık Maliyet ve İhaleye Katılamayacaklar",
+      "content": "## İhale Komisyonu (Md. 6)\n\n- İhale yetkilisi; biri **başkan**, ikisi **ihale konusu işin uzmanı** ve biri **malî işlerden sorumlu personel** (genel/özel bütçede muhasebe yetkilisi hariç) olmak üzere **en az 5 ve tek sayıda** kişiden oluşan ihale komisyonunu yedekleriyle görevlendirir.\n- Komisyon **eksiksiz** toplanır; kararlar **çoğunlukla** alınır ve **çekimser oy kullanılamaz**.\n\n## Yaklaşık Maliyet (Md. 9)\n\n- KDV hariç hesaplanır, ihale onay belgesine eklenir; **ihale ilanlarında yer almaz ve isteklilere açıklanmaz**.",
+      "tags": [
+        "ihale komisyonu",
+        "en az 5 üye",
+        "yaklaşık maliyet"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "4734_03",
+      "article_number": "Md. 18–22",
+      "title": "İhale Usulleri ve Doğrudan Temin",
+      "content": "## Üç İhale Usulü (Md. 18)\n\n1. **Açık İhale Usulü (Md. 19):** Bütün isteklilerin teklif verebildiği **temel** usuldür.\n2. **Belli İstekliler Arasında İhale Usulü (Md. 20):** Ön yeterlik değerlendirmesi sonucunda idarece davet edilen isteklilerin teklif verebildiği **temel** usuldür.\n3. **Pazarlık Usulü (Md. 21):** Doğal afet, salgın, savunma/güvenlik ivediliği veya özgün/karmaşık işler gibi Kanunda sınırlı sayılan hâllerde uygulanır.\n\n> **Dikkat:** **Doğrudan Temin (Md. 22)** bir **ihale usulü değildir**; ilan yapılmaksızın ve teminat alınmaksızın piyasa fiyat araştırmasıyla alım yöntemidir.",
+      "tags": [
+        "açık ihale",
+        "belli istekliler",
+        "pazarlık",
+        "doğrudan temin"
+      ],
+      "order_index": 3
+    },
+    {
+      "id": "4734_04",
+      "article_number": "Md. 33–43, 54–56",
+      "title": "Teminat Oranları (%3 ve %6) ile Şikâyet/İtirazen Şikâyet",
+      "content": "## Geçici ve Kesin Teminat\n\n| Teminat Türü | Oran / Süre | Madde |\n|---|---|---|\n| **Geçici Teminat** | Teklif edilen bedelin **en az %3'ü** | Md. 33 |\n| **Kesin Teminat** | İhale bedelinin **%6'sı** *(sözleşme imzalanmadan önce alınır)* | Md. 43 |\n\n## İhalelere Yönelik Başvurular (Md. 54–56)\n\n- Önce **idareye şikâyet** (zorunlu idari başvuru: 21/b-c pazarlıkta **5 gün**, diğerlerinde **10 gün**; idare **10 gün** içinde karar verir).\n- Ardından **Kamu İhale Kurumuna (KİK) itirazen şikâyet** (**10 gün** içinde; Kurul **20 gün** içinde karara bağlar).",
+      "tags": [
+        "geçici teminat %3",
+        "kesin teminat %6",
+        "şikayet",
+        "KİK"
+      ],
+      "order_index": 4
+    }
+  ]
+}

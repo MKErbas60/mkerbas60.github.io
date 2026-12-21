@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "3071_01",
+      "article_number": "Md. 1–3",
+      "title": "Amaç, Kapsam ve Dilekçe Hakkının Kullanılması",
+      "content": "## Dilekçe Hakkı Sahipleri (Md. 3)\n\n- **Türk vatandaşları:** Kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında **TBMM'ye** ve **yetkili makamlara** yazı ile başvurma hakkına sahiptir.\n- **Türkiye'de ikamet eden yabancılar:** **Karşılıklılık esası** gözetilmek ve dilekçelerinin **Türkçe yazılması** kaydıyla bu haktan yararlanabilirler.",
+      "tags": [
+        "dilekçe hakkı",
+        "karşılıklılık",
+        "yabancılar"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "3071_02",
+      "article_number": "Md. 4",
+      "title": "Dilekçede Bulunması Zorunlu Şartlar",
+      "content": "## Zorunlu Unsurlar (Md. 4)\n\nYetkili makamlara ve TBMM'ye verilen veya gönderilen dilekçelerde;\n1. Dilekçe sahibinin **adı ve soyadı**,\n2. **İmzası**,\n3. **İş veya ikametgâh adresi**\n\nbulunması zorunludur.",
+      "tags": [
+        "zorunlu unsurlar",
+        "imza",
+        "adres"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "3071_03",
+      "article_number": "Md. 5–6",
+      "title": "Gönderilmede Hata ve İncelenemeyecek Dilekçeler",
+      "content": "## Görevli Olmayan Makama Verilen Dilekçe (Md. 5)\n\nKonusuyla ilgili olmayan bir idari makama verilen dilekçe, bu makam tarafından **yetkili idari makama gönderilir** ve ayrıca **dilekçe sahibine de bilgi verilir**.\n\n## İncelenemeyecek Dilekçeler (Md. 6)\n\n- **Belli bir konuyu ihtiva etmeyenler**,\n- **Yargı mercilerinin görevine giren** konularla ilgili olanlar,\n- 4. maddedeki şartlardan (**ad-soyad, imza, adres**) herhangi birini taşımayanlar **incelenemezler**.",
+      "tags": [
+        "yetkili makam",
+        "incelenemeyecek dilekçeler",
+        "yargı görevi"
+      ],
+      "order_index": 3
+    },
+    {
+      "id": "3071_04",
+      "article_number": "Md. 7–8",
+      "title": "Cevaplama ve Sonuçlandırma Süreleri (30 ve 60 Gün)",
+      "content": "## Kritik Süreler (Md. 7–8)\n\n| Başvurulan Mercii | Sonuçlandırma Süresi | Ek Bilgi |\n|---|---|---|\n| **Yetkili İdari Makamlar** | En geç **30 gün** | Gerekçeli olarak dilekçe sahibine cevap verilir; işlem devam ediyorsa durum bildirilir (Md. 7) |\n| **TBMM Dilekçe Komisyonu** | En geç **60 gün** | Komisyona gönderilen dilekçeler 60 gün içinde incelenir; kamu kurumları Komisyonun istediği dilekçeleri **30 gün** içinde cevaplar (Md. 8) |",
+      "tags": [
+        "30 gün",
+        "60 gün",
+        "TBMM Dilekçe Komisyonu"
+      ],
+      "order_index": 4
+    }
+  ]
+}

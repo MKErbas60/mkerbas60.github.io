@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": "gkgy_01",
+      "article_number": "Türkiye Coğrafyası",
+      "title": "Türkiye'nin Coğrafi Konumu, İklimi, Yeryüzü Şekilleri ve Ekonomisi",
+      "content": "## Temel Coğrafi Bilgiler\n\n- **Matematik Konum:** **36°–42° Kuzey** paralelleri, **26°–45° Doğu** meridyenleri (45° Doğu meridyeni = GMT+3 ulusal saat).\n- **Sınır Kapıları ve Komşular:** En uzun kara sınırımız **Suriye**, en kısa kara sınırımız **Nahçıvan (Azerbaycan)** iledir.\n- **Akarsular ve Göller:** Sınırlarımız içinde en uzun akarsu **Kızılırmak**; en büyük göl **Van Gölü** (sodalı), en büyük tatlı su gölü **Beyşehir Gölü**'dür.\n- **Madenler ve Enerji:** Türkiye dünya **bor** rezervlerinde 1. sıradadır (Eskişehir-Kırka, Kütahya-Emet, Balıkesir-Bigadiç, Bursa-Mustafakemalpaşa).",
+      "tags": [
+        "Türkiye coğrafyası",
+        "sınırlar",
+        "bor madeni",
+        "Kızılırmak"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "gkgy_02",
+      "article_number": "Uluslararası Kuruluşlar",
+      "title": "Türkiye'nin Üyesi Olduğu Başlıca Uluslararası Kuruluşlar",
+      "content": "## Küresel ve Bölgesel Kuruluşlar\n\n| Kuruluş | Türkiye'nin Konumu / Merkezi |\n|---|---|\n| **Birleşmiş Milletler (BM — 1945)** | **Kurucu üye** (Merkez: New York; Güvenlik Konseyi 5 daimî üye: ABD, İngiltere, Fransa, Rusya, Çin) |\n| **Avrupa Konseyi (1949)** | Kurucu sayılan ilk üyelerden (Merkez: Strazburg; **AİHM** bu çatı altındadır) |\n| **NATO (1949)** | **1952**'de Yunanistan ile birlikte üye oldu (Merkez: Brüksel) |\n| **OECD (1961)** · **AGİT** · **G-20** | **Kurucu üye** |\n| **Türk Devletleri Teşkilatı (TDT)** | **Kurucu üye** (Sekretarya: **İstanbul**; Nahçıvan Anlaşması 2009) |\n| **KEİ (Karadeniz Ekonomik İşbirliği — 1992)** | **Kurucu üye** (Merkez: **İstanbul**) |\n| **İİT (İslam İşbirliği Teşkilatı)** ve **D-8** | Üye / D-8 kurucu üye (D-8 Sekreteryası: **İstanbul**) |",
+      "tags": [
+        "BM",
+        "NATO 1952",
+        "TDT",
+        "Avrupa Konseyi",
+        "G-20"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "gkgy_03",
+      "article_number": "Sayısal ve Sözel Yetenek",
+      "title": "Temel Matematik Bağıntıları ve Sözel-Sayısal Akıl Yürütme",
+      "content": "## Sık Kullanılan Formül ve Pratikler\n\n- **Ardışık Terim Sayısı:** `(Son Terim − İlk Terim) / Artış Miktarı + 1` · **Toplam:** `Terim Sayısı × (Son + İlk) / 2`.\n- **Oran-Orantı ve Yüzde:** Maliyet üzerinden `%k` kâr → `M × (100 + k) / 100`; ardışık indirimler toplanmaz, çarpan olarak uygulanır.\n- **İşçi-Havuz Problemleri:** Birlikte bitirme süresi `1/t = 1/t₁ + 1/t₂`.\n- **Hareket Problemleri:** `Yol = Hız × Zaman` (`x = v · t`); zıt yönlü karşılaşmada hızlar **toplanır**, aynı yönlü yetişmede hızların **farkı** alınır.",
+      "tags": [
+        "terim sayısı",
+        "yüzde kar zarar",
+        "hız problemleri",
+        "oran orantı"
+      ],
+      "order_index": 3
+    }
+  ]
+}

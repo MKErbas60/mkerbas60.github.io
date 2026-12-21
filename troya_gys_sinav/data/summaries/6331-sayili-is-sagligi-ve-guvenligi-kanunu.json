@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "id": "6331_01",
+      "article_number": "Md. 1–4",
+      "title": "Kapsam, İstisnalar ve İşverenin Genel Yükümlülüğü",
+      "content": "## Kapsam (Md. 2)\n\nKamu ve özel sektöre ait **bütün işlere ve işyerlerine**, çırak ve stajyerler dahil **tüm çalışanlara** uygulanır.\n\n## Kapsam Dışı Faaliyetler (Md. 2/2)\n\n1. Fabrika, bakım merkezi, dikimevi vb. işyerlerindekiler hariç **TSK, genel kolluk kuvvetleri ve MİT** faaliyetleri,\n2. **Afet ve acil durum** birimlerinin müdahale faaliyetleri,\n3. **Ev hizmetleri**,\n4. Çalışan istihdam etmeksizin **kendi nam ve hesabına** mal ve hizmet üretimi yapanlar,\n5. Hükümlü ve tutuklulara yönelik infaz/iyileştirme işyurdu faaliyetleri.\n\n> İşveren, İSG tedbirlerinin **maliyetini çalışanlara yansıtamaz** (Md. 4/4).",
+      "tags": [
+        "kapsam",
+        "istisnalar",
+        "işveren yükümlülüğü"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "6331_02",
+      "article_number": "Md. 6–9",
+      "title": "Tehlike Sınıfları, İSG Uzmanı, İşyeri Hekimi ve Destek",
+      "content": "## Tehlike Sınıfları (Md. 9)\n\nİşyerleri; **Az Tehlikeli**, **Tehlikeli** ve **Çok Tehlikeli** olmak üzere **3 sınıfa** ayrılır; işin asıl yürütüldüğü faaliyet esas alınır.\n\n- **Çok tehlikeli** sınıfta (A), **tehlikeli** sınıfta (B), **az tehlikeli** sınıfta (C) sınıfı İSG uzmanı görevlendirilir.\n- Kamu kurumları hariç **10'dan az çalışanı** bulunan **tehlikeli ve çok tehlikeli** işyerlerinin İSG hizmetleri Bakanlıkça desteklenebilir (Md. 7).",
+      "tags": [
+        "tehlike sınıfı",
+        "İSG uzmanı",
+        "işyeri hekimi"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "6331_03",
+      "article_number": "Md. 13–15",
+      "title": "Çalışmaktan Kaçınma Hakkı, İş Kazası Bildirimi (3 İş Günü) ve Sağlık Gözetimi",
+      "content": "## Çalışmaktan Kaçınma Hakkı (Md. 13)\n\n- **Ciddi ve yakın tehlike** ile karşı karşıya kalan çalışanlar kurula (yoksa işverene) başvurarak tedbir alınana kadar **çalışmaktan kaçınabilir**; bu sürede **ücretleri ve hakları saklıdır**.\n\n## İş Kazası ve Meslek Hastalığı Bildirimi (Md. 14)\n\n| Bildirim Yükümlüsü | Süre (SGK'ya) |\n|---|---|\n| **İşveren** (iş kazası / meslek hastalığını öğrendikten sonra) | **3 iş günü** içinde |\n| **Sağlık hizmeti sunucuları** (kendilerine intikal eden vakaları) | En geç **10 gün** içinde |",
+      "tags": [
+        "çalışmaktan kaçınma",
+        "3 iş günü",
+        "10 gün",
+        "SGK bildirimi"
+      ],
+      "order_index": 3
+    },
+    {
+      "id": "6331_04",
+      "article_number": "Md. 20, 22, 25",
+      "title": "Çalışan Temsilcisi, İSG Kurulu (50 Çalışan) ve İşin Durdurulması",
+      "content": "## Çalışan Temsilcisi Sayıları (Md. 20)\n\n| Çalışan Sayısı | Temsilci Sayısı |\n|---|---|\n| 2 – 50 | **1** |\n| 51 – 100 | **2** |\n| 101 – 500 | **3** |\n| 501 – 1.000 | **4** |\n| 1.001 – 2.000 | **5** |\n| 2.001 ve üzeri | **6** |\n\n## İş Sağlığı ve Güvenliği Kurulu (Md. 22)\n\n- **50 ve daha fazla** çalışanın bulunduğu ve **6 aydan fazla** süren sürekli işlerin yapıldığı işyerlerinde işveren **İSG Kurulu** kurar.",
+      "tags": [
+        "çalışan temsilcisi",
+        "50 çalışan",
+        "6 ay",
+        "İSG kurulu"
+      ],
+      "order_index": 4
+    }
+  ]
+}

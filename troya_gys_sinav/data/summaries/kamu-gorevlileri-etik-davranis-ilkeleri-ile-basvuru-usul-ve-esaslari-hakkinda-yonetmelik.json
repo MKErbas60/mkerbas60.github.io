@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "id": "etik_01",
+      "article_number": "Md. 1–2, 23, 29",
+      "title": "Kapsam, Etik Sözleşmesi ve Etik Komisyonu",
+      "content": "## Kapsam Dışı Olanlar (Md. 2)\n\nCumhurbaşkanı, **TBMM üyeleri**, **Bakanlar**, **Türk Silahlı Kuvvetleri**, **yargı mensupları** ve **üniversiteler** (2547 kapsamındakiler) bu Yönetmelik kapsamı dışındadır.\n\n## Etik Sözleşmesi ve Etik Günü\n\n- Kamu görevine ilk atamada **Etik Sözleşmesi** imzalanarak **özlük dosyasına** konulur (Md. 23).\n- Kurum ve kuruluşlarda üst yönetici tarafından kurum içinden **en az 3 kişilik Etik Komisyonu** oluşturulur (Md. 29).\n- **25 Mayıs** ülke genelinde **Etik Günü**, aynı hafta ise **Etik Haftası** olarak kutlanır.",
+      "tags": [
+        "etik sözleşmesi",
+        "etik komisyonu",
+        "25 Mayıs",
+        "kapsam dışı"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "etik_02",
+      "article_number": "Md. 5–22",
+      "title": "Temel Etik Davranış İlkeleri ve Hediye Alma Yasağı",
+      "content": "## Başlıca Etik İlkeler\n\n- Görevin yerine getirilmesinde **kamu hizmeti bilinci**, halka hizmet bilinci, **saygınlık ve güven**, **nezaket ve saygı**, **dürüstlük ve tarafsızlık**, **çıkar çatışmasından kaçınma**, **şeffaflık ve katılımcılık**.\n- **Yetkili makamlara bildirim (Md. 12):** Yasadışı veya etik dışı bir iş istendiğinde amire bildirilir; amir yazılı ısrar ederse yerine getirilir veya konusu suç ise hiç yerine getirilmez.\n- **Hediye alma ve menfaat sağlama yasağı (Md. 15):** Kamu görevlisi tarafsızlığını etkileyebilecek hiçbir hediye alamaz. Uluslararası protokol gereği alınan ve **asgari ücretin 10 katını** aşan hediyeler **1 ay içinde** kurum demirbaşına kaydedilir.\n- **Eski kamu görevlileriyle ilişkiler (Md. 21):** Görevden ayrılanlara ayrılışlarından itibaren **2 yıl** süreyle eski kurumlarına karşı taahhüt/komisyonculuk/temsil görevi verilemez.",
+      "tags": [
+        "hediye yasağı",
+        "çıkar çatışması",
+        "eski kamu görevlileri"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "etik_03",
+      "article_number": "Md. 31–39",
+      "title": "Etik Kuruluna Başvuru Şartı ve İnceleme Süresi (3 Ay)",
+      "content": "## Kimler Hakkında Nereye Başvurulur? (Md. 32)\n\n| İncelenecek Kamu Görevlisi | Başvuru Mercii |\n|---|---|\n| **En az genel müdür** veya Kurulca eşiti sayılan üst düzey kamu görevlileri | **Kamu Görevlileri Etik Kurulu** |\n| Diğer kamu görevlileri | İlgili kurumun **disiplin mercileri** *(etik ilkeler açısından değerlendirilir)* |\n\n- Yargı organlarında incelenmekte olan veya yargıca karara bağlanmış konular Kurula götürülemez.\n- Fiilin öğrenildiği tarihten itibaren **2 yıl** geçtikten sonra etik başvuru yapılamaz.\n- Etik Kurulu incelemesini **en geç 3 ay içinde** tamamlar.",
+      "tags": [
+        "genel müdür",
+        "Etik Kurulu",
+        "2 yıl",
+        "3 ay"
+      ],
+      "order_index": 3
+    }
+  ]
+}

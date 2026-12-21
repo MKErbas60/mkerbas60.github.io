@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "yaz_01",
+      "article_number": "Md. 1–7",
+      "title": "EBYS Esası, Kağıt Boyutu, Kenar Boşlukları ve Yazı Tipi",
+      "content": "## Ortam ve Biçim Standartları (3246 / 2657 CB Kararı ile yürürlükteki Yönetmelik)\n\n- Resmî yazışmaların **elektronik ortamda (EBYS) ve güvenli elektronik imza ile** yapılması esastır; zorunlu hâllerde fiziksel ortam kullanılır.\n- **Kâğıt boyutu:** **A4 (210 × 297 mm)**.\n- **Yazı alanı kenar boşlukları:** Sayfanın üst, alt, sol ve sağ kenarından **2,5 cm** boşluk bırakılır.\n- **Yazı tipi ve boyutu:** **\"Times New Roman\"** veya **\"Arial\"** yazı tipiyle **12 punto** (tablo/dipnotlarda en az 8–9 punto) kullanılır.",
+      "tags": [
+        "EBYS",
+        "A4",
+        "2,5 cm",
+        "Times New Roman",
+        "Arial 12 punto"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "yaz_02",
+      "article_number": "Md. 8–15",
+      "title": "Resmî Yazının Bölümleri: Başlık, Sayı, Tarih, Konu ve Muhatap",
+      "content": "## Üst Bölümlerin Düzeni\n\n1. **Başlık (Antet):** İlk satıra **\"T.C.\"** kısaltması, ikinci satıra idarenin adı **büyük harflerle**, üçüncü satıra birimin adı **ilk harfleri büyük** ortalanarak yazılır.\n2. **Sayı:** `\"Sayı : E-DETSİSNo-SDP-BelgeKayıtNo\"` (elektronik belgede **\"E-\"**, zorunlu hâl belgesinde **\"Z-\"** ön eki bulunur).\n3. **Tarih:** Elektronik belgede **son imzanın atıldığı anda** sistemce otomatik verilir (GG.AA.YYYY).\n4. **Konu:** `\"Konu :\"` yanına başlık hizasını geçmeyecek biçimde ilk harfleri büyük yazılır; sonunda noktalama işareti konulmaz.\n5. **Muhatap:** Konunun altından 2–4 satır boşlukla ortalanarak **büyük harflerle** yazılır.",
+      "tags": [
+        "başlık",
+        "E- ön eki",
+        "DETSİS",
+        "standart dosya planı"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "yaz_03",
+      "article_number": "Md. 16–22",
+      "title": "Metin Sonu İfadeleri (Arz / Rica), İmza ve Parafe (En Fazla 5 Kişi)",
+      "content": "## Hitap Sonu Kuralı (Md. 16)\n\n| Yazının Yönü | Bitiş İfadesi |\n|---|---|\n| **Alt makama** yazılan yazılar | **\"... rica ederim.\"** |\n| **Üst ve aynı düzey** makamlara yazılan yazılar | **\"... arz ederim.\"** |\n| **Hem üst/eş hem alt** makamlara dağıtımlı yazılar | **\"... arz ve rica ederim.\"** |\n\n## İmza ve Parafe Kuralları (Md. 19–20)\n\n- İmza sahibinin **adı ilk harfi büyük**, **soyadı büyük harflerle**, alt satıra unvanı ilk harfleri büyük ortalanarak yazılır. Vekâleten imzada **\"V.\"**, adına imzada **\"a.\"** kullanılır.\n- Fiziksel veya elektronik belgede **en fazla 5 görevli tarafından paraf** yapılabilir.",
+      "tags": [
+        "arz ederim",
+        "rica ederim",
+        "en fazla 5 paraf",
+        "imza"
+      ],
+      "order_index": 3
+    },
+    {
+      "id": "yaz_04",
+      "article_number": "Md. 23–33",
+      "title": "Ek, Dağıtım, Gizlilik/Öncelik Dereceleri ve Doğrulama Bilgisi",
+      "content": "## Gizlilik ve Süreli Yazılar\n\n- **Öncelik dereceleri:** **\"ACELE\"** ve **\"GÜNLÜDÜR\"** ibareleri sağ üst köşede **kırmızı renkli ve büyük harflerle** belirtilir; **\"ACELE\"** yazılara derhâl ve süratle işlem yapılır.\n- **Doğrulama bilgisi:** EBYS'de üretilen belgelerin en altında karekod ve `belgedogrulama` adresi/doğrulama kodu yer alır.\n- **Gerçek kişilere yazılan yazılar:** `\"Sayın Adı SOYADI\"` hitabıyla başlar ve **\"... saygılarımla rica ederim.\"** / **\"... bilgilerinize sunulur.\"** gibi uygun ifadeyle biter.",
+      "tags": [
+        "ACELE",
+        "GÜNLÜDÜR",
+        "kırmızı ibare",
+        "belge doğrulama"
+      ],
+      "order_index": 4
+    }
+  ]
+}

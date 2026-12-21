@@ -1,7 +1,7 @@
 {
   "app": "troya_yks_sinav",
   "compression": "gzip",
-  "content_version": 11,
+  "content_version": 12,
   "files": {
     "blueprints.json": {
       "pkg": "blueprints.json.pkg",
@@ -222,178 +222,178 @@
     },
     "topics/ayt-biyoloji.json": {
       "pkg": "topics/ayt-biyoloji.json.pkg",
-      "raw_sha256": "186f38d9ce974dfb0320efff07f23b2c945aaa21d1f23305a1871844833d0f4d",
-      "raw_size": 92974,
-      "sha256": "2eaf57b5960438e87e10c1142161c172cae12ae4851f98a6e37d6943d911c8f7",
-      "size": 30318
+      "raw_sha256": "17c9c5a814e0585207381af628b32e4a787a05b8a6a5b5fa3b94b595d71fc68c",
+      "raw_size": 92988,
+      "sha256": "a2f14694d1887ddf5ea8bb17161939f923f31dfa5a10abdd2ed5df49dbd7b44b",
+      "size": 30319
     },
     "topics/ayt-cografya1.json": {
       "pkg": "topics/ayt-cografya1.json.pkg",
-      "raw_sha256": "14455cca642266f87b9c16f70c955c53ba075de80546bcb40d7cd8523bfa7da3",
-      "raw_size": 38675,
-      "sha256": "748f3b138030d161998bfa30674b6fd471d70983bd5d4ae1a3fd93e9577ac1fd",
-      "size": 13095
+      "raw_sha256": "f29cf93f2268d3dc5e6e35c9240f893caa64d7be43d1a2d1b728bbfb282d1aa6",
+      "raw_size": 38668,
+      "sha256": "d1e4c9c40e09e03111c56b5fa6f2e970659986ba3eaeb2972653cc8cdb15db64",
+      "size": 13086
     },
     "topics/ayt-cografya2.json": {
       "pkg": "topics/ayt-cografya2.json.pkg",
-      "raw_sha256": "75f74c933df5f02893c2d125c66ef3fa76775b529dd0e287c32f103cb657fc4a",
-      "raw_size": 73681,
-      "sha256": "e6e9cd625d2084c89d2ff9c04f596893249fad8cb592dbd691a8ffffac9698c3",
-      "size": 23598
+      "raw_sha256": "0154a8d8112c5e903d57c47be93875f562b802518f0f955bf4315aef22ee7fbf",
+      "raw_size": 73691,
+      "sha256": "a87328086c650bd8cefb51d4ff8522c5ab784dd907475958603e20f464238b1a",
+      "size": 23593
     },
     "topics/ayt-din.json": {
       "pkg": "topics/ayt-din.json.pkg",
-      "raw_sha256": "b13e76228972ac8a46f90a986c5d87d7d70c19c2a8bc4d2c6d6121db2fe5122f",
-      "raw_size": 41869,
-      "sha256": "6b5a593bd2875d9fa3d4edcb8357dc501b5fd88ba29c3aa0dcf0e2fe4459389b",
-      "size": 14862
+      "raw_sha256": "d0f5d7eb24b878cf2635d3f5a14cc2666b56aa3dca062466f0d83b33dc8d3798",
+      "raw_size": 41875,
+      "sha256": "648b9effce87ae515ab8f03fceab920a891eed6aafdb523dc4128928b37df8c6",
+      "size": 14857
     },
     "topics/ayt-edebiyat.json": {
       "pkg": "topics/ayt-edebiyat.json.pkg",
-      "raw_sha256": "cb218ef1554d8de74d9e66d7bef608f3ad98ad0d019754a39db1df6c4a384fb0",
-      "raw_size": 83587,
-      "sha256": "15b9cf0169fd7e1c259e24bc67af99825c5b7207bbe7a9a67963d71b019e2abb",
-      "size": 27768
+      "raw_sha256": "bdc9ef391d954589259fa6b440daf8ed028b57ae3d2289a3773b9d0cbb888b91",
+      "raw_size": 83597,
+      "sha256": "0d4455556706dc691c3a3959914f5f5e1fb7135c880b487818600d3a2b8740a2",
+      "size": 27764
     },
     "topics/ayt-felsefe.json": {
       "pkg": "topics/ayt-felsefe.json.pkg",
-      "raw_sha256": "83dad2d02aad5fbb2a4623ae6dcfcfb4db44740bdb8525bf5a3eed97db8163ec",
-      "raw_size": 86508,
-      "sha256": "f91a15f7d2fc358c19ab6a6d6e3366d01685e77f510e232668034156aac4c7af",
+      "raw_sha256": "e8a01113f1f657926d815cfa654cedf34ce795ff19332b45294da1fa0fcf6918",
+      "raw_size": 86519,
+      "sha256": "01a388a5de6bf4afe0fe7c1b0a2cb9bc46cd7a4537539f7f1167beffa7eefd43",
       "size": 27422
     },
     "topics/ayt-fizik.json": {
       "pkg": "topics/ayt-fizik.json.pkg",
-      "raw_sha256": "ba4980b39a5dce90fe3c17d1890a6019199f3f9388202b73600016f7525c0e96",
-      "raw_size": 93341,
-      "sha256": "be89bdbf621413fd732f20022d730854739133816f621d705562f84388e1dfc8",
-      "size": 28251
+      "raw_sha256": "49def7454439ebb5cd4be6e88f9efceef5fd9d254790a1f0b8d0dc790fe2454a",
+      "raw_size": 93356,
+      "sha256": "8d9eacb8d1e304dc51b15eaa9c7087a1ad0dc5232f676785c26af9d594dd29c4",
+      "size": 28250
     },
     "topics/ayt-kimya.json": {
       "pkg": "topics/ayt-kimya.json.pkg",
-      "raw_sha256": "85f9b028e5948d46bdfa39835473f7467e90e20fb665b24420003866f39640e8",
-      "raw_size": 76178,
-      "sha256": "0ec71ebd13f6b92ea319e6c26cc38728f9847b3a0203347b31cf12b26a1ea2bb",
-      "size": 24091
+      "raw_sha256": "9645eb28b994a29b30ee5c6cc2ac7345f62641e773a96fce0da0494d67ea4d09",
+      "raw_size": 76190,
+      "sha256": "b28e61255fdb0bfdc3d93babea86bd0a23f193f0a73e5e47c2b60aebd4307a10",
+      "size": 24089
     },
     "topics/ayt-matematik.json": {
       "pkg": "topics/ayt-matematik.json.pkg",
-      "raw_sha256": "e989498773983755780a334a7e36f948af717760c39c2da5a511e5b7a4a737a8",
-      "raw_size": 112751,
-      "sha256": "3c7a051e61c481f3939c6825e2923f006aac16469cce637f637ec09598081997",
-      "size": 31918
+      "raw_sha256": "7e975cf52b4b654dec1781201eb308e8122f806378f58f34d7cc2bade4995e7f",
+      "raw_size": 112769,
+      "sha256": "361ab5775b348087ba98ecd500a4f320ae4230687e5a596ceb7bb03ad10b9c77",
+      "size": 31916
     },
     "topics/ayt-tarih1.json": {
       "pkg": "topics/ayt-tarih1.json.pkg",
-      "raw_sha256": "546016f707a8e55b75985b6c8046481063ac9108ba8a30a1b17c081907784160",
-      "raw_size": 60659,
-      "sha256": "8c876597c2e70d969f23cf0630307393911d008fe5f72a8a828ba0e88e4258a8",
-      "size": 19947
+      "raw_sha256": "564ddfceec30c0745afc1f7bfdee19a504be82975f199b07a7788a3dda905830",
+      "raw_size": 60668,
+      "sha256": "5680b5ea1030cd09ce35a950a5bdca0c33d0f15a21452befbb1f3cfa4d98da5e",
+      "size": 19941
     },
     "topics/ayt-tarih2.json": {
       "pkg": "topics/ayt-tarih2.json.pkg",
-      "raw_sha256": "ef926fdb7257cb3a8eada97efbf4c54c0a27e30aa4199b39dfb022ea625b1985",
-      "raw_size": 92475,
-      "sha256": "6c8ab7bfae7a12cf9032f48a0e2d7787045ecc05a64b5a5ed1bf8986a8c71cf3",
-      "size": 31162
+      "raw_sha256": "716ecf9715e280cd6ab911a47e9ab43478fab793cd71031691332b8cd4f32efa",
+      "raw_size": 92485,
+      "sha256": "654b63a0da57dbe16299207ff3a07e1b3061c33ba3a7b9e43e6b23e94e0c6354",
+      "size": 31157
     },
     "topics/tyt-biyoloji.json": {
       "pkg": "topics/tyt-biyoloji.json.pkg",
-      "raw_sha256": "f31796726aecfd1f9b9f94ff326d29078f1278a47cf2b4a6ceb73802f58d01a1",
-      "raw_size": 48125,
-      "sha256": "1e62bbce56a4233de82d59c8cbdc2db4a849319d6e2f8c057f7937f23cf10ddd",
-      "size": 15326
+      "raw_sha256": "9c003a44d44dd79343fe3fe49824a9ce5df8cf2ac4086e5c25ad3c44208d0f64",
+      "raw_size": 48132,
+      "sha256": "807c5cbde6cbaa48386d982db46c5cfe61699fce8be83d61cdb78ba33609b21c",
+      "size": 15327
     },
     "topics/tyt-cografya.json": {
       "pkg": "topics/tyt-cografya.json.pkg",
-      "raw_sha256": "122272beb19c373cf942c4bcb8ec273700a6dcb92919750a574651f9d53d2712",
-      "raw_size": 97219,
-      "sha256": "59b728e52ec3aefeaeef942eec6a9c0087957863f77d3beee8aa89f6f2777026",
-      "size": 30777
+      "raw_sha256": "7c48f0d0a0381ef58b7de58815d0ad297be90f35542a959254d90c96e81de54f",
+      "raw_size": 97229,
+      "sha256": "d9c68e67acecaeac0603a29110cfddab8f6c47259186823b8ffd338a6c701d42",
+      "size": 30775
     },
     "topics/tyt-din.json": {
       "pkg": "topics/tyt-din.json.pkg",
-      "raw_sha256": "4378be2f8a64d86ceb3a2ce68aa36be0c1b7abbc6511b22f6d47d0269dd34b98",
-      "raw_size": 44845,
-      "sha256": "57d212e02f6d5099ecd56100d8b40784c6fa7b1578b0554bf108f099f5b4c650",
-      "size": 15359
+      "raw_sha256": "b53ecf47e192ebced114fbac2fd24b7ce0124b5e43e383f2deda3b9d8a32b3c0",
+      "raw_size": 44851,
+      "sha256": "e9d06243535e8bc654eb76e233564c419f3a798df067cf08ec9f90ec0a5fced0",
+      "size": 15356
     },
     "topics/tyt-felsefe.json": {
       "pkg": "topics/tyt-felsefe.json.pkg",
-      "raw_sha256": "dd3d08363872812724d00878e0e3c5342c53b86791e2495453ee9a89fceccd15",
-      "raw_size": 57672,
-      "sha256": "f5a341910f0a8a8ed7e2e80e8bf64ab28d95f95ed59eff0a2fd1af7bdd7c062d",
-      "size": 18311
+      "raw_sha256": "f037224eadaef6726885ec0c0c413604e30c39f9331f4fdf3a7132367f330dcd",
+      "raw_size": 57679,
+      "sha256": "cccacaec32f356ab25b27976332b54cb4056d68a54fc4b21d83cc5964ec71f8b",
+      "size": 18310
     },
     "topics/tyt-fizik.json": {
       "pkg": "topics/tyt-fizik.json.pkg",
-      "raw_sha256": "b1d32541cbbda5830bfa015444c5b066d40632f91968c49a87ba621cdd9b253b",
-      "raw_size": 73400,
-      "sha256": "8796a17d555257e0c04b94f5d1e3a128e431075f6db04fe001b726106c7bbcb9",
-      "size": 23464
+      "raw_sha256": "7fef26d29ea4b7370133fae7751afb44db2b12dcd57e18596a940e9f19521f0c",
+      "raw_size": 73409,
+      "sha256": "c3e7c2c49ea282cd39b68037092633d486b94f6f8dce22c7d337c11946c66d6b",
+      "size": 23461
     },
     "topics/tyt-geometri.json": {
       "pkg": "topics/tyt-geometri.json.pkg",
-      "raw_sha256": "eeae284bdcd310e3083dba5be045d3ffa5d4462236ea3a972b6b29202c49ef42",
-      "raw_size": 49682,
-      "sha256": "0d3d050974039599ee44df8b43433f49ba1ba845d48e1df30b002435a1fad312",
-      "size": 13805
+      "raw_sha256": "ae73229c1b2b7affe29a87c282c0b6e772eac2f0b6db365f86ba77694525b792",
+      "raw_size": 49689,
+      "sha256": "ff42de97d8af95aa4bc0f5b5b9d69199d8710eead70cf3dda1de5e100336215b",
+      "size": 13803
     },
     "topics/tyt-kimya.json": {
       "pkg": "topics/tyt-kimya.json.pkg",
-      "raw_sha256": "28ee37ef5f454ea7ad271311556a0a15b1fee1b83fca0cb4e72a58b9b05d6374",
-      "raw_size": 70040,
-      "sha256": "749a533ffcebec6dd279ea62caf75e22cc24a8bb4c6b7f3189dc8750cefc77ec",
-      "size": 22051
+      "raw_sha256": "838b9de34395fdcfd1b03eaded922763077628cf4fd7f77f9cd1388849653f50",
+      "raw_size": 70050,
+      "sha256": "bb527771ef92d91720d0edde25534439ae6d9c23f777a5b51bba847fd2263691",
+      "size": 22050
     },
     "topics/tyt-matematik.json": {
       "pkg": "topics/tyt-matematik.json.pkg",
-      "raw_sha256": "67df10241672e800f209989b3455bc7816fa60dca8849fd0e0f61dcf8e33eab2",
-      "raw_size": 146414,
-      "sha256": "e5509e2e3de2e77991ca339df67a357a45d7f241f2a4046cb7ba566db6827223",
-      "size": 42440
+      "raw_sha256": "6b2e7f5b3b26e2176a5535e1e3062774dc1e6a093351ed4f166711a2ed1f89fc",
+      "raw_size": 146438,
+      "sha256": "d27f37e7a754ce6084f6472bc5838bbebb38a23f5b75f2e121e68b19bd41051b",
+      "size": 42438
     },
     "topics/tyt-tarih.json": {
       "pkg": "topics/tyt-tarih.json.pkg",
-      "raw_sha256": "ab93f3897c765b8b345b28621aa2186b355ae14bef6ef07325e34174f2d7bbe6",
-      "raw_size": 126533,
-      "sha256": "a1d0cd079351ee7437e0d60fa9dd403d4cdf26eeb413c269119c44fc5856cbea",
-      "size": 39620
+      "raw_sha256": "dc439489bc27b2eb04cec3be52696e5ebb85270d8bc2beaa5eced1a87d6d819c",
+      "raw_size": 126546,
+      "sha256": "3c910b27b551707a8eaf99cd7cc59da149defef9e32a104c7e0d8ca4977deb8a",
+      "size": 39621
     },
     "topics/tyt-turkce.json": {
       "pkg": "topics/tyt-turkce.json.pkg",
-      "raw_sha256": "55e0fa154f90b72c30ba2eb6112d8590c4d8738932527de63452e16ced2c45aa",
-      "raw_size": 133693,
-      "sha256": "a5d2f2f88a61c7ceac6f9eb82e6ba7fa5dd2ab7dd0f0a2d9b5b6aeb0c6eb39a0",
-      "size": 40530
+      "raw_sha256": "b451b917a203f4e461839f62aba1c5a76fbf29b9f555f59db5f2ae7b3e08a5ed",
+      "raw_size": 133721,
+      "sha256": "1efb8a0ba87a70b1bd1a7f78ab5fdd77449e0ebdb07eea44a824553571973ff3",
+      "size": 40537
     },
     "topics/ydt-almanca.json": {
       "pkg": "topics/ydt-almanca.json.pkg",
-      "raw_sha256": "18068409063d781e8d5709d21ca06d14de8a35efa53f8b143abb69e11af77704",
-      "raw_size": 41348,
-      "sha256": "9bf5ee530cb29ffc97d5d100440615f832dd6ef8eee6b0664d500b268c8521bf",
-      "size": 13936
+      "raw_sha256": "9ce935be78fcd185f6986f8bb1e812958817278828c99e2c927a329c0da52571",
+      "raw_size": 41352,
+      "sha256": "0eba35ea19837372d516d9f03c4edb84d908a68df7494837cff37c263a4dc490",
+      "size": 13933
     },
     "topics/ydt-arapca.json": {
       "pkg": "topics/ydt-arapca.json.pkg",
-      "raw_sha256": "6d01d62f4c3f26f24d9e4910477f1a95cb9159a39d5095f18b6d3571189c9180",
-      "raw_size": 46899,
-      "sha256": "0dda446c882b05b36005fb7118241db0b82fb61d6d7419d8f0c096add83200aa",
-      "size": 14846
+      "raw_sha256": "8452c5a0c839710179cb8a02dfb9150548444cd5aa8095f62f1ac344e26494d9",
+      "raw_size": 46900,
+      "sha256": "c94ffe4647442a953470d106ee6b8772a98c32246639906acb9ded3ffaaec491",
+      "size": 14843
     },
     "topics/ydt-fransizca.json": {
       "pkg": "topics/ydt-fransizca.json.pkg",
-      "raw_sha256": "0c3c26cfff17672306663188c991fe57d6314286acf941ecc78c32ac9a779330",
-      "raw_size": 43643,
-      "sha256": "25fd75c0b6a50ff7035e368368480cc0d83bce860b747ef58435bdcd34d66a3b",
-      "size": 14570
+      "raw_sha256": "02048f68bc99c0c17d7bcce7e838248b1981229d7c916ca52eafa5a34bd34877",
+      "raw_size": 43644,
+      "sha256": "22ba9330a753cdaf2c28713f6c40d4707f74c2801e827d9fd96862be341bc62d",
+      "size": 14567
     },
     "topics/ydt-ingilizce.json": {
       "pkg": "topics/ydt-ingilizce.json.pkg",
-      "raw_sha256": "45f6268f86eb3d482c4a00767b166dee8d56d8e4e93460879089ef67907b6e66",
-      "raw_size": 66637,
-      "sha256": "e4b563eaadb729ad84ec41b603bdd836f0de4fe9180d201dd14e7f233380a33f",
-      "size": 23820
+      "raw_sha256": "b8b605443071e95886f0d256dc6ad9719e8e8e3c5c5b86c90cb321d5e7cf4de2",
+      "raw_size": 66646,
+      "sha256": "c7cff6ca23cd9dd211538aec84a1e945872e2d755d45e73d7848ef13ffe9dfdd",
+      "size": 23812
     },
     "tr-provinces.json": {
       "pkg": "tr-provinces.json.pkg",
@@ -410,7 +410,7 @@
       "size": 1353
     }
   },
-  "generated_at": "2026-12-18T13:05:02Z",
+  "generated_at": "2026-12-21T11:08:13Z",
   "key_id": "2026-main",
   "schema": 2,
   "signature_alg": "ECDSA-P256-SHA256"

@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "id": "5018_01",
+      "article_number": "Md. 1–4",
+      "title": "Kapsam ve Merkezi Yönetim Bütçe Cetvelleri (I–IV)",
+      "content": "## Kamu İdarelerinin Sınıflandırılması (Md. 3)\n\n**Genel Yönetim** = **Merkezi Yönetim** + **Sosyal Güvenlik Kurumları (IV)** + **Mahallî İdareler**.\n\n| Cetvel | İdare Türü | Örnek |\n|---|---|---|\n| **(I) Sayılı Cetvel** | Genel Bütçeli İdareler | Bakanlıklar, Emniyet, Diyanet |\n| **(II) Sayılı Cetvel** | Özel Bütçeli İdareler | YÖK, Üniversiteler, TÜBİTAK, KGM |\n| **(III) Sayılı Cetvel** | Düzenleyici ve Denetleyici Kurumlar | RTÜK, BDDK, SPK, EPDK, KİK |\n| **(IV) Sayılı Cetvel** | Sosyal Güvenlik Kurumları | SGK, Türkiye İş Kurumu |\n\n> **Kapsam Dışı:** KİT'ler ve kamu bankaları 5018 kapsamı dışındadır.",
+      "tags": [
+        "5018 cetveller",
+        "genel yönetim",
+        "merkezi yönetim"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "5018_02",
+      "article_number": "Md. 5–10, 11",
+      "title": "Kamu Maliyesinin İlkeleri, Bakan ve Üst Yöneticiler",
+      "content": "## Üst Yöneticiler (Md. 11)\n\n- **Bakanlıklarda:** En üst yönetici *(Bakan yardımcısı / ilgili mevzuattaki üst yönetici; Millî Savunma Bakanlığında **Bakan**)*,\n- **İl özel idarelerinde:** **Vali**,\n- **Belediyelerde:** **Belediye Başkanı**.\n\nÜst yöneticiler; stratejik planların ve bütçelerin kalkınma planına uygun hazırlanmasından, kaynakların **etkili, ekonomik ve verimli** elde edilip kullanılmasından ve iç kontrol sisteminin işleyişinden Bakana (mahallî idarelerde meclislere) karşı sorumludur.",
+      "tags": [
+        "üst yönetici",
+        "hesap verme",
+        "etkililik verimlilik"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "5018_03",
+      "article_number": "Md. 12–29",
+      "title": "Bütçe Türleri, Hazırlık Takvimi ve Ödenek Aktarma/Yedek Ödenek",
+      "content": "## Kritik Bütçe Takvimi ve Oranlar\n\n- **Orta Vadeli Program (OVP):** En geç **Eylül ayının ilk haftası** sonuna kadar Resmî Gazete'de yayımlanır.\n- **Merkezî Yönetim Bütçe Kanunu Teklifi:** Mali yılbaşından en az **75 gün önce** (**17 Ekim**) Cumhurbaşkanı tarafından TBMM'ye sunulur.\n- **Kurum İçi Ödenek Aktarma (Md. 21):** İdare bütçesi içinde aktarma yapmaya idareler yetkilidir; ancak personel giderleri tertiplerinden, aktarma yapılmış tertiplerden ve yedek ödenekten aktarma yapılmış tertiplerden başka tertiplere aktarma **yapılamaz**.\n- **Yedek Ödenek (Md. 23):** Genel bütçe ödeneklerinin **%2'sine** kadar yedek ödenek konulabilir.",
+      "tags": [
+        "17 Ekim",
+        "75 gün",
+        "yedek ödenek %2",
+        "OVP"
+      ],
+      "order_index": 3
+    },
+    {
+      "id": "5018_04",
+      "article_number": "Md. 31–35, 61",
+      "title": "Harcama Süreci: Harcama Yetkilisi, Gerçekleştirme ve Muhasebe Yetkilisi",
+      "content": "## Görevler Ayrılığı İlkesi (Md. 60–61)\n\n1. **Harcama Yetkilisi (Md. 31):** Bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisidir; **harcama talimatı** verir.\n2. **Gerçekleştirme Görevlisi (Md. 33):** İşin yaptırılması, mal/hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması ve **ödeme emri belgesinin** hazırlanmasından sorumludur.\n3. **Muhasebe Yetkilisi (Md. 61):** Ödeme aşamasında yalnız **yetkililerin imzasını, belgelerin tamam olmasını, maddi hata bulunup bulunmadığını ve hak sahibinin kimliğini** kontrol eder.\n\n> **Kritik Kural:** **Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez** (Md. 60).",
+      "tags": [
+        "harcama yetkilisi",
+        "gerçekleştirme görevlisi",
+        "muhasebe yetkilisi"
+      ],
+      "order_index": 4
+    },
+    {
+      "id": "5018_05",
+      "article_number": "Md. 41–43, 55–71",
+      "title": "Faaliyet Raporu, Kesin Hesap, İç Kontrol, İç Denetim ve Dış Denetim",
+      "content": "## Raporlama ve Denetim Süreleri\n\n- **İdare Faaliyet Raporları (Md. 41):** İzleyen yılın **Şubat ayı** sonuna kadar kamuoyuna açıklanır (mahallî idarelerde Mart/Nisan).\n- **Kesin Hesap Kanunu Teklifi (Md. 42):** İzleyen mali yılın **Haziran ayı sonuna kadar** Cumhurbaşkanınca TBMM'ye sunulur; Sayıştay genel uygunluk bildirimini en geç **75 gün** içinde sunar.\n- **İç Denetim (Md. 63–67):** Sertifikalı **iç denetçiler** tarafından yapılır; İç Denetim Koordinasyon Kurulu (İDKK) **7 üyeden** oluşur.\n- **Dış Denetim (Md. 68):** **Sayıştay** tarafından yürütülür.\n- **Kamu Zararı Zamanaşımı (Md. 74):** Fiilin vuku bulduğu tarihi izleyen mali yılbaşından itibaren **10 yıl** sonunda zamanaşımına uğrar.",
+      "tags": [
+        "kesin hesap",
+        "Haziran sonu",
+        "iç denetçi",
+        "Sayıştay",
+        "10 yıl zamanaşımı"
+      ],
+      "order_index": 5
+    }
+  ]
+}

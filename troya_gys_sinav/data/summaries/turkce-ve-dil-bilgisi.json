@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "id": "trk_01",
+      "article_number": "Anlam Bilgisi",
+      "title": "Sözcükte, Cümlede ve Paragrafta Anlam",
+      "content": "## Temel Kavramlar\n\n- **Sözcükte Anlam:** Gerçek (temel), yan, mecaz ve terim anlam; somutlama/soyutlama; deyimler ve atasözleri.\n- **Cümlede Anlam İlişkileri:**\n  - **Neden-sonuç (gerekçe):** *Her iki yargı da gerçekleşmiştir* (\"Çalıştığı için başardı\").\n  - **Amaç-sonuç:** *Amacın gerçekleşip gerçekleşmediği henüz belli değildir* (\"Başarmak üzere plan yaptı\").\n  - **Koşul-sonuç, karşılaştırma, varsayım, olasılık, aşamalı durum, kanıksama ve yadsıma**.\n- **Paragrafta Anlatım Biçimleri:** **Açıklama** (bilgi verme), **Tartışma** (tez-antitez), **Öyküleme** (olay akışı), **Betimleme** (sözcüklerle resim çizme).",
+      "tags": [
+        "neden sonuç",
+        "amaç sonuç",
+        "anlatım biçimleri",
+        "paragraf"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "trk_02",
+      "article_number": "Ses ve Yazım",
+      "title": "Ses Olayları, Yazım Kuralları ve Noktalama İşaretleri",
+      "content": "## Sık Sorulan Ses Olayları\n\n- **Ünlü düşmesi:** *ağız → ağzı, ayır-ıntı → ayrıntı, oyun-a → oyna-*.\n- **Ünsüz yumuşaması (değişimi):** *p, ç, t, k → b, c, d, ğ* (*kitap → kitabı*).\n- **Ünsüz benzeşmesi (sertleşmesi):** *f, s, t, k, ç, ş, h, p* sonrasında *c, d, g → ç, t, k* (*1923'te, çalışkan*).\n- **Ünlü daralması:** *bekle-yor → bekliyor, de-ye → diye, ye-yecek → yiyecek*.\n\n## Kritik Yazım ve Noktalama Kuralları\n\n- **Kurum, kuruluş ve kurul adlarına** gelen ekler **kesme işaretiyle ayrılmaz**: *Türkiye Büyük Millet Meclisine, Bakanlar Kurulunun* *(istisna: Avrupa Birliği'ne)*.\n- Bağlaç olan **da/de** ve **ki** ayrı yazılır (*sanki, oysaki, mademki, belki, hâlbuki, çünkü, meğerki, illaki* bitişiktir).\n- Sıralı cümlelerde virgülle ayrılmış tür/takımları ayırmak için **noktalı virgül (;)** kullanılır; kendisiyle ilgili örnek verilecek cümlenin sonuna **iki nokta (:)** konur.",
+      "tags": [
+        "ses olayları",
+        "kurum adlarına ek",
+        "yazım kuralları",
+        "noktalama"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "trk_03",
+      "article_number": "Yapı ve Ögeler",
+      "title": "Sözcük Türleri, Fiilimsiler, Cümlenin Ögeleri ve Anlatım Bozuklukları",
+      "content": "## Cümlenin Ögeleri Bulma Sırası (**YÖN** Kuralı)\n\n1. Önce **Yüklem** bulunur (tamlamalar ve deyimler bölünmez),\n2. Sonra **Özne** (*\"Kim / Ne?\"*),\n3. Ardından **Nesne** (Belirtisiz: *\"Ne?\"*; Belirtili: *\"Neyi / Kimi?\"*),\n4. En son **Tümleçler** (Yer tamlayıcısı: *-e/-de/-den*; Zarf tümleci: *nasıl, ne zaman, niçin, ne kadar*).\n\n## Anlatım Bozuklukları\n\n- **Anlamsal:** Gereksiz sözcük (*\"yaklaşık üç yıla yakın\"*), çelişen sözler (*\"kesinlikle olabilir\"*), sözcüğün yanlış anlamda/yerde kullanımı (*\"ağrısız kulak delinir\"*).\n- **Yapısal (Dil Bilgisel):** Özne-yüklem uyumsuzluğu, öge eksikliği, tamlama yanlışlığı ve çatı uyuşmazlığı (*fiilimsi ile yüklemin etken/edilgen uyumu*).",
+      "tags": [
+        "cümlenin ögeleri",
+        "fiilimsiler",
+        "anlatım bozukluğu",
+        "çatı uyuşmazlığı"
+      ],
+      "order_index": 3
+    }
+  ]
+}

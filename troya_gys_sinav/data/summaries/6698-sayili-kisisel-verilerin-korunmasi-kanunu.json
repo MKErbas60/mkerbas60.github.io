@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "id": "6698_01",
+      "article_number": "Md. 1–4",
+      "title": "Tanımlar ve Kişisel Verilerin İşlenmesinde Genel İlkeler",
+      "content": "## Temel Tanımlar (Md. 3)\n\n- **İlgili kişi:** Kişisel verisi işlenen **gerçek kişi** *(tüzel kişiler kapsam dışıdır)*.\n- **Veri sorumlusu:** Kişisel verilerin işleme amaçlarını ve vasıtalarını belirleyen, veri kayıt sisteminin kurulmasından ve yönetilmesinden sorumlu gerçek veya tüzel kişi.\n- **Açık rıza:** Belirli bir konuya ilişkin, **bilgilendirilmeye dayanan** ve **özgür iradeyle** açıklanan rıza.\n\n## Genel İlkeler (Md. 4)\n\n1. Hukuka ve dürüstlük kurallarına uygun olma,\n2. Doğru ve gerektiğinde güncel olma,\n3. **Belirli, açık ve meşru amaçlar** için işlenme,\n4. İşlendikleri amaçla **bağlantılı, sınırlı ve ölçülü** olma,\n5. İlgili mevzuatta öngörülen veya işlendikleri amaç için **gerekli olan süre kadar** muhafaza edilme.",
+      "tags": [
+        "KVKK",
+        "açık rıza",
+        "veri sorumlusu",
+        "genel ilkeler"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "6698_02",
+      "article_number": "Md. 5–7",
+      "title": "İşleme Şartları, Özel Nitelikli Veriler ve Silme/Anonimleştirme",
+      "content": "## Özel Nitelikli Kişisel Veriler (Md. 6)\n\nKişilerin **ırkı, etnik kökeni, siyasi düşüncesi, felsefi inancı, dini, mezhebi, kılık ve kıyafeti, dernek/vakıf/sendika üyeliği, sağlığı, cinsel hayatı, ceza mahkûmiyeti ve güvenlik tedbirleriyle** ilgili verileri ile **biyometrik ve genetik verileri** özel nitelikli kişisel veridir.\n\n## Silme, Yok Etme veya Anonim Hâle Getirme (Md. 7)\n\n- İşlenmesini gerektiren sebepler ortadan kalktığında kişisel veriler **resen veya ilgili kişinin talebi üzerine** veri sorumlusu tarafından silinir, yok edilir veya anonim hâle getirilir.",
+      "tags": [
+        "özel nitelikli veri",
+        "sağlık verisi",
+        "biyometrik",
+        "anonimleştirme"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "6698_03",
+      "article_number": "Md. 11, 13–15",
+      "title": "İlgili Kişinin Hakları, Başvuru (30 Gün) ve Kurula Şikâyet",
+      "content": "## Başvuru ve Şikâyet Süreleri (Md. 13–15)\n\n1. İlgili kişi taleplerini **önce veri sorumlusuna** iletir; veri sorumlusu en geç **30 gün içinde** ücretsiz sonuçlandırır.\n2. Başvurunun reddedilmesi veya cevabın yetersiz bulunması hâlinde cevabı öğrendiği tarihten itibaren **30 gün** ve her hâlde başvuru tarihinden itibaren **60 gün içinde** **Kişisel Verileri Koruma Kuruluna** şikâyette bulunabilir.\n3. Kurulun şikâyetten itibaren **60 gün içinde** cevap vermemesi hâlinde talep **reddedilmiş sayılır**.",
+      "tags": [
+        "30 gün",
+        "60 gün",
+        "Kurula şikayet",
+        "ilgili kişi hakları"
+      ],
+      "order_index": 3
+    },
+    {
+      "id": "6698_04",
+      "article_number": "Md. 16, 19–21",
+      "title": "VERBİS ve Kişisel Verileri Koruma Kurulu (9 Üye)",
+      "content": "## Veri Sorumluları Sicili — VERBİS (Md. 16)\n\n- Veri işlemeye başlamadan önce VERBİS'e kaydolmak zorunludur (Kurul istisna getirebilir); sicil **kamuya açıktır**.\n\n## Kişisel Verileri Koruma Kurulu (Md. 21)\n\n- Kurul **9 üyeden** oluşur (**5 üye TBMM**, **4 üye Cumhurbaşkanı** tarafından seçilir).\n- Üyelerin görev süresi **4 yıldır**; süresi biten üye yeniden seçilebilir.",
+      "tags": [
+        "VERBİS",
+        "KVKK Kurulu",
+        "9 üye",
+        "4 yıl"
+      ],
+      "order_index": 4
+    }
+  ]
+}

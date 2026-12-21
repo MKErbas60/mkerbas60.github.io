@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "id": "7201_01",
+      "article_number": "Md. 1, 7/a",
+      "title": "Tebligat Yapacak Merciler ve Elektronik Tebligat (5. Gün)",
+      "content": "## Elektronik Tebligat — UETS (Md. 7/a)\n\n- Kamu kurumları, anonim/limited/sermayesi paylara bölünmüş komandit şirketler, avukatlar, noterler ve bilirkişilere tebligatın **elektronik yolla yapılması zorunludur**.\n- Elektronik yolla tebligat, **muhatabın elektronik adresine ulaştığı tarihi izleyen 5. günün sonunda** yapılmış sayılır!",
+      "tags": [
+        "elektronik tebligat",
+        "5. gün",
+        "UETS"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "7201_02",
+      "article_number": "Md. 10–16",
+      "title": "Bilinen Adreste Tebligat, Vekile ve Aynı Konuttakilere Tebliğ",
+      "content": "## Temel Kurallar\n\n- **Bilinen son adrese (Md. 10):** Tebligat önce bilinen en son adrese yapılır; burası elverişli değilse **adres kayıt sistemindeki (MERNİS)** yerleşim yeri adresi bilinen son adres kabul edilir.\n- **Vekile tebligat (Md. 11):** Vekil vasıtasıyla takip edilen işlerde tebligat **vekile** yapılır (vekil varken asile yapılan tebligat geçersizdir).\n- **Aynı konutta oturanlara (Md. 16):** Muhatap adreste bulunmazsa kendisiyle **aynı konutta oturan kişilere veya hizmetçilerinden birine** (görünüşüne göre **18 yaşından aşağı olmaması** ve bariz ehliyetsiz bulunmaması şartıyla — Md. 22) yapılır.",
+      "tags": [
+        "MERNİS",
+        "vekile tebligat",
+        "18 yaş şartı"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "7201_03",
+      "article_number": "Md. 21, 28–33",
+      "title": "Tebliğ İmkânsızlığı (Muhtara Bırakma), İlanen ve Usulsüz Tebliğ",
+      "content": "## Muhtara Bırakma ve Kapıya İhbarname (Md. 21)\n\n- Muhatap veya adına tebellüğ edebilecek kimse bulunmazsa ya da tebellüğden **imtina ederse**, evrak o yerin **muhtar veya ihtiyar heyeti azasından birine** yahut zabıta amir/memuruna imza karşılığı teslim edilir ve **ihbarname kapıya yapıştırılır**.\n- İhbarnamenin **kapıya yapıştırıldığı tarih** tebliğ tarihi sayılır (imtina hâlinde de aynı kural geçerlidir).\n\n## İlanen Tebligat (Md. 28–31) ve Usulsüz Tebliğ (Md. 32)\n\n- Adresi meçhul olanlara ilanen tebliğ, **son ilan tarihinden itibaren 7 gün sonra** (merci 15 günü geçmemek üzere daha uzun süre belirleyebilir) yapılmış sayılır.\n- Tebliğ usulsüz olsa bile muhatap tebliği **öğrenmişse geçerli sayılır**; muhatabın **beyan ettiği tarih** tebliğ tarihi kabul edilir.",
+      "tags": [
+        "muhtara tebligat",
+        "kapıya yapıştırma",
+        "ilanen 7 gün",
+        "usulsüz tebliğ"
+      ],
+      "order_index": 3
+    }
+  ]
+}

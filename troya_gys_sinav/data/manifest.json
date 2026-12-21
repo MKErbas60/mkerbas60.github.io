@@ -1,83 +1,83 @@
 {
   "schema": 1,
-  "content_version": 1,
-  "generated_at": "2026-11-11T18:20:12.004033Z",
+  "content_version": 3,
+  "generated_at": "2026-12-21T09:18:08.867958Z",
   "files": {
     "blueprints.json": {
       "sha256": "5873152dc0241b7da17a7aeb51f9c6753fe1d88d5c4bc77e9067fb416a02e590",
       "size": 14397
     },
     "questions/3071-sayili-dilekce-hakkinin-kullanilmasina-dair-kanun.json": {
-      "sha256": "14b903eae865773de4d170faa4c7c714ab35a4fa73d6a1102ab852d82e12532f",
-      "size": 67918
+      "sha256": "e38266f21487a8301706f5a478c5185ffd2f56d47ae01486e0a49ea372f26b79",
+      "size": 233038
     },
     "questions/4483-sayili-memurlar-ve-diger-kamu-gorevlilerinin-yargilanmasi-hakkinda-kanun.json": {
-      "sha256": "f6c8d055d67e1f8201320612f010acc512b7b21905eeee1cbd61bcd90bb54ec7",
-      "size": 76758
+      "sha256": "a2c7ff442238804cede3eff8e53ef41226796d7326f2d59f0e792747264fa5d7",
+      "size": 279413
     },
     "questions/4734-sayili-kamu-ihale-kanunu.json": {
-      "sha256": "7ea5b444f29e1a681b298a3c6f978fe7edea178f29d2b7b7064c5d94d50953c3",
-      "size": 78209
+      "sha256": "c378f06a6a52ac6deb42d3a3754c0cbd2c24e159cf9a478746fcb931ddac2973",
+      "size": 341890
     },
     "questions/4982-sayili-bilgi-edinme-hakki-kanunu.json": {
-      "sha256": "20709a52d566b5e1df4ee303744357b2534249a2e50fc6fed4b11034935db9bd",
-      "size": 150300
+      "sha256": "ddcbb9668c088627a915b323063dda03205bce1b098bcfaa7427fcacd504b9e5",
+      "size": 372082
     },
     "questions/5018-sayili-kamu-mali-yonetimi-ve-kontrol-kanunu.json": {
-      "sha256": "875036183e175fdf359310b69aa477beb59623237de9b7e880b8bdc9fbebe3bc",
-      "size": 118960
+      "sha256": "46c6a1b0ab9b4eff873578ef7804d500e843f1b27a1ee5f3875ee81816a4bb01",
+      "size": 413229
     },
     "questions/6331-sayili-is-sagligi-ve-guvenligi-kanunu.json": {
-      "sha256": "41e02392b1eae9b63e2a257dd719c37f02429e263178f220bfa520f06c573de1",
-      "size": 167616
+      "sha256": "75baba86365b23efb9449a4c957fca3a0d2c6a6bb7ab066b368874656cac3728",
+      "size": 509140
     },
     "questions/657-sayili-devlet-memurlari-kanunu.json": {
-      "sha256": "a2d04729b7a3ce7d8efcefc765c9a8cb334a031ed1b2ed1bffd683bdbd7c578b",
-      "size": 169875
+      "sha256": "409267db482b3baf33edc1a2e984533b27fca5fba464001223d885077b02e13b",
+      "size": 509649
     },
     "questions/6698-sayili-kisisel-verilerin-korunmasi-kanunu.json": {
-      "sha256": "9437d02dbdcfaceabf95d8ae3dcb38765267efae1a165ab11c7384d0c7b3a854",
-      "size": 156950
+      "sha256": "397fc482f055dd09d1ccea1c2793d903b206913ef3525c254e20cabb4d3a601f",
+      "size": 387885
     },
     "questions/7201-sayili-tebligat-kanunu.json": {
-      "sha256": "476410be65ac5381bdc8d0c3458be411861e00470c633a40b107c2e0a8b91257",
-      "size": 154370
+      "sha256": "169da01bb43a7a65e918ffa0fce793b220f1411e8e994741d889542887cc9c14",
+      "size": 500185
     },
     "questions/7315-sayili-guvenlik-sorusturmasi-ve-arsiv-arastirmasi-kanunu.json": {
-      "sha256": "4343e6587966f284b03cae2f4b1c11befc04b48160f82537fdb3c099cabb97cb",
-      "size": 165309
+      "sha256": "f5ea0690fb48fce5eda0d7c8d5785de05bb57bffa69112c16856954d4ae01bdd",
+      "size": 379498
     },
     "questions/ataturk-ilkeleri-ve-inkilap-tarihi.json": {
-      "sha256": "7b31ee00ca8528cbbede41af9e6e9627d47d6b294d821b193a4dff0fcbcd1afd",
-      "size": 221640
+      "sha256": "01e543a33707a6d45492d59db25c6c13efd1d501b8d45663d63a7a91751792f9",
+      "size": 632621
     },
     "questions/devlet-memurlarinin-sikayet-ve-muracaatlari-hakkinda-yonetmelik.json": {
-      "sha256": "aa9fc7439ff7240e8fe6b699b17cde55e89cf3e034e9f38cc295defc5ce03986",
-      "size": 77812
+      "sha256": "f3694befcf19604e886c0ad0d6aebf03d92b466f20c1bf40075958c216bb14c3",
+      "size": 201646
     },
     "questions/genel-kultur-ve-genel-yetenek.json": {
-      "sha256": "41c409359be9c9ee260c1651d538cca2f9547f11ae572a2cc5809f23a94bdac8",
-      "size": 5726
+      "sha256": "9518b7f4b7f4374b1a6ed711065c39f9a628d63fe11fa157fa735a8526570c5d",
+      "size": 239010
     },
     "questions/kamu-gorevlileri-etik-davranis-ilkeleri-ile-basvuru-usul-ve-esaslari-hakkinda-yonetmelik.json": {
-      "sha256": "b128823976821994a54a248061bb3e32c03cace0afd6b64a30542d1e1ddf1c2c",
-      "size": 168874
+      "sha256": "145f356161d92a1506946b29b7a955771ec8278924a2dff3f9a9ce0884284786",
+      "size": 410879
     },
     "questions/mal-bildiriminde-bulunulmasi-hakkinda-yonetmelik.json": {
-      "sha256": "bf57e96fda4b6d09db8533d441fd37b3a54a6e74b77da7502b8e60f0d2be9403",
-      "size": 116248
+      "sha256": "5966a027513b37350b6503fecc1208e2a7587806fbd7dc5b5a7a8b7d816e12ba",
+      "size": 280297
     },
     "questions/resmi-yazismalarda-uygulanacak-usul-ve-esaslar-hakkinda-yonetmelik.json": {
-      "sha256": "aa118e738326bf08a614e5aca5d763585239ac05f565fa18fff2f07993b20ef2",
-      "size": 117836
+      "sha256": "53cd990933f2c49b765fe1d0e9facf6d477fb56df129dcc9bee72d82a32cee55",
+      "size": 356910
     },
     "questions/turkce-ve-dil-bilgisi.json": {
-      "sha256": "babe5f860c224dce0a34569f621753adb591085589d3de43fe82ac210710ec90",
-      "size": 40210
+      "sha256": "311fda353fb5f1c48e933861246609309ada271fda9e42f4a733113f8e7ee25e",
+      "size": 274919
     },
     "questions/turkiye-cumhuriyeti-anayasasi.json": {
-      "sha256": "5678783a7079101a5b5fc8fc220bc401d0d7e2b1efae89c65e16ac3a95b979f8",
-      "size": 169784
+      "sha256": "1a8bc4b5a1a18d3773d56c0f5d42b45ea45e39d2cde90722bb95a5f24d6cb20b",
+      "size": 532513
     },
     "sinav.json": {
       "sha256": "56291ef825bf0f1d7b380aa897e5f67c9780c0042092a178cc4ea55437995d07",

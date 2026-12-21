@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "id": "mal_01",
+      "article_number": "Md. 3, 8",
+      "title": "Mal Bildiriminde Bulunacaklar ve Bildirimin Konusu",
+      "content": "## Bildirimin Kapsamı (Md. 8)\n\nKamu görevlilerinin **kendilerine, eşlerine ve velayetleri altındaki çocuklarına** ait bulunan;\n- **Taşınmaz malları** *(değeri ne olursa olsun tamamı)*,\n- Görevliye yapılan **aylık net ödemenin 5 katından fazla** tutardaki para, hisse senedi, tahvil, altın, mücevher, taşınır mallar, haklar, alacaklar ve **borçlar** ile gelirler mal bildirimine konu teşkil eder.",
+      "tags": [
+        "eş ve çocuklar",
+        "taşınmaz tamamı",
+        "net ödemenin 5 katı"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "mal_02",
+      "article_number": "Md. 9–11",
+      "title": "Verilme Zamanı: İlk Atama, Ek Bildirim (1 Ay) ve Yenileme (0 ve 5 Yılları)",
+      "content": "## Mal Bildirimi Süreleri Tablosu (Md. 9–11)\n\n| Durum | Bildirim Süresi |\n|---|---|\n| **Göreve ilk atanmada** | Göreve başlama için gerekli belgelerle birlikte *(bildirim verilmedikçe atama yapılmaz)* |\n| **Mal varlığında önemli değişiklik (Ek Bildirim)** | Edinme/değişiklik tarihinden itibaren **1 ay içinde** |\n| **Görevden ayrılmada** | Görevin sona erdiği tarihten itibaren **1 ay içinde** |\n| **Genel yenileme (5 yılda bir)** | Sonu **(0) ve (5)** ile biten yılların **en geç Şubat ayı sonuna kadar** *(ör. 2025, 2030)* |",
+      "tags": [
+        "1 ay",
+        "Şubat sonu",
+        "0 ve 5 yılları",
+        "ek bildirim"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "mal_03",
+      "article_number": "Md. 12–21",
+      "title": "Gizlilik, İhtar (30 Gün) ve Karşılaştırma",
+      "content": "## Gizlilik ve Süresinde Bildirimde Bulunmama (Md. 12, 17)\n\n- Mal bildirimleri **gizlidir**; özel kanunlardaki hükümler dışında açıklanamaz ve özlük/sicil biriminde **özel zarf içinde** saklanır.\n- Süresi içinde mal bildiriminde bulunmayanlara yetkili merci tarafından **ihtar** yapılır; ihtarın tebliğinden itibaren **1 ay (30 gün) içinde** mazeretsiz bildirimde bulunmayanlar hakkında adli/disiplin işlemi başlatılır (3628 sayılı Kanun).",
+      "tags": [
+        "gizlilik",
+        "ihtar",
+        "1 ay",
+        "3628 sayılı Kanun"
+      ],
+      "order_index": 3
+    }
+  ]
+}

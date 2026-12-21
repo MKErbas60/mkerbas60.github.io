@@ -1,0 +1,3803 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KPSS Seviye, Ders ve Konu Ağacı</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --card-border: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0284c7;
+      --tree-line: #475569;
+      --badge-q: #f59e0b;
+      --badge-q-bg: rgba(245, 158, 11, 0.15);
+      --badge-sub-q: #10b981;
+      --badge-sub-q-bg: rgba(16, 185, 129, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      min-height: 100vh;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+    }
+
+    .status-bar {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      border: 1px solid rgba(56, 189, 248, 0.2);
+    }
+
+    .controls {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      background-color: var(--card-bg);
+      color: var(--text-main);
+      border: 1px solid var(--card-border);
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--card-border);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .search-box {
+      margin-bottom: 2rem;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 0.8rem 1.2rem;
+      background-color: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      color: var(--text-main);
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+    }
+
+    /* Tree View Styling */
+    .tree, .tree ul {
+      list-style: none;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .tree {
+      padding-left: 0;
+    }
+
+    .tree li {
+      margin: 0.4rem 0;
+      position: relative;
+    }
+
+    .tree li::before {
+      content: '';
+      position: absolute;
+      top: 1rem;
+      left: -1.2rem;
+      width: 0.8rem;
+      height: 1px;
+      background-color: var(--tree-line);
+    }
+
+    .tree > li::before {
+      display: none;
+    }
+
+    .tree li::after {
+      content: '';
+      position: absolute;
+      top: -0.4rem;
+      left: -1.2rem;
+      bottom: 1rem;
+      width: 1px;
+      background-color: var(--tree-line);
+    }
+
+    .tree > li::after {
+      display: none;
+    }
+
+    .tree li:last-child::after {
+      bottom: auto;
+      height: 1.4rem;
+    }
+
+    .node-content {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 0.9rem;
+      background-color: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.2s ease;
+      width: 100%;
+    }
+
+    .node-content:hover {
+      border-color: var(--accent);
+      transform: translateX(3px);
+    }
+
+    .exam-node {
+      font-size: 1.3rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #4f46e5);
+      border-color: #38bdf8;
+    }
+
+    .subject-node {
+      font-size: 1.15rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #1e293b, #334155);
+      border-color: #475569;
+    }
+
+    .main-topic-node {
+      font-weight: 500;
+      font-size: 1.05rem;
+      color: #e2e8f0;
+    }
+
+    .sub-topic-node {
+      font-size: 0.95rem;
+      color: #cbd5e1;
+    }
+
+    .sub-sub-topic-node {
+      font-size: 0.88rem;
+      color: #94a3b8;
+      background-color: rgba(30, 41, 59, 0.5);
+    }
+
+    .toggle-icon {
+      display: inline-block;
+      width: 16px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--accent);
+      transition: transform 0.2s ease;
+    }
+
+    .collapsed > ul {
+      display: none;
+    }
+
+    .collapsed > .node-content .toggle-icon {
+      transform: rotate(-90deg);
+    }
+
+    .leaf-node .toggle-icon {
+      visibility: hidden;
+    }
+
+    .badges {
+      display: inline-flex;
+      gap: 0.5rem;
+      margin-left: auto;
+    }
+
+    .count-badge {
+      font-size: 0.75rem;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 0.15rem 0.6rem;
+      border-radius: 12px;
+      white-space: nowrap;
+    }
+
+    .q-badge {
+      font-size: 0.75rem;
+      background: var(--badge-q-bg);
+      color: var(--badge-q);
+      padding: 0.15rem 0.6rem;
+      border-radius: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .sub-q-badge {
+      font-size: 0.75rem;
+      background: var(--badge-sub-q-bg);
+      color: var(--badge-sub-q);
+      padding: 0.15rem 0.6rem;
+      border-radius: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>KPSS Seviye, Ders ve Konu Ağacı</h1>
+      <p>Klasör: d:\Projects\mobil\application\troya_kpss_sinav\assets\data</p>
+    </header>
+
+    <div class="status-bar">
+      🔄 Son Derleme (Python): 08.09.2026 15:41:59
+    </div>
+
+    <div class="controls">
+      <button class="btn" onclick="expandAll()">Tümünü Genişlet</button>
+      <button class="btn" onclick="collapseAll()">Tümünü Daralt</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" class="search-input" placeholder="Sınav seviyesi, ders veya konu ara..." oninput="filterTree()">
+    </div>
+
+    <ul class="tree" id="treeRoot"></ul>
+  </div>
+
+  <script>
+    const examTreeData = [
+  {
+    "name": "Ortaöğretim (KPSS)",
+    "icon": "🎓",
+    "questionCount": 1809,
+    "children": [
+      {
+        "name": "Türkçe",
+        "icon": "📚",
+        "questionCount": 432,
+        "children": [
+          {
+            "name": "Sözcükte Anlam",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Cümlede Anlam",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Paragraf",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Dil Bilgisi",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Ses Bilgisi",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Anlatım Bozuklukları",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Yazım Yanlışları",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Noktalama İşaretleri",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Sözel Mantık Soruları",
+            "questionCount": 48,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Matematik",
+        "icon": "📐",
+        "questionCount": 432,
+        "children": [
+          {
+            "name": "Temel Kavramlar",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Rasyonel Sayılar",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Köklü Sayılar",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Üslü Sayılar",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Matematiksel İlişkilerden Yararlanma",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Problemler",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Tablo, Grafik Okuma ve Yorumlama",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Sayısal Mantık Soruları",
+            "questionCount": 48,
+            "children": []
+          },
+          {
+            "name": "Temel Geometri",
+            "questionCount": 48,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Tarih",
+        "icon": "🏛️",
+        "questionCount": 270,
+        "children": [
+          {
+            "name": "İlk Türk Devletleri",
+            "questionCount": 31,
+            "children": []
+          },
+          {
+            "name": "Türk-İslam Devletleri",
+            "questionCount": 31,
+            "children": []
+          },
+          {
+            "name": "Osmanlı Devleti",
+            "questionCount": 83,
+            "children": []
+          },
+          {
+            "name": "Kurtuluş Savaşı",
+            "questionCount": 56,
+            "children": []
+          },
+          {
+            "name": "Atatürk İlke ve İnkılapları",
+            "questionCount": 38,
+            "children": []
+          },
+          {
+            "name": "Çağdaş Türk ve Dünya Tarihi",
+            "questionCount": 31,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Coğrafya",
+        "icon": "🌍",
+        "questionCount": 162,
+        "children": [
+          {
+            "name": "Türkiye'den Coğrafi Konumu",
+            "questionCount": 20,
+            "children": []
+          },
+          {
+            "name": "Türkiye'nin İklimi ve Bitki Örtüsü",
+            "questionCount": 36,
+            "children": []
+          },
+          {
+            "name": "Türkiye'nin Fiziki Özellikleri",
+            "questionCount": 20,
+            "children": []
+          },
+          {
+            "name": "Türkiye'nin Beşeri Özellikleri",
+            "questionCount": 20,
+            "children": []
+          },
+          {
+            "name": "Türkiye'nin Ekonomik Özellikleri",
+            "questionCount": 66,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Vatandaşlık",
+        "icon": "⚖️",
+        "questionCount": 288,
+        "children": [
+          {
+            "name": "Temel Hukuk Kavramları",
+            "questionCount": 87,
+            "children": []
+          },
+          {
+            "name": "Yasama, Yürütme, Yargı",
+            "questionCount": 201,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Güncel Bilgiler",
+        "icon": "📰",
+        "questionCount": 225,
+        "children": [
+          {
+            "name": "Türkiye Gündemi",
+            "questionCount": 42,
+            "children": []
+          },
+          {
+            "name": "Dünya Gündemi",
+            "questionCount": 24,
+            "children": []
+          },
+          {
+            "name": "Uluslararası Kuruluşlar",
+            "questionCount": 31,
+            "children": []
+          },
+          {
+            "name": "Bilim ve Teknoloji",
+            "questionCount": 27,
+            "children": []
+          },
+          {
+            "name": "Kültür ve Sanat",
+            "questionCount": 25,
+            "children": []
+          },
+          {
+            "name": "Spor",
+            "questionCount": 25,
+            "children": []
+          },
+          {
+            "name": "Ödüller ve Zirveler",
+            "questionCount": 26,
+            "children": []
+          },
+          {
+            "name": "Atamalar ve Kurumsal Gelişmeler",
+            "questionCount": 25,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ön Lisans (KPSS)",
+    "icon": "🎓",
+    "questionCount": 0,
+    "children": [
+      {
+        "name": "Türkçe",
+        "icon": "📚",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "Sözcükte Anlam",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Cümlede Anlam",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Paragrafta Anlam",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Noktalama İşaretleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Yapı Bilgisi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Ses Bilgisi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Sözcük Bilgisi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Cümle Bilgisi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Yazım Kuralları",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Anlatım Bozuklukları",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Sözel Mantık ve Akıl Yürütme",
+            "questionCount": 0,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Matematik",
+        "icon": "📐",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "Temel Kavramlar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Sayılar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Bölme ve Bölünebilme Kuralları",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Asal Çarpanlara Ayırma",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "EBOB-EKOK",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Birinci Dereceden Denklemler",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Rasyonel Sayılar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Ondalıklı Sayılar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Eşitsizlik",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Mutlak Değer",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Üslü Sayılar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Köklü Sayılar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Faktöriyel",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Çarpanlara Ayırma",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Oran-Orantı",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Denklem Çözme",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Problemler",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Sayı Problemleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Kesir Problemleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Yaş Problemleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İşçi ve Havuz Problemleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Hareket-Hız Problemleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Yüzde-Kar-Zarar Problemleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Karışım Problemleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Grafik Problemleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Kümeler ve Problemleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Kümeler",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İşlem ve Modüler Aritmetik",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Fonksiyonlar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Permütasyon",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Kombinasyon",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Olasılık",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Sayısal Mantık",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Şekil Yetenek",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Tablo ve Grafikler",
+            "questionCount": 0,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Tarih",
+        "icon": "🏛️",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "İslamiyet Öncesi Türk Tarihi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İslamiyet Öncesi Türk Devletlerinde Kültür Medeniyet",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Türk-İslam Tarihi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İlk Müslüman Türk Devletleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İlk Türk İslam Devletlerinde Kültür ve Medeniyet",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Anadolu Selçuklu Devleti Siyasi Tarihi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Osmanlı Devleti Kültür ve Medeniyeti",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Osmanlı Devleti Kuruluş Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Osmanlı Devleti Yükselme Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "17. Yüzyıl Osmanlı Devleti Duraklama Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "18. Yüzyıl Osmanlı Devleti Gerileme Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "19. Yüzyıl Osmanlı Devleti Dağılma Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "20. Yüzyıl Osmanlı Devleti",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Trablusgarp Savaşı (1911-1912)",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "I. ve II. Balkan Savaşları",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "I. Dünya Savaşı",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Milli Mücadele Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Kurtuluş Savaşına Hazırlık Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Kurtuluş Savaşı Muharebeler ve Antlaşmalar Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Atatürk İlke ve İnkılapları",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Atatürk Dönemi İç ve Dış Politikalar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Çağdaş Türk ve Dünya Tarihi",
+            "questionCount": 0,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Coğrafya",
+        "icon": "🌍",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "Türkiye'nin Coğrafi Konumu ve Yer Şekilleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Türkiye'nin İklimi ve Bitki Örtüsü",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Türkiye'nin Fiziki Özellikleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Türkiye'de Nüfus, Yerleşme ve Göç",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Tarım",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Hayvancılık",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Madenler ve Enerji Kaynakları",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Sanayi ve Endüstri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Ulaşım",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Ticaret",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Turizm",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Türkiye'nin Ekonomik Coğrafyası",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Türkiye'nin Coğrafi Bölgeleri",
+            "questionCount": 0,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Vatandaşlık",
+        "icon": "⚖️",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "Hukukun Temel Kavramları",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Genel Esaslar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Temel Haklar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Yasama",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Yürütme",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Yargi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Anayasal Gelişmeler",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İdare Hukuku",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Uluslararası Örgütler",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Güncel Bilgiler",
+            "questionCount": 0,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Güncel Bilgiler",
+        "icon": "📰",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "Türkiye Gündemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Dünya Gündemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Uluslararası Kuruluşlar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Bilim ve Teknoloji",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Kültür ve Sanat",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Spor",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Ödüller ve Zirveler",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Atamalar ve Kurumsal Gelişmeler",
+            "questionCount": 0,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lisans (KPSS)",
+    "icon": "🎓",
+    "questionCount": 36,
+    "children": [
+      {
+        "name": "Türkçe",
+        "icon": "📚",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "Sözcükte Anlam",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Sözcüğün Anlam Özellikleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Gerçek Anlam",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Mecaz Anlam",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Terimsel Anlam",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Sözcükte Anlam Olayları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Benzetme (Teşbih)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Eğretileme (İstiare)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kişileştirme (Teşhis)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kinaye (Değinmece)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Mecazımürsel (Ad Aktarması)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dokundurma (Tariz)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Mübalağa (Abartma)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dolaylama",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Güzel Adlandırma",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Sözcükler Arası Anlam İlişkileri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Eş - Yakın Anlamlı Sözcükler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Karşıt (Zıt) Anlamlı Sözcükler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Eş Sesli (Sesteş) Sözcükler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Somut - Soyut Anlamlı Sözcükler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Nitel-Nicel Anlamlı Sözcükler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Genel-Özel Anlamlı Sözcükler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yansıma Sözcükler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kalıplaşmış Söz Öbekleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İkilemeler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Pekiştirmeler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Deyimler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Atasözleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kalıplaşmamış Söz Öbekleri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Cümlede Anlam",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Cümlenin Yorumu",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Cümlenin İletisi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Cümleden Çıkarılacak Kesin Yargı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Cümlede Vurgu",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Eş - Yakın Anlamlı Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Anlamca Çelişen Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Anlamlarına Göre Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Olumlu Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Olumsuz Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Soru Cümleleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ünlem Cümleleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Emir Cümleleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İçerdiği Duygu, Düşünce ve Duruma Göre Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Çıkarım",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kanıksama",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Saptama",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Değerlendirme",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yakınma - Sitem",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Pişmanlık",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ön Yargı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Olasılık",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Varsayım",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Tahmin",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Şaşırma",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kuşku",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Uyarı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Öneri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Anlam İlişkilerine Göre Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Neden - Sonuç (Gerekçe) İlişkisi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Amaç - Sonuç İlişkisi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Koşul (Şart) Cümleleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Anlatım Özelliklerine Göre Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Öznel ve Nesnel Anlatım",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Tanım Cümleleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Karşılaştırma Cümleleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İçerik ve Üslup (Biçem) Bildiren Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Doğrudan Anlatım (Aktarma) Cümleleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dolaylı Anlatım (Aktarma) Cümleleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Cümle Analizi (Cümle Değerlendirme)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Cümlenin Yapısı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Cümle Tamamlama",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Cümle Oluşturma",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Paragrafta Anlam",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Paragrafın Yapısı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Paragrafın Bölümleri ve Boşluk Tamamlama",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Düşüncenin Akışını Bozan Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Paragrafı İkiye Bölme",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Paragraf Oluşturma",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Paragrafta Yer Değiştirme",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Paragrafın İçeriği",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ana Düşünce",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yardımcı Düşünceler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Paragrafta Anlatım Biçimleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Açıklayıcı Anlatım",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Tartışmacı Anlatım",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Öyküleyici Anlatım",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Betimleyici Anlatım",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Düşünceyi Geliştirme Yolları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Tanımlama",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Karşılaştırma",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Örnekleme",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Ses Bilgisi",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Sesler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ünlü Sesler ve Ünlü Uyumları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ünsüz Sesler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ses Olayları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ünsüz Değişimi - Yumuşama",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ünsüz Benzeşmesi (Sertleşme)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ses Düşmesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ses Türemesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ulama",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dudak Ünsüzlerinin Benzeşmesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ünlü Daralması",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kökte Ünlü Değişimi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yardımcı Sesler",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Yapı Bilgisi",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Kök ve Gövde",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ekler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yapım Ekleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Çekim Ekleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yapılarına Göre Sözcükler",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Sözcük Türleri",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "İsim (Ad)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Varlıkların Türüne Göre İsimler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Varlıkların Sayılarına Göre İsimler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İsmin Hâlleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İsim Tamlamaları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Zamir (Adıl)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kişi Zamirleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İşaret Zamirleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Belgisiz Zamirler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Soru Zamirleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İlgi Zamiri (Aitlik Eki)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Sıfat (Ön Ad)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Niteleme Sıfatları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Belirtme Sıfatları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Adlaşmış Sıfatlar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Zarf (Belirteç)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Durum Zarfları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yer-Yön Zarfları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Zaman Zarfları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ölçü-Miktar Zarfları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Soru Zarfları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Edat (İlgeç)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Bağlaç",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ünlem",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Fiil (Eylem)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İş (Kılış) Fiilleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Oluş Fiileri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Durum Fiileri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Fiillerde Kip",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Fiillerde Kişi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Fiillerde Olumsuzluk",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Fiillerde Anlam (Zaman) Kayması",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Fiillerde Çatı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Fiilimsiler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Fiilimsi Grupları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yardımcı Fiiller",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ek Fiil (Ek-Eylem)",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Cümle Bilgisi",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Cümle Türleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yüklemlerine Göre Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Öge Dizilişine Göre Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yapılarına Göre Cümleler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Cümlenin Ögeleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yüklem",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Özne",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Nesne",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dolaylı Tümleç",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Zarf Tümleci",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Edat Tümleci",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Yazım Kuralları",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Büyük Harflerin Kullanıldığı Yerler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kısaltmaların Yazımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Sayıların Yazımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Deyimlerin ve İkilemelerin Yazımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Birleşik Kelimelerin Yazımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Bitişik Yazılan Birleşik Kelimeler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ayrı Yazılan Birleşik Kelimeler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yabancı Özel Adların Yazımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ses Olaylarıyla İlgili Yazım Kuralları",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Noktalama İşaretleri",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Nokta ( . )",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Virgül ( , )",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Noktalı Virgül ( ; )",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İki Nokta ( : )",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Üç Nokta ( ... )",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Soru İşareti ( ? )",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ünlem İşareti ( ! )",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kısa Çizgi ( - )",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Uzun Çizgi (-)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Tırnak İşareti",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Parantez",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kesme İşareti",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Anlatım Bozuklukları",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Anlama Dayalı Anlatım Bozuklukları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Gereksiz Ek ve Sözcük Kullanımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Çelişen Sözcüklerin Bir Arada Kullanımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yanlış Ek ve Sözcük Kullanımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Sözcüğün Yanlış Yerde Kullanımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Deyim-Atasözü Yanlışları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Anlam Belirsizliği",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Mantık Hataları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dil Bilgisine Dayalı Anlatım Bozuklukları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Fiil ve Yüklem Yanlışları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Özne - Yüklem Uyuşmazlığı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Özne Eksikliği",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Nesne Eksikliği",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dolaylı Tümleç Eksikliği",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Zarf ve Edat Tümleci Eksikliği",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Tamlama Yanlışları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Çatı Uyuşmazlığı",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Matematik",
+        "icon": "📐",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "Temel Kavramlar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Sayılar",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Sayı Kümeleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Doğal Sayılar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Tam Sayılar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Faktöriyel",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Sayma Sistemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Bölme",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Bölünebilme Kuralları",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Ebob - Ekok",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Asal Çarpanlara Ayırma",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Denklemler",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Rasyonel Sayılar",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Kesir ve Kesir Türleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Rasyonel Sayılarda Dört İşlem",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Ondalıklı Sayılar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Eşitsizlik - Mutlak Değer",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Basit Eşitsizlikler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Mutlak Değer",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Üslü Sayılar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Köklü Sayılar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Çarpanlara Ayırma",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Oran - Orantı",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Denklem Çözme",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Problemler",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Denklem Kurma Problemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yaş Problemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yüzde Problemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Faiz Problemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kâr - Zarar Problemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Karışım Problemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İşçi Problemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Havuz Problemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Hareket Problemleri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Kümeler",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Fonksiyonlar",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İşlem",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Modüler Aritmetik",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Permütasyon",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Kombinasyon",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Olasılık",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Tablo ve Grafikler",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Tablo ve Yorumlama",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Grafik ve Yorumlama",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Sayısal Mantık",
+            "questionCount": 0,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Geometri",
+        "icon": "📏",
+        "questionCount": 36,
+        "children": [
+          {
+            "name": "Geometrik Kavramlar ve Doğruda Açılar",
+            "questionCount": 36,
+            "children": [
+              {
+                "name": "Geometrik Kavramlar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Üçgende Açılar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dik Üçgen",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Üçgende Açıortay Teoremleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Üçgende Kenarortay Teoremleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Özel Üçgenler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Üçgende Alan",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Üçgende Benzerlik",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Üçgende Açı-Kenar Bağıntıları",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Çokgenler ve Dörtgenler",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Çokgenler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dörtgenler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Paralelkenar-Eşkenar Dörtgen",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dikdörtgen-Kare",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yamuk-Deltoid",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Çember ve Daire",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Çemberde Açı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dairede Alan",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Çemberde Uzunluk",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Analitik Geometri",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Noktanın Analitik İncelenmesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Analitik Düzlem",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Doğrunun Analitik İncelenmesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Doğrunun Grafiğinin Çizimi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Doğrunun Denklemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Simetriler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Eşitsizlikler",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Katı Cisimler",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Prizma",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dikdörtgenler Prizması",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Küp",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Silindir",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Dönel Silindir",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Piramit",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Düzgün Piramit",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kesik Piramit",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Koni",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Küre",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tarih",
+        "icon": "🏛️",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "İslamiyet Öncesi Türk Tarihi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İlk ve Orta Çağda Türk Dünyası",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İlk Türk - İslam Devletleri ve Beylikleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İlk Türk İslam Devletleri - Türklerin İslamiyeti Kabulü",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İlk Türk İslam Devletlerinde Kültür ve Uygarlık",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Osmanlı Devleti Siyaseti",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Osmanlı Devleti Kuruluş ve Yükselme Dönemleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Osmanlı Devleti'nde Kültür ve Uygarlık",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "XVII. Yüzyılda Osmanlı Devleti (Duraklama Dönemi)",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "XVIII. Yüzyılda Osmanlı Devleti (Gerileme Dönemi)",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "XIX. Yüzyılda Osmanlı Devleti (Dağılma Dönemi)",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "XX. Yüzyılda Osmanlı Devleti",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Kurtuluş Savaşı Hazırlık Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "I. TBMM Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Kurtuluş Savaşı Muharebeler Dönemi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Atatürk İnkılapları",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Atatürk İlkeleri",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "İnkılap Tarihi",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Partiler ve Partileşme Dönemi (İç Politika)",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Atatürk Dönemi Türk Dış Politikası",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Atatürk Sonrası Dönem",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Atatürk'ün Hayatı ve Kişiliği",
+            "questionCount": 0,
+            "children": []
+          },
+          {
+            "name": "Çağdaş Türk ve Dünya Tarihi",
+            "questionCount": 0,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Coğrafya",
+        "icon": "🌍",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "Türkiye'nin Coğrafi Konumu",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Matematik (Mutlak) Konum",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Matematik (Mutlak) Konumu ve Sonuçları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Özel (Göreceli) Konumu ve Sonuçları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Jeopolitiği",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Türkiye'nin Yerşekilleri ve Özellikleri",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Türkiye'nin Yerşekillerinin Genel Özellikleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Fiziki Haritalar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Jeolojik Geçmişi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Platoları ve Ovaları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Dış Güçlerin Oluşturduğu Yer Şekilleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Kıyı Tipleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Toprak Oluşumu ve Tipleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Su Varlığı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Doğal Afetler",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Türkiye'nin İklimi ve Bitki Örtüsü",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Türkiye'nin İklimi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Sıcaklık",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Nemlilik ve Yağış",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de İklim Tipleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Bitki Örtüsü",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin İklim Tipleri ve Bitki Örtüsü",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Türkiye'den Nüfus ve Yerleşme",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Türkiye'de Nüfus Özellikleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Nüfusun Dağılışı ve Nüfus Yoğunluğu",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Nüfusu ve Nüfus Sayımları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Nüfus Politikaları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Nüfus Projeksiyonları: Türkiye Nüfusunun Geleceği",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Göçler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Yerleşme",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Mesken Tipleri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Türkiye'de Tarım, Hayvancılık ve Ormancılık",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Türkiye'de Arazi Kullanımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye Ekonomisinin Sektörel Dağılımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye Ekonomisini Etkileyen Faktörler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Tarım",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Hayvancılık",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Ormancılık",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Türkiye'de Madenler, Enerji Kaynakları ve Sanayi",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Türkiye'de Madenler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Enerji Kaynakları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Sanayi",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Türkiye'de Ulaşım, Ticaret ve Turizm",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Türkiye'de Ulaşım",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Ticaret",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Turizm",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Millî Parkları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'de Şehirler ve Özellikleri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Türkiye'nin Coğrafi Bölgeleri",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Türkiye'de Bölge Sınıflandırması",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'nin Bölgesel Kalkınma Projeleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Karadeniz Bölgesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Marmara Bölgesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ege Bölgesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Akdeniz Bölgesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İç Anadolu Bölgesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Doğu Anadolu Bölgesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Güneydoğu Anadolu Bölgesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Bölgelerin Özelliklerinin Karşılaştırılması",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vatandaşlık",
+        "icon": "⚖️",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "Hukukun Temel Kavramları",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Hukukun Tanımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Hukuk Kaynaklarıyla İlgili Kavramlar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yazısız Kaynaklar (Örf ve Adet Hukuku)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yardımcı Kaynaklar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Hukuk Kurallarının Yaptırımları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kamu Hukuku Dalları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ceza ve Ehliyet",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Özel Hukuk Dalları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Hakkın Tanımı ve Türleri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Devlet Biçimleri ve Hükümet Sistemleri",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Devlet Kavramı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Devlet Kurucu Unsurları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Devlet Kavramına İlişkin Ayrımlar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yapılarına Göre Devlet Şekilleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Egemenliğin Kaynağına Göre Devlet Şekilleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Hükümet Sistemleri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Anayasa Hukukuna Giriş, Temel Kavramlar ve Türk Anayasa Tarihi",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Anayasa",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Anayasa Kavramına İlişkin Ayrımlar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yazılı Anayasa - Yazısız Anayasa Ayrımı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türk Anayasa Tarihi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kanun-u Esasî (1876)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kanun-u Esasî'de 1909 Değişiklikleri (İkinci Meşrutiyet)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "1921 Teşkilât-ı Esasiye Kanunu",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Teşkilat-ı Esasiye Kanunu'nda 29 Ekim 1923 Tarihli Değişiklikler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "1924 Anayasası",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "1961 Anayasası",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "1971-1973 Anayasa Değişiklikleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "1982 Anayasası",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "1982 Anayasasının Temel Özellikleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "2017 Anayasasının Temel Özellikleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türk Tarihindeki Referandumlar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "1982 Anayasası'nın Temel İlkeleri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Yasama",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Yasama Organı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yasama İşlemleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "TBMM İç Yapı ve Çalışma Düzeni",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Toplantı ve Karar Yeter Sayısı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "TBMM Görev ve Yetkileri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "TBMM Bilgi Edinme ve Denetim Yolları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Seçim Sistemleri ve Türk Seçim Sistemi",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Yürütme",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Yürütme",
+                "questionCount": 0,
+                "children": [
+                  {
+                    "name": "Yürütme",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Kanun Hükmünde Kararnameler",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Cumhurbaşkanlığı Kararnamesi",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Yönetmelik",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Cumhurbaşkanı'nın Görev ve Yetkileri",
+                    "questionCount": 0
+                  }
+                ]
+              },
+              {
+                "name": "Kanun Hükmünde Kararnameler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Cumhurbaşkanlığı Kararnamesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yönetmelik",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Cumhurbaşkanı'nın Görev ve Yetkileri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Yargi",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Yargi",
+                "questionCount": 0,
+                "children": [
+                  {
+                    "name": "Yargi",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Yargı Organı",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Hâkimler ve Savcılar Kurulu",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Yüksek Mahkemeler",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Anayasa Mahkemesi",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Yargıtay",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Danıştay",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Uyuşmazlık Mahkemesi",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Sayıştay",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Bölge Adliye Mahkemeleri (İstinaf)",
+                    "questionCount": 0
+                  }
+                ]
+              },
+              {
+                "name": "Yargı Organı",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Hâkimler ve Savcılar Kurulu",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yüksek Mahkemeler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Anayasa Mahkemesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yargıtay",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Danıştay",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Uyuşmazlık Mahkemesi",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Sayıştay",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Bölge Adliye Mahkemeleri (İstinaf)",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Temel Hak ve Hürriyetler",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Temel Hak ve Hürriyetler",
+                "questionCount": 0,
+                "children": [
+                  {
+                    "name": "Temel Hak ve Hürriyetler",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Temel Hakların Türleri",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Siyasi Partiler Hukuku",
+                    "questionCount": 0
+                  }
+                ]
+              },
+              {
+                "name": "Temel Hakların Türleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Siyasi Partiler Hukuku",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "İdare Hukuku",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "İdare Hukuku",
+                "questionCount": 0,
+                "children": [
+                  {
+                    "name": "İdare Hukuku",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "İdare (Kamu Yönetimi)",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Yerel Yönetim Organları",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Kamu Kuruluşları",
+                    "questionCount": 0
+                  }
+                ]
+              },
+              {
+                "name": "İdare (Kamu Yönetimi)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yerel Yönetim Organları",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Kamu Kuruluşları",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Uluslararası Kuruluşlar ve Güncel Olaylar",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Uluslararası Kuruluşlar ve Güncel Olaylar",
+                "questionCount": 0,
+                "children": [
+                  {
+                    "name": "Uluslararası Kuruluşlar ve Güncel Olaylar",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Uluslararası Örgüt ve Kuruluşlar",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "KPSS Güncel Bilgiler",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "Türkiye'ye Vize Uygulamayan Ülkeler",
+                    "questionCount": 0
+                  },
+                  {
+                    "name": "UNESCO'nun Dünya Mirası Listesindeki Doğal ve Kültürel Varlıklarımız",
+                    "questionCount": 0
+                  }
+                ]
+              },
+              {
+                "name": "Uluslararası Örgüt ve Kuruluşlar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "KPSS Güncel Bilgiler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Türkiye'ye Vize Uygulamayan Ülkeler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "UNESCO'nun Dünya Mirası Listesindeki Doğal ve Kültürel Varlıklarımız",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "1982 Anayasası Tam Metni",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "File C. Anayasası Madde Dizini",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "1982 Anayasasında 2007 Değişiklikleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "1982 Anayasasında 2010 Değişiklikleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "1982 Anayasasında 2017 Değişiklikleri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Güncel Bilgiler",
+        "icon": "📰",
+        "questionCount": 0,
+        "children": [
+          {
+            "name": "Türkiye Gündemi",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Siyasi Gelişmeler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Ekonomik Gelişmeler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Toplumsal Gelişmeler",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Dünya Gündemi",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Uluslararası İlişkiler",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Çatışmalar ve Anlaşmalar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Seçimler ve Liderlik Değişimleri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Uluslararası Kuruluşlar",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Birleşmiş Milletler (BM)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "NATO",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Avrupa Birliği (AB)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "İslam İşbirliği Teşkilatı (İİT)",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Şanghay İşbirliği Örgütü (ŞİÖ)",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Bilim ve Teknoloji",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Savunma Sanayi Gelişmeleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Uzay ve Havacılık",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Yapay Zeka ve Dijitalleşme",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Kültür ve Sanat",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Ödüllü Eserler ve Sanatçılar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "UNESCO Kültürel Miras Kararları",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Spor",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Şampiyonalar ve Turnuvalar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Sporcu Başarıları",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Ödüller ve Zirveler",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Nobel Ödülleri",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Uluslararası Zirveler ve Toplantılar",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Atamalar ve Kurumsal Gelişmeler",
+            "questionCount": 0,
+            "children": [
+              {
+                "name": "Yeni Atamalar",
+                "questionCount": 0,
+                "children": []
+              },
+              {
+                "name": "Coğrafi İşaret Tescilleri",
+                "questionCount": 0,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+];
+
+    function renderTree(nodes, parentEl, level = 0) {
+      nodes.forEach(node => {
+        const li = document.createElement('li');
+        const hasChildren = node.children && node.children.length > 0;
+        
+        if (!hasChildren) {
+          li.classList.add('leaf-node');
+        } else if (level > 0) {
+          li.classList.add('collapsed');
+        }
+
+        const contentDiv = document.createElement('div');
+        const nodeClass = level === 0 ? 'exam-node' : level === 1 ? 'subject-node' : level === 2 ? 'main-topic-node' : level === 3 ? 'sub-topic-node' : 'sub-sub-topic-node';
+        contentDiv.className = 'node-content ' + nodeClass;
+        
+        const toggleSpan = document.createElement('span');
+        toggleSpan.className = 'toggle-icon';
+        toggleSpan.textContent = '▼';
+        contentDiv.appendChild(toggleSpan);
+
+        if (node.icon) {
+          const iconSpan = document.createElement('span');
+          iconSpan.textContent = node.icon + ' ';
+          contentDiv.appendChild(iconSpan);
+        }
+
+        const labelSpan = document.createElement('span');
+        labelSpan.textContent = node.name;
+        contentDiv.appendChild(labelSpan);
+
+        const badgesDiv = document.createElement('div');
+        badgesDiv.className = 'badges';
+
+        if (node.questionCount !== undefined) {
+          const qBadge = document.createElement('span');
+          qBadge.className = level >= 3 ? 'sub-q-badge' : 'q-badge';
+          qBadge.textContent = node.questionCount + ' Soru';
+          badgesDiv.appendChild(qBadge);
+        }
+
+        if (hasChildren) {
+          const countBadge = document.createElement('span');
+          countBadge.className = 'count-badge';
+          countBadge.textContent = node.children.length + (level === 0 ? ' Ders' : ' Alt Konu');
+          badgesDiv.appendChild(countBadge);
+
+          contentDiv.addEventListener('click', () => {
+            li.classList.toggle('collapsed');
+          });
+        }
+
+        contentDiv.appendChild(badgesDiv);
+        li.appendChild(contentDiv);
+
+        if (hasChildren) {
+          const ul = document.createElement('ul');
+          renderTree(node.children, ul, level + 1);
+          li.appendChild(ul);
+        }
+
+        parentEl.appendChild(li);
+      });
+    }
+
+    const treeRoot = document.getElementById('treeRoot');
+    renderTree(examTreeData, treeRoot);
+
+    function expandAll() {
+      document.querySelectorAll('.tree li').forEach(li => li.classList.remove('collapsed'));
+    }
+
+    function collapseAll() {
+      document.querySelectorAll('.tree li').forEach((li) => {
+        if (!li.classList.contains('leaf-node') && li.querySelector('.exam-node') === null) {
+          li.classList.add('collapsed');
+        }
+      });
+    }
+
+    function filterTree() {
+      const query = document.getElementById('searchInput').value.toLowerCase().trim();
+      const allLis = document.querySelectorAll('.tree li');
+
+      if (!query) {
+        allLis.forEach(li => {
+          li.style.display = '';
+        });
+        collapseAll();
+        return;
+      }
+
+      expandAll();
+
+      allLis.forEach(li => {
+        const text = li.querySelector('.node-content').textContent.toLowerCase();
+        if (text.includes(query)) {
+          li.style.display = '';
+          let parent = li.parentElement;
+          while (parent && parent.id !== 'treeRoot') {
+            if (parent.tagName === 'LI') {
+              parent.style.display = '';
+            }
+            parent = parent.parentElement;
+          }
+        } else {
+          li.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "id": "4982_01",
+      "article_number": "Md. 1–5",
+      "title": "Amaç, Kapsam ve Bilgi Verme Yükümlülüğü",
+      "content": "## İlkeler ve Hak Sahipleri (Md. 4)\n\n- Demokratik ve şeffaf yönetimin gereği olan **eşitlik, tarafsızlık ve açıklık** ilkelerine dayanır.\n- **Herkes** bilgi edinme hakkına sahiptir.\n- Türkiye'de ikamet eden **yabancılar** ile Türkiye'de faaliyette bulunan yabancı tüzel kişiler, **isteyecekleri bilgi kendileriyle veya faaliyet alanlarıyla ilgili olmak** kaydıyla ve **karşılıklılık ilkesi** çerçevesinde yararlanırlar.",
+      "tags": [
+        "şeffaflık",
+        "bilgi edinme",
+        "karşılıklılık"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "4982_02",
+      "article_number": "Md. 6–13",
+      "title": "Başvuru Usulü ve Bilgiye Erişim Süreleri (15 ve 30 İş Günü)",
+      "content": "## Başvuru ve Erişim Süreleri (Md. 11)\n\n| Durum | Süre |\n|---|---|\n| **Genel erişim süresi** | Başvurudan itibaren **15 iş günü** |\n| Başka bir birimden görüş/belge alınması veya birden fazla kurumu ilgilendirmesi | **30 iş günü** *(15 iş günü dolmadan başvuru sahibine yazılı bildirilir)* |\n| Erişim maliyetinin ödenmesi | Bildirimden itibaren **15 iş günü** içinde ödenmezse başvurudan vazgeçilmiş sayılır |",
+      "tags": [
+        "15 iş günü",
+        "30 iş günü",
+        "erişim maliyeti"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "4982_03",
+      "article_number": "Md. 13–14",
+      "title": "İtiraz Usulü ve Bilgi Edinme Değerlendirme Kurulu (BEDK)",
+      "content": "## BEDK Yapısı ve İtiraz Süreleri (Md. 13–14)\n\n- Başvurusu reddedilen kişi, yargı yoluna başvurmadan önce kararın tebliğinden itibaren **15 iş günü içinde** **Bilgi Edinme Değerlendirme Kuruluna (BEDK)** itiraz edebilir.\n- BEDK bu konudaki kararını **30 iş günü içinde** verir.\n- BEDK, Cumhurbaşkanınca seçilen **9 üyeden** oluşur; üyelerin görev süresi **4 yıldır** ve Kurul ayda en az bir defa toplanır.",
+      "tags": [
+        "BEDK",
+        "9 üye",
+        "4 yıl",
+        "15 iş günü itiraz"
+      ],
+      "order_index": 3
+    },
+    {
+      "id": "4982_04",
+      "article_number": "Md. 15–28",
+      "title": "Bilgi Edinme Hakkının Sınırları (İstisnalar)",
+      "content": "## Kanun Kapsamı Dışındaki Bilgi ve Belgeler\n\n- **Yargı denetimi dışında kalan** idari işlemler (kişinin çalışma hayatını ve mesleki onurunu etkilemeyenler),\n- **Devlet sırrına**, ülkenin **ekonomik çıkarlarına** ve **istihbarata** ilişkin bilgiler,\n- **İdari soruşturmaya** ve **adli soruşturma/kovuşturmaya** zarar verecek bilgiler,\n- **Özel hayatın gizliliği** ve **haberleşmenin gizliliği** (Md. 21–22),\n- **Ticari sır** ve **fikir ve sanat eserleri**,\n- **Kurum içi düzenlemeler** (kamuoyunu ilgilendirmeyen) ve **tavsiye/mütalaa** talepleri.",
+      "tags": [
+        "istisnalar",
+        "devlet sırrı",
+        "özel hayat",
+        "ticari sır"
+      ],
+      "order_index": 4
+    }
+  ]
+}

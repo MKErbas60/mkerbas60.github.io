@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "id": "4483_01",
+      "article_number": "Md. 1–2",
+      "title": "Amaç, Kapsam ve Kapsam Dışı Haller",
+      "content": "## Kapsam (Md. 1–2)\n\nDevletin ve diğer kamu tüzel kişilerinin **genel idare esaslarına göre** yürüttükleri kamu hizmetlerinin gerektirdiği **asli ve sürekli görevleri** ifa eden **memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlar** hakkında uygulanır.\n\n## Kapsam Dışı Olanlar (Md. 2)\n\n- Görevleri ve sıfatları sebebiyle **özel soruşturma ve kovuşturma usullerine** tabi olanlar (ör. hâkim-savcılar, yükseköğretim 2547 usulü),\n- **Ağır cezayı gerektiren suçüstü** hâlleri,\n- **İşkence ve eziyet** suçları (TCK Md. 94–95), **zimmet, irtikâp, rüşvet** gibi 3628 sayılı Kanun kapsamındaki suçlar.",
+      "tags": [
+        "kapsam",
+        "görev suçu",
+        "3628 istisnası"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "4483_02",
+      "article_number": "Md. 3",
+      "title": "Soruşturma İzni Vermeye Yetkili Merciler",
+      "content": "## Yetkili Merciler Tablosu (Md. 3)\n\n| Kamu Görevlisi | Soruşturma İzni Yetkilisi |\n|---|---|\n| İlçede görevli memurlar | **Kaymakam** |\n| İlde ve merkez ilçede görevli memurlar | **Vali** |\n| Bölge düzeyinde teşkilatlanan kurum memurları | Görev yaptıkları ilin **Valisi** |\n| Merkez teşkilatı / bağlı kuruluş memurları | **En üst idari amir** (veya Bakan) |\n| Büyükşehir, il ve ilçe belediye başkanları ile il genel/belediye meclisi üyeleri | **İçişleri Bakanı** |\n| Belde belediye başkanları ve belde meclis üyeleri | **Kaymakam** (merkez ilçede **Vali**) |\n| Köy ve mahalle muhtarları | **Kaymakam** (merkez ilçede **Vali**) |\n\n> Ast memur ile üst memurun **aynı fiile iştiraki** hâlinde izin, **üst memurun** bağlı olduğu merciden istenir (Md. 10).",
+      "tags": [
+        "yetkili merci",
+        "vali",
+        "kaymakam",
+        "İçişleri Bakanı"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "4483_03",
+      "article_number": "Md. 4–7",
+      "title": "İhbar/Şikâyet, Ön İnceleme ve Karar Süresi (30 + 15 Gün)",
+      "content": "## İhbar ve Şikâyetlerde Aranan Şartlar (Md. 4)\n\nSoyut ve genel nitelikte olmamalı; kişi ve/veya olay belirtilmeli; iddialar **ciddi bulgu ve belgelere** dayanmalı; dilekçede **ad-soyad, imza ve adres** bulunmalıdır.\n\n## Ön İnceleme ve Süre (Md. 5–7)\n\n- Ön inceleme yapanlar izin vermeye yetkili mercinin bulunduğu kurum içinden veya denetim elemanları arasından görevlendirilir; incelenen kişiden **ast olamazlar**.\n- Yetkili merci kararını suçun öğrenilmesinden itibaren **ön inceleme dahil en geç 30 gün** içinde verir.\n- Zorunlu hâllerde bu süre **15 günü geçmemek üzere bir defa** uzatılabilir (**toplam en çok 45 gün**).",
+      "tags": [
+        "ön inceleme",
+        "30 gün",
+        "15 gün uzatma"
+      ],
+      "order_index": 3
+    },
+    {
+      "id": "4483_04",
+      "article_number": "Md. 9, 11–15",
+      "title": "Karara İtiraz (10 Gün) ve İtirazı İnceleyen Mahkemeler",
+      "content": "## İtiraz Süresi ve Mercileri (Md. 9)\n\n- Soruşturma izni verilmesine (memur itiraz eder) veya verilmemesine (Cumhuriyet başsavcılığı veya şikâyetçi itiraz eder) ilişkin kararlara tebliğden itibaren **10 gün içinde** itiraz edilebilir.\n- Üst düzey kamu görevlileri ve İçişleri Bakanı kararlarına itiraz → **Danıştay İkinci Dairesi**.\n- Diğer kararlara itiraz → yetkili merciin yargı çevresindeki **Bölge İdare Mahkemesi**.\n- İtirazlar öncelikle incelenir ve en geç **3 ay içinde** **kesin olarak** karara bağlanır.",
+      "tags": [
+        "10 gün itiraz",
+        "3 ay",
+        "Bölge İdare Mahkemesi",
+        "Danıştay"
+      ],
+      "order_index": 4
+    }
+  ]
+}

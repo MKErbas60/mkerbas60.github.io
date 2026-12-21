@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "content_version": 11,
-  "generated_at": "2026-12-18T12:43:20.047636Z",
+  "content_version": 12,
+  "generated_at": "2026-12-21T09:17:50.714296Z",
   "files": {
     "blueprints.json": {
       "sha256": "0f293cfd533e8e2c787f627c7e6a67a4c87f68b011768184e877ec0bb44b2dd9",
@@ -128,104 +128,104 @@
       "size": 65129
     },
     "topics/ayt-biyoloji.json": {
-      "sha256": "186f38d9ce974dfb0320efff07f23b2c945aaa21d1f23305a1871844833d0f4d",
-      "size": 92974
+      "sha256": "17c9c5a814e0585207381af628b32e4a787a05b8a6a5b5fa3b94b595d71fc68c",
+      "size": 92988
     },
     "topics/ayt-cografya1.json": {
-      "sha256": "14455cca642266f87b9c16f70c955c53ba075de80546bcb40d7cd8523bfa7da3",
-      "size": 38675
+      "sha256": "f29cf93f2268d3dc5e6e35c9240f893caa64d7be43d1a2d1b728bbfb282d1aa6",
+      "size": 38668
     },
     "topics/ayt-cografya2.json": {
-      "sha256": "75f74c933df5f02893c2d125c66ef3fa76775b529dd0e287c32f103cb657fc4a",
-      "size": 73681
+      "sha256": "0154a8d8112c5e903d57c47be93875f562b802518f0f955bf4315aef22ee7fbf",
+      "size": 73691
     },
     "topics/ayt-din.json": {
-      "sha256": "b13e76228972ac8a46f90a986c5d87d7d70c19c2a8bc4d2c6d6121db2fe5122f",
-      "size": 41869
+      "sha256": "d0f5d7eb24b878cf2635d3f5a14cc2666b56aa3dca062466f0d83b33dc8d3798",
+      "size": 41875
     },
     "topics/ayt-edebiyat.json": {
-      "sha256": "cb218ef1554d8de74d9e66d7bef608f3ad98ad0d019754a39db1df6c4a384fb0",
-      "size": 83587
+      "sha256": "bdc9ef391d954589259fa6b440daf8ed028b57ae3d2289a3773b9d0cbb888b91",
+      "size": 83597
     },
     "topics/ayt-felsefe.json": {
-      "sha256": "83dad2d02aad5fbb2a4623ae6dcfcfb4db44740bdb8525bf5a3eed97db8163ec",
-      "size": 86508
+      "sha256": "e8a01113f1f657926d815cfa654cedf34ce795ff19332b45294da1fa0fcf6918",
+      "size": 86519
     },
     "topics/ayt-fizik.json": {
-      "sha256": "ba4980b39a5dce90fe3c17d1890a6019199f3f9388202b73600016f7525c0e96",
-      "size": 93341
+      "sha256": "49def7454439ebb5cd4be6e88f9efceef5fd9d254790a1f0b8d0dc790fe2454a",
+      "size": 93356
     },
     "topics/ayt-kimya.json": {
-      "sha256": "85f9b028e5948d46bdfa39835473f7467e90e20fb665b24420003866f39640e8",
-      "size": 76178
+      "sha256": "9645eb28b994a29b30ee5c6cc2ac7345f62641e773a96fce0da0494d67ea4d09",
+      "size": 76190
     },
     "topics/ayt-matematik.json": {
-      "sha256": "e989498773983755780a334a7e36f948af717760c39c2da5a511e5b7a4a737a8",
-      "size": 112751
+      "sha256": "7e975cf52b4b654dec1781201eb308e8122f806378f58f34d7cc2bade4995e7f",
+      "size": 112769
     },
     "topics/ayt-tarih1.json": {
-      "sha256": "546016f707a8e55b75985b6c8046481063ac9108ba8a30a1b17c081907784160",
-      "size": 60659
+      "sha256": "564ddfceec30c0745afc1f7bfdee19a504be82975f199b07a7788a3dda905830",
+      "size": 60668
     },
     "topics/ayt-tarih2.json": {
-      "sha256": "ef926fdb7257cb3a8eada97efbf4c54c0a27e30aa4199b39dfb022ea625b1985",
-      "size": 92475
+      "sha256": "716ecf9715e280cd6ab911a47e9ab43478fab793cd71031691332b8cd4f32efa",
+      "size": 92485
     },
     "topics/tyt-biyoloji.json": {
-      "sha256": "f31796726aecfd1f9b9f94ff326d29078f1278a47cf2b4a6ceb73802f58d01a1",
-      "size": 48125
+      "sha256": "9c003a44d44dd79343fe3fe49824a9ce5df8cf2ac4086e5c25ad3c44208d0f64",
+      "size": 48132
     },
     "topics/tyt-cografya.json": {
-      "sha256": "122272beb19c373cf942c4bcb8ec273700a6dcb92919750a574651f9d53d2712",
-      "size": 97219
+      "sha256": "7c48f0d0a0381ef58b7de58815d0ad297be90f35542a959254d90c96e81de54f",
+      "size": 97229
     },
     "topics/tyt-din.json": {
-      "sha256": "4378be2f8a64d86ceb3a2ce68aa36be0c1b7abbc6511b22f6d47d0269dd34b98",
-      "size": 44845
+      "sha256": "b53ecf47e192ebced114fbac2fd24b7ce0124b5e43e383f2deda3b9d8a32b3c0",
+      "size": 44851
     },
     "topics/tyt-felsefe.json": {
-      "sha256": "dd3d08363872812724d00878e0e3c5342c53b86791e2495453ee9a89fceccd15",
-      "size": 57672
+      "sha256": "f037224eadaef6726885ec0c0c413604e30c39f9331f4fdf3a7132367f330dcd",
+      "size": 57679
     },
     "topics/tyt-fizik.json": {
-      "sha256": "b1d32541cbbda5830bfa015444c5b066d40632f91968c49a87ba621cdd9b253b",
-      "size": 73400
+      "sha256": "7fef26d29ea4b7370133fae7751afb44db2b12dcd57e18596a940e9f19521f0c",
+      "size": 73409
     },
     "topics/tyt-geometri.json": {
-      "sha256": "eeae284bdcd310e3083dba5be045d3ffa5d4462236ea3a972b6b29202c49ef42",
-      "size": 49682
+      "sha256": "ae73229c1b2b7affe29a87c282c0b6e772eac2f0b6db365f86ba77694525b792",
+      "size": 49689
     },
     "topics/tyt-kimya.json": {
-      "sha256": "28ee37ef5f454ea7ad271311556a0a15b1fee1b83fca0cb4e72a58b9b05d6374",
-      "size": 70040
+      "sha256": "838b9de34395fdcfd1b03eaded922763077628cf4fd7f77f9cd1388849653f50",
+      "size": 70050
     },
     "topics/tyt-matematik.json": {
-      "sha256": "67df10241672e800f209989b3455bc7816fa60dca8849fd0e0f61dcf8e33eab2",
-      "size": 146414
+      "sha256": "6b2e7f5b3b26e2176a5535e1e3062774dc1e6a093351ed4f166711a2ed1f89fc",
+      "size": 146438
     },
     "topics/tyt-tarih.json": {
-      "sha256": "ab93f3897c765b8b345b28621aa2186b355ae14bef6ef07325e34174f2d7bbe6",
-      "size": 126533
+      "sha256": "dc439489bc27b2eb04cec3be52696e5ebb85270d8bc2beaa5eced1a87d6d819c",
+      "size": 126546
     },
     "topics/tyt-turkce.json": {
-      "sha256": "55e0fa154f90b72c30ba2eb6112d8590c4d8738932527de63452e16ced2c45aa",
-      "size": 133693
+      "sha256": "b451b917a203f4e461839f62aba1c5a76fbf29b9f555f59db5f2ae7b3e08a5ed",
+      "size": 133721
     },
     "topics/ydt-almanca.json": {
-      "sha256": "18068409063d781e8d5709d21ca06d14de8a35efa53f8b143abb69e11af77704",
-      "size": 41348
+      "sha256": "9ce935be78fcd185f6986f8bb1e812958817278828c99e2c927a329c0da52571",
+      "size": 41352
     },
     "topics/ydt-arapca.json": {
-      "sha256": "6d01d62f4c3f26f24d9e4910477f1a95cb9159a39d5095f18b6d3571189c9180",
-      "size": 46899
+      "sha256": "8452c5a0c839710179cb8a02dfb9150548444cd5aa8095f62f1ac344e26494d9",
+      "size": 46900
     },
     "topics/ydt-fransizca.json": {
-      "sha256": "0c3c26cfff17672306663188c991fe57d6314286acf941ecc78c32ac9a779330",
-      "size": 43643
+      "sha256": "02048f68bc99c0c17d7bcce7e838248b1981229d7c916ca52eafa5a34bd34877",
+      "size": 43644
     },
     "topics/ydt-ingilizce.json": {
-      "sha256": "45f6268f86eb3d482c4a00767b166dee8d56d8e4e93460879089ef67907b6e66",
-      "size": 66637
+      "sha256": "b8b605443071e95886f0d256dc6ad9719e8e8e3c5c5b86c90cb321d5e7cf4de2",
+      "size": 66646
     },
     "tr-provinces.json": {
       "sha256": "c5a41fe32e60b2d66009215ae1cd785d0991d1bd44f0a80f38cd480e68ddcbca",

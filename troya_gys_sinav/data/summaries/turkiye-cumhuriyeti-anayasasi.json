@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "id": "ana_01",
+      "article_number": "Md. 1–4",
+      "title": "Devletin Şekli, Nitelikleri ve Değiştirilemez Hükümler",
+      "content": "## Devletin Şekli ve Nitelikleri (Md. 1–2)\n\n- Türkiye Devleti bir **Cumhuriyettir** (Md. 1).\n- Türkiye Cumhuriyeti; toplumun huzuru, millî dayanışma ve adalet anlayışı içinde, **insan haklarına saygılı**, **Atatürk milliyetçiliğine bağlı**, başlangıçta belirtilen temel ilkelere dayanan, **demokratik, lâik ve sosyal bir hukuk Devletidir** (Md. 2).\n\n## Bütünlük, Resmî Dil, Bayrak, Marş ve Başkent (Md. 3)\n\n- Devlet ülkesi ve milletiyle bölünmez bir bütündür. Dili **Türkçedir**, bayrağı beyaz ay yıldızlı al bayraktır, millî marşı **İstiklâl Marşı**, başkenti **Ankara**'dır.\n\n> **Değiştirilemezlik (Md. 4):** İlk 3 madde değiştirilemez ve değiştirilmesi **teklif dahi edilemez**.",
+      "tags": [
+        "cumhuriyet",
+        "hukuk devleti",
+        "ilk 4 madde"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "ana_02",
+      "article_number": "Md. 6–11",
+      "title": "Egemenlik, Kuvvetler Ayrılığı, Eşitlik ve Anayasanın Üstünlüğü",
+      "content": "## Egemenlik ve Yetkilerin Kullanımı (Md. 6–9)\n\n| Erk | Yetkiyi Kullanan Organ | Madde |\n|---|---|---|\n| **Yasama** | Türkiye Büyük Millet Meclisi (devredilemez) | Md. 7 |\n| **Yürütme** | Cumhurbaşkanı | Md. 8 |\n| **Yargı** | Türk Milleti adına bağımsız ve tarafsız mahkemeler | Md. 9 |\n\n## Kanun Önünde Eşitlik ve Anayasanın Bağlayıcılığı (Md. 10–11)\n\n- Kadınlar ve erkekler eşit haklara sahiptir; çocuklar, yaşlılar, engelliler ve şehit yakınları/gaziler için alınan tedbirler eşitlik ilkesine aykırı sayılmaz.\n- **Kanunlar Anayasaya aykırı olamaz** (Md. 11).",
+      "tags": [
+        "egemenlik",
+        "yasama",
+        "yürütme",
+        "yargı",
+        "eşitlik"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "ana_03",
+      "article_number": "Md. 12–16",
+      "title": "Temel Hak ve Hürriyetlerin Niteliği ve Sınırlandırılması",
+      "content": "## Sınırlama Ölçütleri (Md. 13)\n\nTemel hak ve hürriyetler;\n- **Özlerine dokunulmaksızın**,\n- Yalnızca Anayasanın ilgili maddelerinde belirtilen **özel sebeplere** bağlı olarak,\n- **Ancak kanunla** sınırlanabilir.\n\nSınırlamalar; Anayasanın sözüne ve ruhuna, **demokratik toplum düzeninin** ve **lâik Cumhuriyetin** gereklerine ve **ölçülülük ilkesine** aykırı olamaz.\n\n## Savaş ve Olağanüstü Hâlde Durdurma — Çekirdek Haklar (Md. 15)\n\n> Savaş hâli hariç **yaşama hakkına**, maddi-manevi varlığın bütünlüğüne dokunulamaz; kimse **din, vicdan, düşünce ve kanaatlerini** açıklamaya zorlanamaz; suç ve cezalar **geçmişe yürütülemez**; suçluluğu mahkeme kararıyla saptanıncaya kadar kimse **suçlu sayılamaz**.",
+      "tags": [
+        "temel haklar",
+        "ölçülülük",
+        "çekirdek haklar",
+        "md 13"
+      ],
+      "order_index": 3
+    },
+    {
+      "id": "ana_04",
+      "article_number": "Md. 75–98",
+      "title": "Yasama: TBMM'nin Kuruluşu, Görevleri ve Denetim Yolları",
+      "content": "## Kuruluş ve Seçim Dönemi (Md. 75–77)\n\n- TBMM genel oyla seçilen **600 milletvekilinden** oluşur.\n- Milletvekili seçilme yaşı **18**'dir.\n- TBMM ve Cumhurbaşkanlığı seçimleri **5 yılda bir aynı günde** yapılır.\n\n## Bilgi Edinme ve Denetim Yolları (Md. 98)\n\n1. **Meclis araştırması** *(belirli bir konuda bilgi edinmek için inceleme)*\n2. **Genel görüşme**\n3. **Meclis soruşturması** *(Cumhurbaşkanı yardımcıları ve bakanlar hakkında)*\n4. **Yazılı soru** *(Cumhurbaşkanı yardımcıları ve bakanlar en geç **15 gün** içinde cevaplar)*\n\n> **Toplantı ve Karar Yeter Sayısı (Md. 96):** Toplantı yeter sayısı üye tamsayısının **1/3'ü (200)**; karar yeter sayısı katılanların salt çoğunluğudur, ancak **1/4'ün bir fazlasından (151) az olamaz**.",
+      "tags": [
+        "TBMM",
+        "600 milletvekili",
+        "yazılı soru",
+        "yeter sayı"
+      ],
+      "order_index": 4
+    },
+    {
+      "id": "ana_05",
+      "article_number": "Md. 101–125",
+      "title": "Yürütme: Cumhurbaşkanı, Kararnameler, OHAL ve İdare",
+      "content": "## Cumhurbaşkanı Seçimi ve Görev Süresi (Md. 101)\n\n- **40 yaşını** doldurmuş, **yükseköğrenim** yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından **doğrudan halk** tarafından seçilir.\n- Görev süresi **5 yıldır**; bir kimse en fazla **iki defa** seçilebilir.\n\n## Cumhurbaşkanlığı Kararnamesi (Md. 104) ve Yönetmelik (Md. 124)\n\n- Yürütme yetkisine ilişkin konularda CBK çıkarılabilir; **kişi hakları ile siyasi haklar** CBK ile düzenlenemez. Kanun ile CBK farklı hükümler içerirse **kanun hükümleri uygulanır**.\n- Cumhurbaşkanı, bakanlıklar ve **kamu tüzelkişileri** kendi görev alanlarıyla ilgili **yönetmelik** çıkarabilir.\n\n## Olağanüstü Hâl (Md. 119) ve İdarenin Yargısal Denetimi (Md. 125)\n\n- Cumhurbaşkanı yurdun tamamında veya bir bölgesinde **6 ayı geçmemek üzere** OHAL ilan edebilir; TBMM her defasında **4 ayı geçmemek üzere** uzatabilir.\n- İdarenin her türlü eylem ve işlemlerine karşı **yargı yolu açıktır**.",
+      "tags": [
+        "Cumhurbaşkanı",
+        "CBK",
+        "yönetmelik",
+        "OHAL",
+        "idare"
+      ],
+      "order_index": 5
+    },
+    {
+      "id": "ana_06",
+      "article_number": "Md. 138–160",
+      "title": "Yargı Organları, Yüksek Mahkemeler ve HSK",
+      "content": "## Yüksek Mahkemeler (Md. 146–157)\n\n| Yüksek Mahkeme | Üye Sayısı | Temel Görevi |\n|---|---|---|\n| **Anayasa Mahkemesi** | **15 üye** (TBMM 3, CB 12; 12 yıl görev) | Kanun, CBK, TBMM İçtüzüğü denetimi, bireysel başvuru, Yüce Divan |\n| **Yargıtay** | Kanunla belirlenir (HSK seçer, 12 yıl CBşk.) | Adliye mahkemelerinin son inceleme mercii |\n| **Danıştay** | 3/4 HSK, 1/4 CB tarafından seçilir | İdari mahkemelerin son inceleme ve yüksek danışma mercii |\n| **Uyuşmazlık Mahkemesi** | Başkanını AYM kendi üyeleri arasından seçer | Adli ve idari yargı arasındaki görev/hüküm uyuşmazlıkları |\n\n> **Not:** **Sayıştay** (Md. 160) ve **Yüksek Seçim Kurulu** (Md. 79 — 7 asıl, 4 yedek üye) Anayasada \"Yüksek Mahkemeler\" başlığı dışında ayrıca düzenlenmiştir. **HSK** **13 üyeden** ve 2 daireden oluşur (Md. 159).",
+      "tags": [
+        "AYM",
+        "Yargıtay",
+        "Danıştay",
+        "HSK",
+        "Sayıştay"
+      ],
+      "order_index": 6
+    }
+  ]
+}

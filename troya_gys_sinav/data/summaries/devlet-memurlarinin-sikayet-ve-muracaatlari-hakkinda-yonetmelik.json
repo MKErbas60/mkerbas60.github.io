@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "sik_01",
+      "article_number": "Md. 3–7",
+      "title": "Şikâyet ve Müracaat Hakkı ile Uyulması Gereken Kurallar",
+      "content": "## Temel İlkeler (Md. 3–6)\n\n- Devlet memurları kurumlarıyla ilgili resmî ve şahsi işlerinden dolayı **müracaat**; amirleri veya kurumları tarafından kendilerine uygulanan idari eylem ve işlemlerden dolayı **şikâyet** hakkına sahiptir.\n- **Toplu şikâyet ve müracaat yasaktır** (Md. 4): Birden fazla Devlet memurunun toplu olarak söz veya yazı ile şikâyet/müracaatta bulunmaları yasaktır.\n- Şikâyet **söz veya yazı** ile en yakın amirden başlanarak **silsile yolu** ile ve **şikâyet edilen amirler atlanarak** yapılır (Md. 5).\n- Şikâyette bulunan memura şikâyetinden dolayı **ceza verilemez** (Md. 10).",
+      "tags": [
+        "silsile yolu",
+        "toplu şikayet yasağı",
+        "şikayet edilen amir atlanır"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "sik_02",
+      "article_number": "Md. 8–9",
+      "title": "Karar Süresi (30 Gün) ve İtiraz Süresi (10 Gün)",
+      "content": "## Süreler Tablosu (Md. 8–9)\n\n| İşlem | Süre / Merci |\n|---|---|\n| Şikâyeti inceleyip başka makama gönderme | **3 gün** içinde |\n| **Sonuçlandırma süresi** | Şikâyet dilekçesinin karar merciine intikalinden itibaren **en geç 30 gün** |\n| **İtiraz hakkı ve süresi** | Kararın tebliğinden itibaren **10 gün içinde bir defaya mahsus** olmak üzere karar merciinin **bir üst amirine** itiraz edilebilir |",
+      "tags": [
+        "30 gün sonuçlandırma",
+        "10 gün itiraz",
+        "bir defaya mahsus"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "sik_03",
+      "article_number": "Md. 11–13",
+      "title": "Müracaat Hakkı ve Usulü",
+      "content": "## Müracaat ile Şikâyet Arasındaki Farklar (Md. 11–12)\n\n- Müracaatlar da **söz veya yazı** ile **en yakın amirden** başlanarak silsile yoluyla yapılır (burada amir atlanmaz).\n- Müracaatların incelenmesi, karara bağlanması, tebliği, süreleri ve itirazı konusunda **şikâyet hakkındaki hükümler (30 gün karar, 10 gün 1 defa itiraz)** aynen uygulanır.",
+      "tags": [
+        "müracaat",
+        "en yakın amir",
+        "söz veya yazı"
+      ],
+      "order_index": 3
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "id": "7315_01",
+      "article_number": "Md. 1–3",
+      "title": "Amaç ve Kimler Hakkında Yapılacağı (Arşiv vs Güvenlik Soruşturması)",
+      "content": "## Kapsam Ayrımı (Md. 3)\n\n| Uygulama | Kimler Hakkında Yapılır? |\n|---|---|\n| **Yalnız Arşiv Araştırması** | Statüsü veya çalıştırma şekline bakılmaksızın **ilk defa veya yeniden memuriyete yahut kamu görevine atanacaklar** |\n| **Güvenlik Soruşturması + Arşiv Araştırması Birlikte** | Gizlilik dereceli birimler, **MSB, Genelkurmay, jandarma, emniyet, sahil güvenlik, istihbarat**, **ceza infaz kurumları**, **üst kademe kamu yöneticileri**, **öğretmenler**, **hâkim ve savcılar**, milli güvenlikle ilgili stratejik projelerde çalışacaklar |",
+      "tags": [
+        "arşiv araştırması",
+        "güvenlik soruşturması",
+        "öğretmenler",
+        "üst kademe"
+      ],
+      "order_index": 1
+    },
+    {
+      "id": "7315_02",
+      "article_number": "Md. 4–6",
+      "title": "Bakılacak Hususlar ve Araştırmayı Yapacak Birimler",
+      "content": "## Yapacak Birimler (Md. 6)\n\nGüvenlik soruşturması ve arşiv araştırması;\n1. **Millî İstihbarat Teşkilatı Başkanlığı (MİT)**,\n2. **Emniyet Genel Müdürlüğü**,\n3. **Mahallî mülki idare amirlikleri**\n\ntarafından yapılır.\n\n## Bakılacak Hususlar (Md. 4–5)\n\n- **Arşiv araştırması:** Kolluk tarafından aranıp aranmadığı, adli sicil kaydı, tahditler, kesinleşmiş mahkeme kararları ve HAGB/devam eden soruşturma-kovuşturma kayıtları.\n- **Güvenlik soruşturması:** Arşiv araştırmasına ek olarak; görevin gerektirdiği niteliklerle ilgili **olgusal veriler**, yabancı devlet/örgütlerle irtibat ve terör örgütleriyle eylem birliği, irtibat veya iltisak.",
+      "tags": [
+        "MİT",
+        "Emniyet",
+        "mülki idare",
+        "olgusal veri"
+      ],
+      "order_index": 2
+    },
+    {
+      "id": "7315_03",
+      "article_number": "Md. 7–10",
+      "title": "Değerlendirme Komisyonu (En Az 5 Üye) ve Veri Silme Süresi (2 Yıl)",
+      "content": "## Değerlendirme Komisyonu (Md. 7)\n\n- Elde edilen yorum içermeyen olgusal verileri değerlendirmek üzere; bakanlıklarda **bakan yardımcısı**, diğer kamu kurumlarında **üst yönetici**, üniversitelerde **rektör**, illerde **vali** başkanlığında **başkan dahil en az 5 kişiden ve tek sayıda** oluşan **Değerlendirme Komisyonu** kurulur.\n\n## Kişisel Verilerin Korunması ve Silinmesi (Md. 8, 10)\n\n- Elde edilen kişisel veriler işlem tamamlandıktan ve idari yargı süreleri geçtikten sonra; her hâlde **2 yıl geçtikten sonra** Değerlendirme Komisyonunca **silinir ve yok edilir**.",
+      "tags": [
+        "değerlendirme komisyonu",
+        "en az 5 kişi",
+        "2 yıl silme"
+      ],
+      "order_index": 3
+    }
+  ]
+}

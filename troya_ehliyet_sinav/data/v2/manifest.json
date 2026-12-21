@@ -1,0 +1,18 @@
+{
+  "app": "troya_ehliyet_sinav",
+  "compression": "gzip",
+  "content_version": 7,
+  "files": {
+    "ehliyet_icerik_s1.db": {
+      "pkg": "ehliyet_icerik_s1.db.pkg",
+      "raw_sha256": "562b99aa0145c79a4d57760717d1094887b1ae88c61829a8124c2ed00d2b7a93",
+      "raw_size": 4804608,
+      "sha256": "b6b920a7e65233a93189fa82cdf5581c974ac5dadefe54f925efc39fb582f301",
+      "size": 1432773
+    }
+  },
+  "generated_at": "2026-12-21T11:08:15Z",
+  "key_id": "2026-main",
+  "schema": 2,
+  "signature_alg": "ECDSA-P256-SHA256"
+}
