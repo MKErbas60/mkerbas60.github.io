@@ -1,63 +1,63 @@
 {
   "app": "troya_kpss_sinav",
   "compression": "gzip",
-  "content_version": 24,
+  "content_version": 25,
   "files": {
     "blueprints.json": {
       "pkg": "blueprints.json.pkg",
-      "raw_sha256": "46e7296dac3d3bf8e3f9f36d3262afbb5f6a34f5ee0a29ab380e1583af9f361c",
+      "raw_sha256": "1d93fce1217cd689a093bf30d4c9dc2974297688928f4808d942d5918b266b3b",
       "raw_size": 4233,
-      "sha256": "49375ca68fb259a9da6b961b22cc297d937f7e009eab096eb2a1e70540cb8e0a",
-      "size": 514
+      "sha256": "12b32b6d128b48135bb52ae0d6c5ab17ea870c2f716339695387e989faf83869",
+      "size": 504
     },
     "questions/cografya.json": {
       "pkg": "questions/cografya.json.pkg",
       "raw_sha256": "7e50bb549b4a2406f3ac80f0f754184ad2a1a2b3314a8c4cf642f5601bf5918d",
       "raw_size": 1872523,
-      "sha256": "2ea3204eb0acc73373fd45f22fe2c9e7c17c31a36d8860d2f8e9dd945e5ccc28",
-      "size": 360258
+      "sha256": "6ccc7bdd32257a32eba11138ba89076655624ca3d9b5f837edf45134c4fc208c",
+      "size": 360671
     },
     "questions/geometri.json": {
       "pkg": "questions/geometri.json.pkg",
       "raw_sha256": "088772a1e10efcce9d3a9e2f162d604c3e3a226783dbc7e887d59a179bb0d4b9",
       "raw_size": 1711357,
-      "sha256": "5a7805c90e292c0dcd276b3e6ffd552d8685c847eddbe1b128a1c7cdf2e58687",
-      "size": 252674
+      "sha256": "f0b36d3968428be903ff2ca10314be099353e6b42f1aad5d874b836d568d514a",
+      "size": 252642
     },
     "questions/guncel.json": {
       "pkg": "questions/guncel.json.pkg",
-      "raw_sha256": "d58dc93bf33246fdb59e2099df89108f8ecfcba44afffe8778f4ac05c2f8be7e",
-      "raw_size": 1171938,
-      "sha256": "74a149c0bd869583d7d96b60b52062303db9b04318f778293b889fe3633f19f2",
-      "size": 231058
+      "raw_sha256": "47d26b638c88d361008de1eb09ebdd7d0f2a6e44b732eb35e82f0aa3cd11d5ff",
+      "raw_size": 1168431,
+      "sha256": "9246be3e26415d6eeb6ef0bfc638701c2e67fc04503fee6455e63641dbc7597c",
+      "size": 231807
     },
     "questions/matematik.json": {
       "pkg": "questions/matematik.json.pkg",
-      "raw_sha256": "6b51251fb097eb6b9ce02d1a9c090bcbb3720b7e4f87664cb9e7483a773bf476",
-      "raw_size": 3011089,
-      "sha256": "09837a63405b8eb9eaee29e7d27e3cc3efa8dc7df09ac18772267292348d4b40",
-      "size": 521664
+      "raw_sha256": "84cfa7c1df4de2a6ee907ea6f7a5820232911d5c76a043ff63f24a4542c894eb",
+      "raw_size": 3023856,
+      "sha256": "26a910f3115d4f85d6944cb45764196f6d40bf4d4abb5ac1a94cd9f47aab2def",
+      "size": 524786
     },
     "questions/tarih.json": {
       "pkg": "questions/tarih.json.pkg",
-      "raw_sha256": "a94f63833285d1c7e0481c5e57e82686918b9017b73f503d04e6c5ec38fa51ca",
-      "raw_size": 2014268,
-      "sha256": "0e8ec07cc9eb59581ca87383435cf7e6a3315ee9707ee70f33c8099f98cd1bcc",
-      "size": 407469
+      "raw_sha256": "acc8b593908cd632626fac73c6ad145f974da4c11d5887ddd86a70a4f72e8100",
+      "raw_size": 2054128,
+      "sha256": "00bc2815f9d246fa87cb86f84bc8d060fd6882692e2beb9124f3d221f429c803",
+      "size": 417311
     },
     "questions/turkce.json": {
       "pkg": "questions/turkce.json.pkg",
-      "raw_sha256": "7eebea5cdfc6c479405929a099111208021b940cd08e6868c86de6c2b3019240",
-      "raw_size": 2937689,
-      "sha256": "c8756b89c3e2451ec73d5a050f68adf3b611d11b41498e8fa518930bdad806ef",
-      "size": 671894
+      "raw_sha256": "5bf3b3967c1a2d8619beb16a158d851cbe2d36f76154be782dd92cd62cfa0d68",
+      "raw_size": 2944932,
+      "sha256": "c8485a83232fa123d04f199ae8d917fbae23c91fe206cd438680e0abc69f396a",
+      "size": 673981
     },
     "questions/vatandaslik.json": {
       "pkg": "questions/vatandaslik.json.pkg",
-      "raw_sha256": "7d4a3a3a3d6aad17b749e8fcd39803c689e6bf50d6bfe84f22d35653524cfcd7",
-      "raw_size": 1708086,
-      "sha256": "9c67ead2a431bdecfc11312f54d07c57587e985d98e8715f629bb91ecdf4afcf",
-      "size": 311057
+      "raw_sha256": "ab5f4145b94535ac3624a3f5ea084530bae5448d730ebee1c3ade3dc13cecb53",
+      "raw_size": 1726053,
+      "sha256": "633018ea2808eb35b8179124a4d5d69d5c69df3338396b5a5157f076918d9c32",
+      "size": 315310
     },
     "sinav.json": {
       "pkg": "sinav.json.pkg",
@@ -77,67 +77,67 @@
       "pkg": "topics.json.pkg",
       "raw_sha256": "02a1067dfc0e1cde0c38f85f2d64376df620adfdd2019c44ccc6a83275a56b85",
       "raw_size": 122044,
-      "sha256": "64e56ef2faf1732c64970862567c4a6afaa3070eac1d74fa8ba5734b9a29482f",
-      "size": 9696
+      "sha256": "3b2496984af92de59d745040bfadaeb25c81b8a5704660fcf18a7de6a392b6fb",
+      "size": 9751
     },
     "topics/cografya.json": {
       "pkg": "topics/cografya.json.pkg",
       "raw_sha256": "1f4974dc42c1e611a65d30c930c309cb5d1ed678c7b2730927990af2811a8e47",
       "raw_size": 56283,
-      "sha256": "bda6d979e462d2ccef6489d5e8d8fab9c963a522e6bd4ffcd40ee83767d2ec91",
-      "size": 15193
+      "sha256": "34300382d8eca6500d43c4eff6ba022a3b0afc001097995b4a062a1d81a05aae",
+      "size": 15213
     },
     "topics/geometri.json": {
       "pkg": "topics/geometri.json.pkg",
       "raw_sha256": "ff9c7b6602492a4e441f85ed7f20ef9a2c7c67676223f3bb7b5caa111b407618",
       "raw_size": 20938,
-      "sha256": "87d62d8004909b9a29b2d68495a13f0d345fcae9ef73b0f2ab03e4c94f09af40",
-      "size": 5651
+      "sha256": "9f1b74c922ec61bf5d9e112535ca0ec48e0321086abf1074c25fd02573376283",
+      "size": 5665
     },
     "topics/guncel.json": {
       "pkg": "topics/guncel.json.pkg",
       "raw_sha256": "a28fadcdcc3cc29921103f6eb7c99a4fc2c3b51bc26f959177c5082354095bac",
       "raw_size": 33561,
-      "sha256": "d521ee803f97afdf954bf92261e019905bd23fdd81459a0cbe0b5e4fe3375589",
+      "sha256": "f6e0301d378014dc4db6261bf1282531f6cff34dd00137cbb4951eb4313bd96f",
       "size": 6383
     },
     "topics/matematik.json": {
       "pkg": "topics/matematik.json.pkg",
       "raw_sha256": "e770538d23dc697c3301097c02fb59b98c8dd7e3d146f4bf06504945aab99ff5",
       "raw_size": 61994,
-      "sha256": "9179185e134b6a8003f0ed448cd86ef54742cf8a76584c9e7ce77b9196cdbafe",
-      "size": 15203
+      "sha256": "02c6813645d406ad1c3292b7e5f019cdce220de002a3338993947550c9d4fe64",
+      "size": 15222
     },
     "topics/tarih.json": {
       "pkg": "topics/tarih.json.pkg",
       "raw_sha256": "b57d03728c62c925294a052f84ab01afb094a3a431b49a7f9b0504a758f8132c",
       "raw_size": 68734,
-      "sha256": "21e92f03d532f81f391e712e5d2d16c38afd3f1c933032c2867b19e7ce1c8943",
-      "size": 20350
+      "sha256": "e6f0bb4f3ed96997d80474e0683cb77baed63495f3215ab25116701ff5630046",
+      "size": 20373
     },
     "topics/turkce.json": {
       "pkg": "topics/turkce.json.pkg",
       "raw_sha256": "fcba4ca3c73eef06ad6503b8ee153f118d6ff6f7ab7ec678aa497d8bd37f86b7",
       "raw_size": 182887,
-      "sha256": "7c991debc29d5ab262db6ed2ce5c49398735f1ad0abc8c34f2bee3fe739c4d11",
-      "size": 51081
+      "sha256": "d19fca7dd6902c8e10b340a121b8fef97babf79c4907137f2aac699162febef0",
+      "size": 51070
     },
     "topics/vatandaslik.json": {
       "pkg": "topics/vatandaslik.json.pkg",
       "raw_sha256": "98b59592c40b2b06d5849b10a008e107186e2eeb8d4b1a9eec8147fc37e6d506",
       "raw_size": 82867,
-      "sha256": "37672aa7b6867d3258f5c73aa54818b87eba5f182e7ae2c19d8730d3838c7358",
-      "size": 23118
+      "sha256": "05abf9052b47528159128789eb12cf483fcd4877d027ffd44dce36765d21ed00",
+      "size": 23150
     },
     "tr-provinces.json": {
       "pkg": "tr-provinces.json.pkg",
       "raw_sha256": "c5a41fe32e60b2d66009215ae1cd785d0991d1bd44f0a80f38cd480e68ddcbca",
       "raw_size": 89142,
-      "sha256": "98c4f694f37ab9c15003d8e2df109828ee0f76e2ffd24a92e28487b40a7a6453",
-      "size": 29771
+      "sha256": "94a976c2df22f4f1fd1e625ed29d49152c288853695b96a0a33cc46fd009607c",
+      "size": 29945
     }
   },
-  "generated_at": "2026-12-21T11:08:14Z",
+  "generated_at": "2026-12-22T10:23:31Z",
   "key_id": "2026-main",
   "schema": 2,
   "signature_alg": "ECDSA-P256-SHA256"

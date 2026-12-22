@@ -3,7 +3,7 @@
     "id": 1,
     "name": "KPSS Lisans - Tam Sınav",
     "description": "30 Türkçe + 27 Matematik + 3 Geometri + 27 Tarih + 18 Coğrafya + 9 Vatandaşlık + 6 Güncel = 120 soru",
-    "duration_minutes": 150,
+    "duration_minutes": 130,
     "exam_type": "lisans",
     "order_index": 1,
     "configs": [
@@ -20,7 +20,7 @@
     "id": 2,
     "name": "KPSS Lisans - Genel Yetenek",
     "description": "30 Türkçe + 27 Matematik + 3 Geometri = 60 soru",
-    "duration_minutes": 75,
+    "duration_minutes": 65,
     "exam_type": "lisans",
     "order_index": 2,
     "configs": [
@@ -33,7 +33,7 @@
     "id": 3,
     "name": "KPSS Lisans - Genel Kültür",
     "description": "27 Tarih + 18 Coğrafya + 9 Vatandaşlık + 6 Güncel = 60 soru",
-    "duration_minutes": 75,
+    "duration_minutes": 65,
     "exam_type": "lisans",
     "order_index": 3,
     "configs": [
