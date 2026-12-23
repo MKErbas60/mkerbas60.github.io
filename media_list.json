@@ -1,16 +1,16 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-01T12:00:00Z",
+  "updated_at": "2026-12-23T12:00:00Z",
   "license_notice": "Bu katalogdaki tüm örnek medya kayıtları açık lisanslıdır (Creative Commons / Kamu Malı). Kaynak ve eser sahibi bilgileri her öğenin açıklamasında belirtilmiştir.",
   "media": [
     {
       "title": "Big Buck Bunny (Türkçe Altyazılı)",
       "description": "Blender Enstitüsü tarafından geliştirilen açık kaynaklı kısa animasyon filmi. Örnek Türkçe .srt altyazı içerir. Lisans: Creative Commons Attribution 3.0 (CC BY 3.0) — © Blender Foundation | peach.blender.org",
-      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
       "subtitle_url": "asset://assets/subtitles/big_buck_bunny_tr.srt",
       "media_type": "video",
       "author": "Blender Foundation (CC BY 3.0)",
-      "thumbnail_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg",
+      "thumbnail_url": "https://archive.org/services/img/BigBuckBunny_124",
       "duration": 596,
       "status": 1
     },
@@ -21,47 +21,47 @@
       "subtitle_url": "asset://assets/subtitles/big_buck_bunny_tr.srt",
       "media_type": "video",
       "author": "Blender Foundation · HLS Akışı (CC BY 3.0)",
-      "thumbnail_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg",
+      "thumbnail_url": "https://archive.org/services/img/BigBuckBunny_124",
       "duration": 634,
       "status": 1
     },
     {
       "title": "Sintel — Açık Film Projesi",
       "description": "Ejderha yavrusu Scales'i arayan genç Sintel'in hikayesini anlatan açık kaynaklı kısa animasyon filmi. Lisans: Creative Commons Attribution 3.0 (CC BY 3.0) — © Blender Foundation | sintel.org",
-      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+      "url": "https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4",
       "media_type": "video",
       "author": "Blender Foundation (CC BY 3.0)",
-      "thumbnail_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg",
+      "thumbnail_url": "https://archive.org/services/img/Sintel",
       "duration": 888,
       "status": 1
     },
     {
       "title": "Tears of Steel — Açık Bilimkurgu Kısa Filmi",
       "description": "Amsterdam'da çekilen canlı aksiyon ve görsel efekt birleşimi açık bilimkurgu kısa filmi. Lisans: Creative Commons Attribution 3.0 (CC BY 3.0) — © Blender Institute | mango.blender.org",
-      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+      "url": "https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4",
       "media_type": "video",
       "author": "Blender Institute (CC BY 3.0)",
-      "thumbnail_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg",
+      "thumbnail_url": "https://archive.org/services/img/Tears-of-Steel",
       "duration": 734,
       "status": 1
     },
     {
       "title": "Elephants Dream — Açık Kaynak Kısa Film",
       "description": "Dünyanın ilk açık kaynaklı 3B kısa animasyon filmi (Orange Open Movie Project). Lisans: Creative Commons Attribution 2.5 (CC BY 2.5) — © Blender Foundation | orange.blender.org",
-      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+      "url": "https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4",
       "media_type": "video",
       "author": "Blender Foundation (CC BY 2.5)",
-      "thumbnail_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg",
+      "thumbnail_url": "https://archive.org/services/img/ElephantsDream",
       "duration": 653,
       "status": 1
     },
     {
-      "title": "J. S. Bach — Viyolonsel Süiti No. 1, Prelüd (BWV 1007)",
-      "description": "Johann Sebastian Bach'ın Sol Majör 1 numaralı viyolonsel süitinden Prelüd icrası. İcra: John Michel (Wikimedia Commons, CC BY-SA 3.0; beste kamu malıdır).",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/68/Bach_-_Cello_Suite_no._1_in_G_major%2C_BWV_1007_-_I._Pr%C3%A9lude.ogg/Bach_-_Cello_Suite_no._1_in_G_major%2C_BWV_1007_-_I._Pr%C3%A9lude.ogg.mp3",
+      "title": "J. S. Bach — Süit No. 5, Prelüd (BWV 1011, viyola)",
+      "description": "Johann Sebastian Bach'ın 5 numaralı viyolonsel süitinden Prelüd'ün viyola icrası. İcra: Elias Goldstein (Al Goldstein Collection, Pandora Music / Wikimedia Commons, CC BY-SA 2.0; beste kamu malıdır).",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b4/Bach_-_Cello_Suite_No._5_-_1._Prelude.ogg/Bach_-_Cello_Suite_No._5_-_1._Prelude.ogg.mp3",
       "media_type": "audio",
-      "author": "John Michel · J. S. Bach (CC BY-SA 3.0)",
-      "duration": 132,
+      "author": "Elias Goldstein · J. S. Bach (CC BY-SA 2.0)",
+      "duration": 370,
       "status": 1
     },
     {
