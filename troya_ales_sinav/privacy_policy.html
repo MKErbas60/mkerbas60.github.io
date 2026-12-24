@@ -38,7 +38,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <section id="tr" lang="tr">
 <span class="tag">ALES hazırlık uygulaması</span>
 <h1>ALES Sınav Hazırlık — Gizlilik Politikası</h1>
-<p class="meta"><strong>Son güncelleme:</strong> 15 Aralık 2026</p>
+<p class="meta"><strong>Son güncelleme:</strong> 24 Aralık 2026</p>
 <p>Bu gizlilik politikası, Google Play'de <strong>troya</strong> geliştirici adıyla yayınlanan <strong>ALES Sınav Hazırlık</strong> (<code>com.mkerbas.ales_sinav</code>) Android uygulaması ("Uygulama") için geçerlidir. Uygulamanın geliştiricisi ve yayıncısı <strong>troya</strong>'dır ("biz"). Bu politika Uygulamanın hangi verileri işlediğini, hangi izinleri neden istediğini ve haklarınızı açıklar.</p>
 <table class="id">
 <tr><th scope="row">Uygulama adı (Google Play)</th><td><strong>ALES Sınav Hazırlık</strong></td></tr>
@@ -58,8 +58,10 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <p>Aşağıdaki veriler yalnızca cihazınızın uygulamaya ayrılmış depolama alanında tutulur. Bizim bir sunucumuz yoktur; bu veriler bize iletilmez ve tarafımızca görülemez.</p>
 <ul>
 <li>Deneme sonuçları, cevaplarınız ve yarım kalan deneme</li>
-<li>Yanlış defteri ve hata nedeni işaretleriniz</li>
-<li>Seçtiğiniz sınav oturumu ve tema</li>
+<li>Yanlış defteri, hata nedeni işaretleriniz, favori sorular ve soru notlarınız</li>
+<li>Ders bazlı çözülen ve doğru soru sayıları, günlük soru hedefi ve çalışma serisi</li>
+<li>Seçtiğiniz sınav oturumu, hatırlatma saati ve tema</li>
+<li>İsteğe bağlı yedekler: cihazda saklanır; dışa aktardığınız veya paylaştığınız yedek belirlediğiniz parolayla şifrelenir ve yalnızca seçtiğiniz yere gider</li>
 </ul>
 <h2>3. Üçüncü Taraf Hizmetler ve Paylaşılan Veriler</h2>
 <p>Uygulama aşağıdaki hizmetlerle iletişim kurar. Her internet isteğinde olduğu gibi IP adresiniz ilgili sağlayıcıya ulaşır. Bu hizmetlerin veri işlemesi kendi gizlilik politikalarına tabidir.</p>
@@ -87,6 +89,8 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><th scope="col">İzin</th><th scope="col">Neden gerekli?</th></tr>
 <tr><td><code>INTERNET, ACCESS_NETWORK_STATE</code></td><td>Reklamların, sürüm kontrolünün ve çevrimiçi özelliklerin çalışması; bağlantı durumunun kontrolü.</td></tr>
 <tr><td><code>AD_ID, ACCESS_ADSERVICES_* (AD_ID / TOPICS / ATTRIBUTION)</code></td><td>Google AdMob'un reklam kimliğine ve Android Privacy Sandbox reklam API'lerine erişimi (Google Mobile Ads SDK tarafından eklenir).</td></tr>
+<tr><td><code>POST_NOTIFICATIONS</code></td><td>Hatırlatıcı bildirimlerini göstermek (Android 13+ için sizden izin istenir).</td></tr>
+<tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Günlük hatırlatmanın cihaz yeniden başladığında yeniden kurulması.</td></tr>
 <tr><td><code>WAKE_LOCK, FOREGROUND_SERVICE, VIBRATE</code></td><td>Kütüphanelerin (reklam SDK'sı, arka plan görev yöneticisi) otomatik eklediği teknik izinler; kişisel veriye erişim sağlamaz.</td></tr>
 </table>
 <p><strong>İstenmeyen izinler:</strong> Konum, kamera, mikrofon, kişiler, SMS, arama kayıtları veya dosyalara geniş erişim izni istenmez.</p>
@@ -109,7 +113,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <section id="en" lang="en">
 <span class="tag">ALES (graduate studies entrance exam) preparation app</span>
 <h1>ALES Sınav Hazırlık — Privacy Policy</h1>
-<p class="meta"><strong>Last updated:</strong> December 15, 2026</p>
+<p class="meta"><strong>Last updated:</strong> December 24, 2026</p>
 <p>This privacy policy applies to the Android application <strong>ALES Sınav Hazırlık</strong> (<code>com.mkerbas.ales_sinav</code>) ("the App"), published on Google Play under the developer name <strong>troya</strong>. The developer and publisher of the App is <strong>troya</strong> ("we", "us"). This policy explains what data the App processes, which permissions it requests and why, and your rights.</p>
 <table class="id">
 <tr><th scope="row">App name (Google Play)</th><td><strong>ALES Sınav Hazırlık</strong> (ALES Exam Prep)</td></tr>
@@ -129,8 +133,10 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <p>The following data is kept only in the App's private storage on your device. We operate no server; this data is never sent to us and we cannot see it.</p>
 <ul>
 <li>Mock exam results, your answers and an unfinished exam</li>
-<li>Mistake notebook and the mistake reasons you mark</li>
-<li>The exam session you choose and the theme</li>
+<li>Mistake notebook, the mistake reasons you mark, bookmarked questions and your question notes</li>
+<li>Solved and correct question counts per subject, daily goal and study streak</li>
+<li>The exam session you choose, reminder time and theme</li>
+<li>Optional backups: kept on the device; a backup you export or share is encrypted with a password you choose and goes only where you send it</li>
 </ul>
 <h2>3. Third-Party Services and Shared Data</h2>
 <p>The App communicates with the following services. As with any internet request, your IP address reaches the provider. Their processing is governed by their own privacy policies.</p>
@@ -158,6 +164,8 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><th scope="col">Permission</th><th scope="col">Why is it needed?</th></tr>
 <tr><td><code>INTERNET, ACCESS_NETWORK_STATE</code></td><td>Ads, version checks and online features; checking connectivity.</td></tr>
 <tr><td><code>AD_ID, ACCESS_ADSERVICES_* (AD_ID / TOPICS / ATTRIBUTION)</code></td><td>Google AdMob access to the advertising ID and Android Privacy Sandbox ad APIs (added by the Google Mobile Ads SDK).</td></tr>
+<tr><td><code>POST_NOTIFICATIONS</code></td><td>Showing reminder notifications (asked from you on Android 13+).</td></tr>
+<tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restoring the daily reminder after the device restarts.</td></tr>
 <tr><td><code>WAKE_LOCK, FOREGROUND_SERVICE, VIBRATE</code></td><td>Technical permissions added automatically by libraries (ads SDK, background work manager); they grant no access to personal data.</td></tr>
 </table>
 <p><strong>Not requested:</strong> Location, camera, microphone, contacts, SMS, call log or broad file access permissions are not requested.</p>
