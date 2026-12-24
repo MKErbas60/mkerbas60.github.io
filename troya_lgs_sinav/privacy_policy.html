@@ -53,6 +53,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <li>8. sınıf öğrencileri için LGS konu anlatımları, yeni nesil sorular ve denemeler sunar.</li>
 <li>Çalışma verileriniz yalnızca cihazınızda saklanır; bizim bir sunucumuz yoktur.</li>
 <li>Bu sürümde yapay zekâ özellikleri kapalıdır; hiçbir veri yapay zekâ servisine gönderilmez.</li>
+<li>Konu anlatımlarını veya İngilizce metinleri dinlemek isterseniz metin cihazınızın metin okuma (TTS) motoruyla seslendirilir. Uygulama mikrofon kullanmaz.</li>
 <li>Uygulama Google AdMob reklamları içerir; reklam içeriği "G" (genel izleyici) derecesiyle sınırlandırılmıştır.</li>
 </ul>
 <h2>2. Cihazınızda Saklanan Veriler</h2>
@@ -62,6 +63,8 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <li>Yanlış/favori sorular, bilgi kartları, çalışma planı ve günlük hedef</li>
 <li>Soru fotoğrafından metin tanıma özelliğini kullanırsanız seçtiğiniz görsel (yalnızca cihazda işlenir)</li>
 <li>Günün Sınavı katılım serisi (son katılım günü ve gün sayısı; uygulama içinden sıfırlanabilir)</li>
+<li>Okulda işlendiğini işaretlediğiniz konular</li>
+<li>Yazı boyutu, satır aralığı, okuma hızı ve ses tercihleriniz</li>
 <li>Hatırlatıcı ve ana ekran widget ayarları; isteğe bağlı yerel hesap bilgileri</li>
 </ul>
 <h2>3. Üçüncü Taraf Hizmetler ve Paylaşılan Veriler</h2>
@@ -76,6 +79,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><strong>Google Drive</strong> (Google LLC) — <em>isteğe bağlı</em></td><td>Yedeğin kendi Google Drive hesabınıza yüklenmesi ve geri yüklenmesi</td><td>Belirlediğiniz parolayla cihazda şifrelenmiş yedek dosyası. Uygulama yalnızca kendi gizli uygulama klasörüne (<code>drive.appdata</code>) erişir; Drive'daki diğer dosyalarınızı göremez. Biz yedeğinizi göremeyiz.</td></tr>
 <tr><td><strong>Sentry</strong> (Functional Software Inc.) — <em>yalnızca izninizle</em></td><td>Çökme ve hata raporlama</td><td>Yalnızca uygulama ayarlarında hata raporlamaya izin verirseniz: hata türü, yığın izi, cihaz modeli, işletim sistemi ve uygulama sürümü. Ad, e-posta, not veya sınav içeriği gönderilmez. İzin vermezseniz hiçbir rapor gönderilmez.</td></tr>
 <tr><td><strong>Google ML Kit Metin Tanıma</strong> (cihaz üzerinde)</td><td>Fotoğraftaki soru metninin tanınması</td><td>Görsel cihazda işlenir; sunucuya gönderilmez.</td></tr>
+<tr><td><strong>Cihazın metin okuma motoru</strong> (ör. Google Konuşma Hizmetleri)</td><td>Konu anlatımının ve İngilizce metinlerin seslendirilmesi (yalnızca siz dinle düğmesine dokunduğunuzda)</td><td>Uygulama metni kendi sunucusuna göndermez; seslendirme cihazınızda seçili TTS motoruyla yapılır ve o motorun kendi gizlilik koşullarına tabidir.</td></tr>
 </table>
 <p>Kişisel verilerinizi <strong>satmayız, kiralamayız</strong> ve yukarıda sayılanlar dışında hiçbir üçüncü tarafla paylaşmayız. Paylaş düğmesini kullandığınızda içerik yalnızca sizin seçtiğiniz uygulamaya aktarılır.</p>
 <h2>4. Reklamlar ve Rıza Tercihleriniz</h2>
@@ -146,6 +150,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <li>Offers LGS topic lessons, new-generation questions and mock exams for 8th graders.</li>
 <li>Your study data is stored only on your device; we operate no server.</li>
 <li>AI features are disabled in this version; no data is sent to any AI service.</li>
+<li>If you choose to listen to the lessons or English texts, they are read aloud by your device's text-to-speech (TTS) engine. The app does not use the microphone.</li>
 <li>The app contains Google AdMob ads limited to the "G" (general audience) content rating.</li>
 </ul>
 <h2>2. Data Stored on Your Device</h2>
@@ -155,6 +160,8 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <li>Wrong/bookmarked questions, flash cards, study plan and daily goal</li>
 <li>If you use text recognition from a question photo, the selected image (processed on the device only)</li>
 <li>Daily mini exam streak (last participation day and day count; can be reset in the app)</li>
+<li>The topics you mark as covered at school</li>
+<li>Your text size, line spacing, reading speed and voice preferences</li>
 <li>Reminder and home-screen widget settings; optional local account data</li>
 </ul>
 <h2>3. Third-Party Services and Shared Data</h2>
@@ -169,6 +176,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <tr><td><strong>Google Drive</strong> (Google LLC) — <em>isteğe bağlı</em></td><td>Uploading and restoring a backup to your own Google Drive</td><td>A backup file encrypted on the device with a password you choose. The app only accesses its own hidden app folder (<code>drive.appdata</code>) and cannot see your other Drive files. We cannot see your backup.</td></tr>
 <tr><td><strong>Sentry</strong> (Functional Software Inc.) — <em>yalnızca izninizle</em></td><td>Crash and error reporting</td><td>Only if you allow error reporting in app settings: error type, stack trace, device model, OS and app version. No name, e-mail, notes or exam content is sent. If you do not allow it, nothing is sent.</td></tr>
 <tr><td><strong>Google ML Kit Metin Tanıma</strong> (cihaz üzerinde)</td><td>Recognising question text in a photo</td><td>The image is processed on the device; not sent to any server.</td></tr>
+<tr><td><strong>Cihazın metin okuma motoru</strong> (ör. Google Konuşma Hizmetleri)</td><td>Reading lessons and English texts aloud (only when you tap the listen button)</td><td>The app sends no text to a server of its own; speech is produced by the TTS engine selected on your device and is subject to that engine's own privacy terms.</td></tr>
 </table>
 <p>We <strong>do not sell or rent</strong> your personal data and do not share it with any third party other than those listed above. When you use the Share button, content goes only to the app you choose.</p>
 <h2>4. Advertising and Your Consent Choices</h2>
