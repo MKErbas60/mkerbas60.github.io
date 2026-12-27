@@ -4191,7 +4191,7 @@
     "option_d": "The laptop arrived with a damaged screen, which is unacceptable; I would like an immediate replacement sent.",
     "option_e": "I accidentally dropped the laptop onto the floor, so can I get a full refund?",
     "correct_option": "D",
-    "explanation": "Memnuniyetsizliği kararlı ve net bir şekilde ifade edip (\"unacceptable\") derhal ürün değişimi talep eden (\"I would like an immediate replacement sent\") seçenek B'dir.",
+    "explanation": "Memnuniyetsizliği kararlı ve net bir şekilde ifade edip (\"unacceptable\") derhal ürün değişimi talep eden (\"I would like an immediate replacement sent\") seçenek D'dir.",
     "difficulty": 2,
     "year": null,
     "subject_id": 22,
@@ -4651,7 +4651,7 @@
     "option_d": "Don't be discouraged; your thorough preparation won't go in vain, and you'll be even more confident when we meet them next month.",
     "option_e": "Let's just delete the whole proposal since the contract has been permanently cancelled.",
     "correct_option": "D",
-    "explanation": "Durumda moral vermek ('cheer them up') ve emeğin boşa gitmediğini, gelecek ay yapılacak toplantıda işe yarayacağını belirterek rahatlatmak ('reassure them') isteniyor. A seçeneği tam bu teselliyi sağlar.",
+    "explanation": "Durumda moral vermek ('cheer them up') ve emeğin boşa gitmediğini, gelecek ay yapılacak toplantıda işe yarayacağını belirterek rahatlatmak ('reassure them') isteniyor. D seçeneği tam bu teselliyi sağlar.",
     "version": 1
   },
   {
@@ -4898,7 +4898,7 @@
     "option_d": "Unconventional views were widely debated among medieval church members.",
     "option_e": "Because religious authorities strictly forbade unconventional ideas, medieval thinkers seldom questioned traditional teachings.",
     "correct_option": "E",
-    "explanation": "\"Kilise otoritesi aykırı felsefi görüşleri katı biçimde yasakladığı için orta çağ bilginleri kadim öğretilere nadiren karşı çıkmıştır\" cümlesi B seçeneğiyle tam olarak örtüşür.",
+    "explanation": "\"Kilise otoritesi aykırı felsefi görüşleri katı biçimde yasakladığı için orta çağ bilginleri kadim öğretilere nadiren karşı çıkmıştır\" cümlesi E seçeneğiyle tam olarak örtüşür.",
     "version": 1
   },
   {
@@ -4993,7 +4993,7 @@
     "option_d": "The global popularity of English has expanded dramatically over recent decades",
     "option_e": "Ancient hieroglyphs were first deciphered using the multilingual Rosetta Stone",
     "correct_option": "A",
-    "explanation": "Paragraf bebeklerin ana dillerindeki ses kalıplarına ve konuşma sınırlarına adapte olmasını anlatmaktadır; D seçeneği bu zihinsel uzmanlaşmayı (linguistic tuning) açıklayarak akışı tamamlar.",
+    "explanation": "Paragraf bebeklerin ana dillerindeki ses kalıplarına ve konuşma sınırlarına adapte olmasını anlatmaktadır; A seçeneği bu zihinsel uzmanlaşmayı (linguistic tuning) açıklayarak akışı tamamlar.",
     "version": 1
   },
   {
@@ -5240,7 +5240,7 @@
     "option_d": "Deep ocean trenches are inhabited by organisms that cannot survive without sunlight and pressure.",
     "option_e": "Organisms in deep ocean trenches would survive if they were protected from extreme pressure and sunlight.",
     "correct_option": "B",
-    "explanation": "Özne 'Organisms living in deep ocean trenches', zıtlık 'despite being completely deprived of sunlight and exposed to extreme pressure', yüklem 'manage to survive'. A seçeneği kusursuz çeviridir.",
+    "explanation": "Özne 'Organisms living in deep ocean trenches', zıtlık 'despite being completely deprived of sunlight and exposed to extreme pressure', yüklem 'manage to survive'. B seçeneği kusursuz çeviridir.",
     "version": 1
   },
   {
@@ -5335,7 +5335,7 @@
     "option_d": "Your company should promote you to senior executive immediately.",
     "option_e": "Why didn't you finish the project three months ago?",
     "correct_option": "C",
-    "explanation": "Hastanın 'Haklısınız, tempomu düşürmezsem vücudum beni durduracak' onayına en uygun doktor uyarısı A seçeneğindeki 'Hiçbir teslim tarihi kalıcı sağlığınızı feda etmeye değmez' ifadesidir.",
+    "explanation": "Hastanın 'Haklısınız, tempomu düşürmezsem vücudum beni durduracak' onayına en uygun doktor uyarısı C seçeneğindeki 'Hiçbir teslim tarihi kalıcı sağlığınızı feda etmeye değmez' ifadesidir.",
     "version": 1
   },
   {
@@ -5449,7 +5449,7 @@
     "option_d": "Although park benches are expensive to maintain during freezing winter months",
     "option_e": "Therefore, city planners should eliminate all recreational zones in downtown districts",
     "correct_option": "C",
-    "explanation": "Paragraf çevre faydalarından psikolojik faydalara geçiş yapmaktadır; arkasından gelen sosyolojik stres araştırmasıyla E seçeneğindeki 'psikolojik faydalar' tam uyumludur.",
+    "explanation": "Paragraf çevre faydalarından psikolojik faydalara geçiş yapmaktadır; arkasından gelen sosyolojik stres araştırmasıyla C seçeneğindeki 'psikolojik faydalar' tam uyumludur.",
     "version": 1
   },
   {
@@ -8668,7 +8668,7 @@
     "topic_id": 231,
     "exam_type": "ydt",
     "topic_name": "Kelime Bilgisi (Vocabulary, Phrasal Verbs & Prepositions)",
-    "question_text": "Solar energy is considered an extraordinarily clean and reliable source of power that can significantly reduce our reliance on fossil fuels.\n\nAltı çizili 'clean and reliable' ifadesindeki 'reliable' sözcüğünün anlamca en yakın karşılığı aşağıdakilerden hangisidir?",
+    "question_text": "Solar energy is considered an extraordinarily clean and reliable source of power that can significantly reduce our reliance on fossil fuels.\n\n'clean and reliable' ifadesindeki 'reliable' sözcüğünün anlamca en yakın karşılığı aşağıdakilerden hangisidir?",
     "option_a": "dependable",
     "option_b": "temporary",
     "option_c": "dangerous",

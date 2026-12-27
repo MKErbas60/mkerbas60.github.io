@@ -7554,7 +7554,7 @@
     "option_d": "Yağmur yağarsa yerler ıslanır. Yağmur yağdı. O hâlde yerler ıslanmıştır.",
     "option_e": "Eğer ders çalışırsam sınavı geçerim. Sınavı geçtim. O hâlde ders çalıştım.",
     "correct_option": "E",
-    "explanation": "C seçeneğindeki akıl yürütme 'sonucun onaylanması' hatasıdır (affirming the consequent). Sınavı geçmenin kopya çekmek gibi başka sebepleri de olabilir; ders çalışmış olmak zorunlu çıkmaz.",
+    "explanation": "E seçeneğindeki akıl yürütme 'sonucun onaylanması' hatasıdır (affirming the consequent). Sınavı geçmenin kopya çekmek gibi başka sebepleri de olabilir; ders çalışmış olmak zorunlu çıkmaz.",
     "difficulty": 3,
     "year": null,
     "subject_id": 9,
