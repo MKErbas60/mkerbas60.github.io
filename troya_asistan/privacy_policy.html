@@ -59,7 +59,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <p>Aşağıdaki veriler yalnızca cihazınızın uygulamaya ayrılmış depolama alanında tutulur. Bizim bir sunucumuz yoktur; bu veriler bize iletilmez ve tarafımızca görülemez.</p>
 <ul>
 <li>Notlar, görevler, kontrol listeleri, hatırlatıcılar, önemli günler ve ana ekran widget verileri</li>
-<li>Kişisel finans kayıtları (gelir/gider, borç/alacak) ve kişisel sağlık kayıtları (ilaç, ölçüm, randevu, su/uyku takibi)</li>
+<li>Kişisel finans kayıtları (gelir/gider, borç/alacak) ve kişisel sağlık kayıtları (ilaç, reçete, doz, stok, ölçüm, randevu, su/uyku takibi)</li>
 <li>Yapay zekâ sohbet/çeviri geçmişi, sesli okuma, tema ve dil ayarları</li>
 <li>İsteğe bağlı yerel hesap bilgileri (kullanıcı adı, parola özeti, bağlı Google e-postası) ve dışa aktarılan şifreli yedekler</li>
 </ul>
@@ -102,6 +102,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <h2>7. İzinler ve Gerekçeleri</h2>
 <table>
 <tr><th scope="col">İzin</th><th scope="col">Neden gerekli?</th></tr>
+<tr><td><code>CAMERA</code></td><td>Yalnızca ilaç kutusu üzerindeki karekod/barkodu (GTIN) okutarak yerel ilaç stoğunu güncellemek istediğinizde kullanılır; görüntü kaydedilmez ve dışarıya gönderilmez.</td></tr>
 <tr><td><code>ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION</code></td><td>Yalnızca hava durumu ve "Yakındaki Eczaneler" ekranlarını açtığınızda (isteğe bağlı). Arka planda konum alınmaz.</td></tr>
 <tr><td><code>RECORD_AUDIO</code></td><td>Yalnızca sesle yazma düğmesine bastığınızda mikrofonu kullanmak.</td></tr>
 <tr><td><code>USE_BIOMETRIC</code></td><td>İsteğe bağlı parmak izi / yüz ile kilit açma. Biyometrik verileriniz Android tarafından cihazda tutulur; uygulama bu verilere erişemez.</td></tr>
@@ -154,7 +155,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <p>The following data is kept only in the App's private storage on your device. We operate no server; this data is never sent to us and we cannot see it.</p>
 <ul>
 <li>Notes, tasks, checklists, reminders, important dates and home-screen widget data</li>
-<li>Personal finance records (income/expense, debts/receivables) and personal health records (medications, measurements, appointments, water/sleep tracking)</li>
+<li>Personal finance records (income/expense, debts/receivables) and personal health records (medications, prescriptions, doses, stock, measurements, appointments, water/sleep tracking)</li>
 <li>AI chat/translation history, read-aloud, theme and language settings</li>
 <li>Optional local account data (username, password hash, linked Google e-mail) and exported encrypted backups</li>
 </ul>
@@ -197,6 +198,7 @@ footer{margin-top:32px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <h2>7. Permissions and Why They Are Needed</h2>
 <table>
 <tr><th scope="col">Permission</th><th scope="col">Why is it needed?</th></tr>
+<tr><td><code>CAMERA</code></td><td>Used only when you scan the DataMatrix/barcode (GTIN) on a medication box to update local stock; images are neither saved nor sent externally.</td></tr>
 <tr><td><code>ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION</code></td><td>Only when you open the weather or "Nearby Pharmacies" screens (optional). No background location.</td></tr>
 <tr><td><code>RECORD_AUDIO</code></td><td>Using the microphone only when you tap the voice input button.</td></tr>
 <tr><td><code>USE_BIOMETRIC</code></td><td>Optional fingerprint / face unlock. Biometric data is kept by Android on the device; the app cannot access it.</td></tr>
